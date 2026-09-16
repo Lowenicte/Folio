@@ -1,0 +1,25 @@
+.gradle/
+.kotlin/
+.work/
+local.properties
+**/build/
+*.jks
+*.keystore
+signing.json
+keystore.properties
+dist/
+omr-mobile/vendor/runtime/
+omr-mobile/vendor/inputs/
+omr-mobile/vendor/public-sources/*.zip
+omr-engine/vendor/dependencies/
+omr-engine/vendor/sources/*.jar
+
+# Private incoming scores, device reports and local credentials.
+/res/
+folio-diagnostics-*.zip
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+!.env.example

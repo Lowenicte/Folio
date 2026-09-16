@@ -1,0 +1,24 @@
+pluginManagement {
+    repositories {
+        google(); mavenCentral(); gradlePluginPortal()
+        maven { url = uri('https://maven.aliyun.com/repository/google') }
+        maven { url = uri('https://maven.aliyun.com/repository/central') }
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google(); mavenCentral()
+        maven { url = uri('https://maven.aliyun.com/repository/google') }
+        maven { url = uri('https://maven.aliyun.com/repository/central') }
+    }
+}
+rootProject.name = 'Folio'
+include ':app', ':omr-mobile'
+// Isolated AGPL research application. The production app does not depend on either module.
+include ':omr-core', ':omr-lab'
+// Faithful desktop core: opt in while its platform dependencies are being ported.
+if (providers.gradleProperty('withAudiverisEngine').orNull == 'true') include ':omr-engine'
+if (providers.gradleProperty('withNativeAudiveris').orNull == 'true') {
+    include ':omr-engine', ':omr-runtime'
+}

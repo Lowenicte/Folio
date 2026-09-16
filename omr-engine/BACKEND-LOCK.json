@@ -1,0 +1,1178 @@
+{
+  "audiverisVersion": "5.11.0",
+  "referenceJarSha256": "47d8e482d6566ebb64d5e8bd121f6a381ca8cef27521000b861885a19413b428",
+  "dependencies": [
+    {
+      "name": "angus-activation-2.0.2.jar",
+      "sha256": "6dd3bcffc22bce83b07376a0e2e094e4964a3195d4118fb43e380ef35436cc1e"
+    },
+    {
+      "name": "apfloat-1.10.1.jar",
+      "sha256": "a1480f560f37355f6c0458c523bda46658da4cd3e23cc64e309fedcd7b0782ba"
+    },
+    {
+      "name": "args4j-2.33.jar",
+      "sha256": "91ddeaba0b24adce72291c618c00bbdce1c884755f6c4dba9c5c46e871c69ed6"
+    },
+    {
+      "name": "bsaf-1.9.2.jar",
+      "sha256": "45572e5b7cac67719be39010fab0750b5eb7cc9759f9df473e6366131516f819"
+    },
+    {
+      "name": "commonmark-0.27.0.jar",
+      "sha256": "7a5a1a6e848e729fd7f85309f39e777af949848a914e559caeb7f64baef6e63e"
+    },
+    {
+      "name": "commons-io-2.16.1.jar",
+      "sha256": "f41f7baacd716896447ace9758621f62c1c6b0a91d89acee488da26fc477c84f"
+    },
+    {
+      "name": "commons-lang3-3.18.0.jar",
+      "sha256": "4eeeae8d20c078abb64b015ec158add383ac581571cddc45c68f0c9ae0230720"
+    },
+    {
+      "name": "commons-logging-1.3.5.jar",
+      "sha256": "6d7a744e4027649fbb50895df9497d109f98c766a637062fe8d2eabbb3140ba4"
+    },
+    {
+      "name": "eventbus-1.4.jar",
+      "sha256": "63ecd62d3e72447ddd0ed688c8dbf79d4ad96fafeaad5cc9836da9a91d4298fe"
+    },
+    {
+      "name": "fontbox-3.0.6.jar",
+      "sha256": "7a09fcb0c630e471ac26b347ca45a0d8aef5a969cc59aebff1c57fe92293e2b1"
+    },
+    {
+      "name": "github-api-1.330.jar",
+      "sha256": "740cbe21fddcd88b3baa9e006e50e5759db160822b12e93154f79013cf6d1e31"
+    },
+    {
+      "name": "ij-1.54p.jar",
+      "sha256": "2e1a09961dfb41cee66ddc821b2577a41a072566ce45a49bae69267099741e20"
+    },
+    {
+      "name": "istack-commons-runtime-4.1.2.jar",
+      "sha256": "7fd6792361f4dd00f8c56af4a20cecc0066deea4a8f3dec38348af23fc2296ee"
+    },
+    {
+      "name": "itextpdf-5.5.13.2.jar",
+      "sha256": "c355cddab40c481c842e17b603c01f44c0541bbb7bad2647dd3c9d69d76889e6"
+    },
+    {
+      "name": "jackson-annotations-2.20.jar",
+      "sha256": "959a2ffb2d591436f51f183c6a521fc89347912f711bf0cae008cdf045d95319"
+    },
+    {
+      "name": "jackson-core-2.20.0.jar",
+      "sha256": "bc0cf46075877201f8406ee7de2741ae7df6c066f5f0457bd80632a718c06e72"
+    },
+    {
+      "name": "jackson-databind-2.20.0.jar",
+      "sha256": "a70e146a6bf2cba4f9cd367169787f50adcfbb57122bc2e9c8390cd0b397ac30"
+    },
+    {
+      "name": "jai-imageio-core-1.4.0.jar",
+      "sha256": "8ad3c68e9efffb10ac87ff8bc589adf64b04a729c5194c079efd0643607fd72a"
+    },
+    {
+      "name": "jai-imageio-jpeg2000-1.4.0.jar",
+      "sha256": "07fb6e3a3040122b846c5e52520033175c3251e2ec8830df82f87cb21f388bb1"
+    },
+    {
+      "name": "jakarta.activation-api-2.1.3.jar",
+      "sha256": "01b176d718a169263e78290691fc479977186bcc6b333487325084d6586f4627"
+    },
+    {
+      "name": "jakarta.xml.bind-api-4.0.2.jar",
+      "sha256": "0d6bcfe47763e85047acf7c398336dc84ff85ebcad0a7cb6f3b9d3e981245406"
+    },
+    {
+      "name": "jama-1.0.3.jar",
+      "sha256": "c7325ee29be1aac1287ddac690f73671f1cd911ca9eca7c619990e86310556fd"
+    },
+    {
+      "name": "javacpp-1.5.13.jar",
+      "sha256": "077f27d663cc928adce43e912a90ec06f97f92f120ca02d414735ae0fb1c743c"
+    },
+    {
+      "name": "javassist-3.28.0-GA.jar",
+      "sha256": "57d0a9e9286f82f4eaa851125186997f811befce0e2060ff0a15a77f5a9dd9a7"
+    },
+    {
+      "name": "javax.activation-api-1.2.0.jar",
+      "sha256": "43fdef0b5b6ceb31b0424b208b930c74ab58fac2ceeb7b3f6fd3aeb8b5ca4393"
+    },
+    {
+      "name": "jaxb-api-2.3.1.jar",
+      "sha256": "88b955a0df57880a26a74708bc34f74dcaf8ebf4e78843a28b50eae945732b06"
+    },
+    {
+      "name": "jaxb-core-2.3.0.1.jar",
+      "sha256": "d2ecba63615f317a11fb55c6468f6a9480f6411c10951d9881bafd9a9a8d0467"
+    },
+    {
+      "name": "jaxb-core-4.0.5.jar",
+      "sha256": "ad3fd9bf00de3eda9859f70b6cfb011e2fe9904804e16a2665092888ece0fdca"
+    },
+    {
+      "name": "jaxb-impl-2.3.1.jar",
+      "sha256": "e6c9e0f1830fd5f7c30c25ecf5e2046c5668b06d304add89d2f027d5072297d0"
+    },
+    {
+      "name": "jaxb-runtime-4.0.5.jar",
+      "sha256": "485d8940e76373a7f300815ea5504bf5b726c234425ad30971019d133124cca4"
+    },
+    {
+      "name": "jbig2-imageio-3.0.4.jar",
+      "sha256": "29cb2951622f10acf61fd0656c4e6fa5562194a9095f7a1d26aa426e2f6b17eb"
+    },
+    {
+      "name": "jcip-annotations-1.0.jar",
+      "sha256": "be5805392060c71474bf6c9a67a099471274d30b83eef84bfc4e0889a4f1dcc0"
+    },
+    {
+      "name": "jfreechart-1.5.6.jar",
+      "sha256": "be7ae6310ca005ac98eceb74fa514af88cad098c808845786f762ca08a5b4bb3"
+    },
+    {
+      "name": "jgoodies-common-1.8.1.jar",
+      "sha256": "ddca10c16e1dc7a1b399c14580f0aae23014851e57d224cb96c260e6d649d2ad"
+    },
+    {
+      "name": "jgoodies-forms-1.9.0.jar",
+      "sha256": "755c79501abd806f5aa83257dc88b2ca5923e6965f3cbfe873116c7c9768210a"
+    },
+    {
+      "name": "jgoodies-looks-2.7.0.jar",
+      "sha256": "d7dfb4d041c28eae836aa0910c91c1b95b29c28e833200d2ef6d311fa66b4c6d"
+    },
+    {
+      "name": "jgrapht-core-1.5.2.jar",
+      "sha256": "dfa596e9f0d0838f1b5e81dd0cd60e3a76c2c290ac25a0a029ffde58cf5e4c14"
+    },
+    {
+      "name": "jheaps-0.14.jar",
+      "sha256": "49a9898da3758659388f1333c53ccadb6fbd142a7d18aa7b1a33577090684279"
+    },
+    {
+      "name": "jna-5.14.0.jar",
+      "sha256": "34ed1e1f27fa896bca50dbc4e99cf3732967cec387a7a0d5e3486c09673fe8c6"
+    },
+    {
+      "name": "jsr305-3.0.2.jar",
+      "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7"
+    },
+    {
+      "name": "leptonica-1.87.0-1.5.13-windows-x86_64.jar",
+      "sha256": "4fb35ee744b02c259a60c0836ff0989e769acfc73457c8feb3a551335baf19b6"
+    },
+    {
+      "name": "leptonica-1.87.0-1.5.13.jar",
+      "sha256": "aef3a16dde6f2b94fafa3fd1263bac10f5ef85cdf5cf1fe490a3158940384884"
+    },
+    {
+      "name": "logback-classic-1.4.14.jar",
+      "sha256": "8e832f7263ca606ae36dabb2d8b24c2f43d82cf634e81dad9d1640fa6ee3c596"
+    },
+    {
+      "name": "logback-core-1.4.14.jar",
+      "sha256": "f8c2f05f42530b1852739507c1792f0080167850ed8f396444c6913d6617a293"
+    },
+    {
+      "name": "org.apache.commons.io-2.4.jar",
+      "sha256": "3afaf44a818cefb65e104597587ac6147110bc9625a22c68de6659a5a0ab84fc"
+    },
+    {
+      "name": "pdfbox-3.0.6.jar",
+      "sha256": "87b9122b78f521fef83e2806d98e7e483e049f087ea6267b72d319f672019101"
+    },
+    {
+      "name": "pdfbox-io-3.0.6.jar",
+      "sha256": "191eac63756ff0dbc841e397e97cfa0cbdfd2515972d60ef5639a0aa884a7e47"
+    },
+    {
+      "name": "proxymusic-4.0.3.jar",
+      "sha256": "933fe64e7136b0d98a186b61fc139fc9e1ee98b64662b60c9cf9af37b5f8f107"
+    },
+    {
+      "name": "reflections-0.10.2.jar",
+      "sha256": "938a2d08fe54050d7610b944d8ddc3a09355710d9e6be0aac838dbc04e9a2825"
+    },
+    {
+      "name": "slf4j-api-2.0.17.jar",
+      "sha256": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832"
+    },
+    {
+      "name": "tesseract-5.5.2-1.5.13-windows-x86_64.jar",
+      "sha256": "f4746470eff676936cdf8050338b077e3c125b24223b96da211b756217a71810"
+    },
+    {
+      "name": "tesseract-5.5.2-1.5.13.jar",
+      "sha256": "f57edd554a37c3432fa82830099a07f8eb78fa55468211253320d38e3fcb9ebd"
+    },
+    {
+      "name": "txw2-4.0.5.jar",
+      "sha256": "917355bc451481f30d043b24d123110517966af34383901773882810dca480e5"
+    }
+  ],
+  "resources": [
+    {
+      "path": "crystal/22x22/actions/1leftarrow.png",
+      "sha256": "1ce093edf4b2fe59060c9a3f422a041699ce50bc02f1e4b7590615544d53d987"
+    },
+    {
+      "path": "crystal/22x22/actions/1rightarrow.png",
+      "sha256": "e4af78817dea1947e4087aa1a5e5046781d9c4254e7ac8459de563645a8659a1"
+    },
+    {
+      "path": "crystal/22x22/actions/2leftarrow.png",
+      "sha256": "4f13b75d1a291733b3fdffbd8351d455ed110dd81e9e4db083de9c47e03c6a00"
+    },
+    {
+      "path": "crystal/22x22/actions/2rightarrow.png",
+      "sha256": "ee71d3d4664e33194e9a7f3e1c5e8eda29bee75e4e66474cc1c24f30a4a1bf1f"
+    },
+    {
+      "path": "crystal/22x22/actions/add_group.png",
+      "sha256": "be7286ebb3d041e48c9fd676c89be3e91c1fe7f095e2dfa4cc88dab7ef5b28e3"
+    },
+    {
+      "path": "crystal/22x22/actions/agt_forum.png",
+      "sha256": "97a45f2d82b25d8834ea24d1c429ae5d7f35c162f848332bf50224fda8f73af4"
+    },
+    {
+      "path": "crystal/22x22/actions/agt_reload.png",
+      "sha256": "02d751f6fd791b1e42ba7e3b98930516cece4c6d37e872e9c5e43e6d821a7747"
+    },
+    {
+      "path": "crystal/22x22/actions/agt_runit.png",
+      "sha256": "2387bdd37a302bee9f907606d2f74c8cde0b123c7e38999e6fd862b33301a361"
+    },
+    {
+      "path": "crystal/22x22/actions/agt_softwareD.png",
+      "sha256": "c48e8ce826fcbb1a1ea110249cc8c3ba25fa961a7d3ed85dbf89521c4405a9e9"
+    },
+    {
+      "path": "crystal/22x22/actions/cancel.png",
+      "sha256": "76668136ec79fddd1b54a7d15ec75fc113e5bb45c1abfde3582bc18ce8a93cf8"
+    },
+    {
+      "path": "crystal/22x22/actions/cdcopy.png",
+      "sha256": "1b9cb7ba9475a598b8d32a19c8e89839c3b9271b6dadc974e48ddca034444a59"
+    },
+    {
+      "path": "crystal/22x22/actions/clear_left.png",
+      "sha256": "e04200e7782d45041cc5fa2044e7278c9c46349de1b94b65731ad8772f3d847e"
+    },
+    {
+      "path": "crystal/22x22/actions/db_update.png",
+      "sha256": "e00fbf5c2d16e3f05d71f11f6d92e16bf1a6793453ebd716bca167892678d295"
+    },
+    {
+      "path": "crystal/22x22/actions/documentinfo.png",
+      "sha256": "2bf4487ed7af446ce629b47aff3b56588f499aa3e196d60c3c7882c4c9016134"
+    },
+    {
+      "path": "crystal/22x22/actions/down.png",
+      "sha256": "184e21559ed1c8aa48c2a2005d4d6d96c9529a7334a855cec0c336267f4abc06"
+    },
+    {
+      "path": "crystal/22x22/actions/edit_add.png",
+      "sha256": "fc194c4826fc015c6edd583c58b0e7b17f827c60337b71ea5814967cf43688ca"
+    },
+    {
+      "path": "crystal/22x22/actions/edit_remove.png",
+      "sha256": "aa0a3448a04b90e0df7558c5584a380268ce469687d92b33e0d39b278e75ff36"
+    },
+    {
+      "path": "crystal/22x22/actions/editcopy.png",
+      "sha256": "67b349d3f575ff5fb4cc2328df406e5f9862b264eea59707d51f4feac95c3293"
+    },
+    {
+      "path": "crystal/22x22/actions/editcut.png",
+      "sha256": "59a8f9f6e010100a627dbda2e1b5d33fb44e4c35f13c1cc51029d7c4c019f3ed"
+    },
+    {
+      "path": "crystal/22x22/actions/editdelete.png",
+      "sha256": "b59a60189b84d5bf5f47197b7c144d849dcb17d20bcb55ef73ec80da5ea4812a"
+    },
+    {
+      "path": "crystal/22x22/actions/exit.png",
+      "sha256": "002afc8d0d3abd8ca18d578147272359b54c8741cb5f906a040f42a277041fe9"
+    },
+    {
+      "path": "crystal/22x22/actions/fileexport.png",
+      "sha256": "9d56073f9347bab926684ec8087466b19e37018c7ec8de9de507a14cedba9418"
+    },
+    {
+      "path": "crystal/22x22/actions/filesave.png",
+      "sha256": "17a36498bf8ba20a3a983c388190f6a0c9762626346b108db60e4031dd295112"
+    },
+    {
+      "path": "crystal/22x22/actions/forward.png",
+      "sha256": "aa8fe84b805ac4ad419a3e6ced3214f3a72fe7afc496b4d8cb144422cd35329c"
+    },
+    {
+      "path": "crystal/22x22/actions/gohome.png",
+      "sha256": "26d76a5cf4492a469d0e51fe8dd6e7e0a910e650d348c487b772d4f0589a84c0"
+    },
+    {
+      "path": "crystal/22x22/actions/lin_agt_wrench.png",
+      "sha256": "12bb86e7e5919ede59cca3340563afe0bcb2d966d3f0ab4e434fb4c73bd26131"
+    },
+    {
+      "path": "crystal/22x22/actions/multimedia2.png",
+      "sha256": "2bed4f0e3cafa7393c49bd385d66ff85df88aef1ce87d2babb82b3063357672d"
+    },
+    {
+      "path": "crystal/22x22/actions/ok.png",
+      "sha256": "378ee065a499049a9932e83d640dbf70605cd3da6b51616543bc6b3d947dc26a"
+    },
+    {
+      "path": "crystal/22x22/actions/redo.png",
+      "sha256": "36e8a2f8f2f7961ea1a5ceb490694bbd61292044b0dc19f6b4e2e07613d38591"
+    },
+    {
+      "path": "crystal/22x22/actions/reload.png",
+      "sha256": "02d751f6fd791b1e42ba7e3b98930516cece4c6d37e872e9c5e43e6d821a7747"
+    },
+    {
+      "path": "crystal/22x22/actions/stop.png",
+      "sha256": "cdf0ad7deb2b2786383250008568129c8ddd052dacd8cdf46ea3eab9dc931b47"
+    },
+    {
+      "path": "crystal/22x22/actions/tab.png",
+      "sha256": "9619a38b0f7fd875e666bf9a9d75bfd2371916941a3629364f999b22bc33be35"
+    },
+    {
+      "path": "crystal/22x22/actions/todo.png",
+      "sha256": "4bf34febbfac19912ff0c0b4e7557d56c73c4b51c7d1bb64875236b1f3f605b6"
+    },
+    {
+      "path": "crystal/22x22/actions/undo.png",
+      "sha256": "4ce2720d515306e448ea2248c36e4ca1b23e9bf709a0914ec67a2cdaa7e0499f"
+    },
+    {
+      "path": "crystal/22x22/actions/up.png",
+      "sha256": "2b90144b98e8014d18c9da70f5fd26ab0bc52523e8ea903c1681d96381563c04"
+    },
+    {
+      "path": "crystal/22x22/actions/view_left_right.png",
+      "sha256": "0c593fe24d890798b0ca67eda97dd5ed37c62c52a01eaa966f8fb6159014da60"
+    },
+    {
+      "path": "crystal/22x22/actions/view_text.png",
+      "sha256": "83a58f60782858f0e501c8c7bb5ed711ca82e5bade2f9c9f4496adeacdee14bc"
+    },
+    {
+      "path": "crystal/22x22/actions/view_top_bottom.png",
+      "sha256": "85f8047821aed10f2e871bb6871322fb9d1259de44bea0aedb4ddc9ae61707b5"
+    },
+    {
+      "path": "crystal/22x22/apps/agent.png",
+      "sha256": "28e4a7aa5d206d63eb3035fc6b6e2d0e0828b57a3e1abb75abd5a68cc17be5ef"
+    },
+    {
+      "path": "crystal/22x22/apps/aktion.png",
+      "sha256": "86c8bade53f09e5653bc8d664a3344b3b631a9404322b63c12956dee7352ae69"
+    },
+    {
+      "path": "crystal/22x22/apps/blockdevice.png",
+      "sha256": "2f87eb59ebbab52b569a6672f3436d6e20be87a14fdb05c67afb51e74a2fa592"
+    },
+    {
+      "path": "crystal/22x22/apps/calc.png",
+      "sha256": "99ed21c7f3a7bad16e765f38bb685e4067d5aef60b8a4af3ebc4503ad35d69c7"
+    },
+    {
+      "path": "crystal/22x22/apps/clock.png",
+      "sha256": "02a76532248768d34404d3645cdfdbeff7d3dfd0b0c91aa94282dbb5c139620f"
+    },
+    {
+      "path": "crystal/22x22/apps/colors.png",
+      "sha256": "f0049f4b0795f59926de09c8a07725ebf59c4bdf6248811d1694a18375692fe6"
+    },
+    {
+      "path": "crystal/22x22/apps/error.png",
+      "sha256": "3c8501157663c5a063ea3a5c9b30bed7de01eef265182341179894b44c92c18f"
+    },
+    {
+      "path": "crystal/22x22/apps/icons.png",
+      "sha256": "898685546b482ce41641b2dff755e9bf9218fd4796db3a380e1a96e75c2929ac"
+    },
+    {
+      "path": "crystal/22x22/apps/kedit.png",
+      "sha256": "b5a156f420b0a664625f2945dcbc90fe62c140054da39711b954153ce180e446"
+    },
+    {
+      "path": "crystal/22x22/apps/kfm.png",
+      "sha256": "2da365c1f1b1e6b58ad16eb398c5c9c5b43746a83cd45b4f17bac4a879f9cd4d"
+    },
+    {
+      "path": "crystal/22x22/apps/kjumpingcube.png",
+      "sha256": "1c369703ce724858797401d93a59944aea73b5db7f4cca5f626bf21e79685880"
+    },
+    {
+      "path": "crystal/22x22/apps/kmenuedit.png",
+      "sha256": "b7e6d2810fb93480fce9a8f594347e77bbed6f3f54d86bc0ea52a45e1c05ad1f"
+    },
+    {
+      "path": "crystal/22x22/apps/lassists.png",
+      "sha256": "e353587c144e122d03cf64857b77c7ec688f7dcb4511e0a59b453357d896c552"
+    },
+    {
+      "path": "crystal/22x22/apps/layer_input.png",
+      "sha256": "6dcf264925f9b4efef0cf39dcd70151eeb19aa401a3f4d577f4e395c1a5fabce"
+    },
+    {
+      "path": "crystal/22x22/apps/layer_input_output.png",
+      "sha256": "89993e5ac0aa74d8388bfb716b7797233860fc25eb552759d575ad338a93ebd3"
+    },
+    {
+      "path": "crystal/22x22/apps/layer_output.png",
+      "sha256": "aa03f779c29f47c6bcb2bad9fdf1522e2dd6df29bc19ea8b713021c02df387df"
+    },
+    {
+      "path": "crystal/22x22/apps/software-development.png",
+      "sha256": "c48e8ce826fcbb1a1ea110249cc8c3ba25fa961a7d3ed85dbf89521c4405a9e9"
+    },
+    {
+      "path": "crystal/22x22/devices/unmount_overlay.png",
+      "sha256": "95e368d213f181d1dad44da4c59827056345fb28c4dd0bb30e054bf9602d7795"
+    },
+    {
+      "path": "crystal/22x22/filesystems/file.png",
+      "sha256": "3c096ce6c363992634868dc1802bf8f9941e8b26c12b0698dac0f0d2a4426128"
+    },
+    {
+      "path": "crystal/22x22/filesystems/file_locked.png",
+      "sha256": "ac3ab80f5c69a1d27cb3c486bf9ab7e85d45652ece7bba33c00cae623dbb4356"
+    },
+    {
+      "path": "crystal/22x22/filesystems/folder_images.png",
+      "sha256": "e692e8b4d8379e1ab8a3ae8dc6814407de3fa02aa76cf7872086e58eafbb30ef"
+    },
+    {
+      "path": "crystal/22x22/filesystems/folder_music.png",
+      "sha256": "795d8b391fb9671e610ebef7314d6565855bf2c442ff1d6ab1c0fb732a8639a5"
+    },
+    {
+      "path": "crystal/22x22/filesystems/trashcan_empty.png",
+      "sha256": "91ab1750a2a8fef2776aeb6a3790e8ecf84d6e535f4741b890e17bd263aefc7c"
+    },
+    {
+      "path": "crystal/22x22/mimetypes/font_bitmap.png",
+      "sha256": "c04d6a494e05af81b49d77f39d24bc4bd2a4cfea482db9733fcbb74a5906bb4f"
+    },
+    {
+      "path": "crystal/22x22/mimetypes/gettext.png",
+      "sha256": "26b58de627a7617a8c3c539ceab535f88d6b0a40e0b3c36239161f8d2f90da7d"
+    },
+    {
+      "path": "crystal/22x22/mimetypes/log.png",
+      "sha256": "f0f593f43e6733f38b9acd122b3cafe1704c705c05897a1b62f9c11b6d5b61d8"
+    },
+    {
+      "path": "crystal/22x22/mimetypes/man.png",
+      "sha256": "813f9b3af7c6ba7a97a981ff1f348f3df396c27d42e9ac194ca7ac5fa97d4633"
+    },
+    {
+      "path": "crystal/22x22/mimetypes/midi.png",
+      "sha256": "e696f4c17d1465015a8a52ca74380e1ddd006e83051eb487f548d5eee8645ab3"
+    },
+    {
+      "path": "crystal/22x22/mimetypes/pdf.png",
+      "sha256": "4de28114b42c48c9ecc273a2a379f7b03ea7ed6f852f8d429f14fb7f62b64009"
+    },
+    {
+      "path": "crystal/22x22/mimetypes/shellscript.png",
+      "sha256": "8b7e852813e9e0e496137c1c619e6c499017656d5eae3ab85724e699ec977255"
+    },
+    {
+      "path": "crystal/22x22/mimetypes/trash.png",
+      "sha256": "2cfeedef621570e1c2d9c27acfc736478bb98d63106b6f05a90c41e054ef9802"
+    },
+    {
+      "path": "crystal/32x32/actions/1leftarrow.png",
+      "sha256": "2a9d2f09fc6dee21f1fde2525c8cb6292889dcde5ed04c27e81b97a9680683aa"
+    },
+    {
+      "path": "crystal/32x32/actions/1rightarrow.png",
+      "sha256": "bd7b164ae371a9f94643a3706b5a1f52d2f87a60c9d22b8da45936130f735379"
+    },
+    {
+      "path": "crystal/32x32/actions/2leftarrow.png",
+      "sha256": "c5de24bb2360c45f2eabbdfdf92ff4fe06bb97cb75ebc5897602bb357d6d7ec2"
+    },
+    {
+      "path": "crystal/32x32/actions/2rightarrow.png",
+      "sha256": "c88d9143153485fb9ee38c9458bb9f0bd79dff592fd385793cdd54061d758ce8"
+    },
+    {
+      "path": "crystal/32x32/actions/add_group.png",
+      "sha256": "54e197a150deea3753c7fbae2481d8552a011b218238571fe6a140567ee3f825"
+    },
+    {
+      "path": "crystal/32x32/actions/agt_forum.png",
+      "sha256": "28424f534209cc30960a585cb1cea22a0eeb544f1f98f3e18cac2fe42050b719"
+    },
+    {
+      "path": "crystal/32x32/actions/agt_reload.png",
+      "sha256": "851b89d4d86bfad8d4843b2bfb653152d250ba72549e2a9458651c52468802cf"
+    },
+    {
+      "path": "crystal/32x32/actions/agt_runit.png",
+      "sha256": "46ec1c929c4692d68a5d897f359ef6859b7048fe990159cf3802582094be70f6"
+    },
+    {
+      "path": "crystal/32x32/actions/agt_softwareD.png",
+      "sha256": "7cdecb0f80a8231c23d066dedbfa42b5a3abb8b8b0eeb7d5774117c4419ab3bc"
+    },
+    {
+      "path": "crystal/32x32/actions/cancel.png",
+      "sha256": "402c12d8728a37b7f843cbef95f0e08f4304e49d993f5b1be11391f67f2b237a"
+    },
+    {
+      "path": "crystal/32x32/actions/cdcopy.png",
+      "sha256": "9fc301a30b0abc051fdc174b461aa70297bc30df1c2c5bd4e33abb6fe6c0a6cc"
+    },
+    {
+      "path": "crystal/32x32/actions/clear_left.png",
+      "sha256": "04d7400a6624628b3cef744b094b7dfdc9c4e0afda43cb692cb4d48d2e0bd98c"
+    },
+    {
+      "path": "crystal/32x32/actions/db_update.png",
+      "sha256": "13eb681eac444f9099c0c4f826eb982c87a64894185335fbf2d784ae4107a047"
+    },
+    {
+      "path": "crystal/32x32/actions/documentinfo.png",
+      "sha256": "42a9fa12b79fc77158eb5fc7848916127f7357732e82ca1d5976ba4d9ba17b69"
+    },
+    {
+      "path": "crystal/32x32/actions/down.png",
+      "sha256": "a9bc0c2f0645adb27d41381eed7604e4ced3ce96a5f9e7750ef9f00cf8fb51a6"
+    },
+    {
+      "path": "crystal/32x32/actions/edit_add.png",
+      "sha256": "5b3fbbcbc6a4a2379b0bd337c4a9d92d8799aebfb58304b4cb29972e88526469"
+    },
+    {
+      "path": "crystal/32x32/actions/edit_remove.png",
+      "sha256": "e186bfbe6e51f9414942c78a5c63fe8db326af17d30c9bf61d6349637566579d"
+    },
+    {
+      "path": "crystal/32x32/actions/editcopy.png",
+      "sha256": "0fdaf66f00c1c5e6815dad6b6779cb9ba3ca035dc5240bda21543a3a336e0bb8"
+    },
+    {
+      "path": "crystal/32x32/actions/editcut.png",
+      "sha256": "ab5bcb05e004066f731f74364c434e4be445675b3afd7a57cd68fba31560de0b"
+    },
+    {
+      "path": "crystal/32x32/actions/editdelete.png",
+      "sha256": "2385ff7d4c81a6056c1ff1e70bed0638aa36a4b0726b2c47bfdd2abee47d81eb"
+    },
+    {
+      "path": "crystal/32x32/actions/exit.png",
+      "sha256": "dea48574eb3a6cb8b07f1f83dbbdb47dbdfef7b77fb57f412e0326b283804cd1"
+    },
+    {
+      "path": "crystal/32x32/actions/fileexport.png",
+      "sha256": "d735aed141eca290fd47eadadea6a2ebd1c092c237ea0471e6f7cdffe0a3a616"
+    },
+    {
+      "path": "crystal/32x32/actions/filesave.png",
+      "sha256": "c3f0036ef5699ac8f399dad9ad7cfb00ef20d024f8d172aa3e0c386ffd680107"
+    },
+    {
+      "path": "crystal/32x32/actions/forward.png",
+      "sha256": "e687d3cb99e3c63c25b14def70e9946805a862cccec006b3731e60ebb04e7478"
+    },
+    {
+      "path": "crystal/32x32/actions/gohome.png",
+      "sha256": "95d33fe6bcdf89cf53c0a4785cfa46af20ad1f6504b55182cca2cf542cc4c247"
+    },
+    {
+      "path": "crystal/32x32/actions/lin_agt_wrench.png",
+      "sha256": "2121456eb9a12fb39b30e3952e5ce26d70e489e3e5d44b8d6dfc763dc07a5614"
+    },
+    {
+      "path": "crystal/32x32/actions/multimedia2.png",
+      "sha256": "e7ff81e8a79c945b8dd9c1564e5cfeb65cdcf820454eb819e3191f4015d4c1cb"
+    },
+    {
+      "path": "crystal/32x32/actions/ok.png",
+      "sha256": "ca071b7bf20c537b8b727f497dc439015828f3dab604d301a26b17fdec6a3404"
+    },
+    {
+      "path": "crystal/32x32/actions/redo.png",
+      "sha256": "a031bdf555359a885bac4e7748966edf979e7441f37154ac1a8dee950f700b4b"
+    },
+    {
+      "path": "crystal/32x32/actions/reload.png",
+      "sha256": "851b89d4d86bfad8d4843b2bfb653152d250ba72549e2a9458651c52468802cf"
+    },
+    {
+      "path": "crystal/32x32/actions/stop.png",
+      "sha256": "819ae29a59539ea3614ab2a894c95a529d05ec77f145ca636beca58d7afc709b"
+    },
+    {
+      "path": "crystal/32x32/actions/tab.png",
+      "sha256": "0ff7b81b43868bb48d1817cee2b8399a028de688e5ef8e0b1459000140bda12a"
+    },
+    {
+      "path": "crystal/32x32/actions/todo.png",
+      "sha256": "d989198bdb8e16d76009e0e56a0675f76955f89fe7824ee5f76ba367b40efa98"
+    },
+    {
+      "path": "crystal/32x32/actions/undo.png",
+      "sha256": "b094c923a91d5b9a18adebe673e771d595d30bb674607d03f8b504e83ea0871a"
+    },
+    {
+      "path": "crystal/32x32/actions/up.png",
+      "sha256": "40f63d9c1a89e0259047d3a1a9cfed0c4cc0422c08342b2ae3b16eaf05734873"
+    },
+    {
+      "path": "crystal/32x32/actions/view_left_right.png",
+      "sha256": "70f6e4ffcb4d79fbdecafd3c67d81bcc5018af8e9ee757a764d01d42eede061f"
+    },
+    {
+      "path": "crystal/32x32/actions/view_text.png",
+      "sha256": "faac9b5e7acf9a799686f11ce8c190534c9c626aea8d60077eae2d4be58b9ad0"
+    },
+    {
+      "path": "crystal/32x32/actions/view_top_bottom.png",
+      "sha256": "c39f5fad8ccdf4104e2649be0a9c54432a194104fe1a5266345052a32c74d3b4"
+    },
+    {
+      "path": "crystal/32x32/apps/agent.png",
+      "sha256": "0b1ea1a1a3559350401e8651793f01706b79501217dd20b22eb97329c8f41636"
+    },
+    {
+      "path": "crystal/32x32/apps/aktion.png",
+      "sha256": "4a270c8fc8fd7901d7e4bede992701036170d1d4eb95adbee0f09d86ff6fc899"
+    },
+    {
+      "path": "crystal/32x32/apps/blockdevice.png",
+      "sha256": "38ed18e3af6ab31569fbb830819be3d466f1e4c4528ae04a75125285307780c9"
+    },
+    {
+      "path": "crystal/32x32/apps/calc.png",
+      "sha256": "14967ef14e5e3d9a1b4e583e2bd414135a019fbf135118301602cba3ee1420b1"
+    },
+    {
+      "path": "crystal/32x32/apps/clock.png",
+      "sha256": "4f408f3a745b34e6fd328c197f33b23355edd906fd21035a5b8b0832f04f1336"
+    },
+    {
+      "path": "crystal/32x32/apps/colors.png",
+      "sha256": "5b90eb334e198d18f3ea1e48adbd3cbcfaf2545a4bc24e10e7c861b136e04c67"
+    },
+    {
+      "path": "crystal/32x32/apps/error.png",
+      "sha256": "16cdbf1d422e16e59bacd0cb9144ae98fe485326073915d73e01f2323f9e4a1f"
+    },
+    {
+      "path": "crystal/32x32/apps/icons.png",
+      "sha256": "6f8a064e641d5ca11689f0492b3aa7282c8b1b35d8cd43f01eee8c1b1eab4461"
+    },
+    {
+      "path": "crystal/32x32/apps/kedit.png",
+      "sha256": "c980094d9e6a5d61b42f6705d5192f7fefc6ff0b8d087cf3e51ae90ac0c5c940"
+    },
+    {
+      "path": "crystal/32x32/apps/kfm.png",
+      "sha256": "8bec4e684c1a299c360ad907822fdd1a1fa28420c183c8134931caea55229db8"
+    },
+    {
+      "path": "crystal/32x32/apps/kjumpingcube.png",
+      "sha256": "ee5917d67f10c3676ad983ff9a450dbd81025718efa5c879b2968486d75259df"
+    },
+    {
+      "path": "crystal/32x32/apps/kmenuedit.png",
+      "sha256": "35f3287b1376ce7a94393005d69f96b485ab3c994dd1ec68bf2be5e58aa727e3"
+    },
+    {
+      "path": "crystal/32x32/apps/lassists.png",
+      "sha256": "15b157ed7143941593f5bd7800c99ebd7c33bb5b401a0c8270abb0f7b34e33af"
+    },
+    {
+      "path": "crystal/32x32/apps/layer_input.png",
+      "sha256": "4aed8ddcfe894f4414cf975711127739124036f0c26f1a615569f32ff0181f67"
+    },
+    {
+      "path": "crystal/32x32/apps/layer_input_output.png",
+      "sha256": "459ac680e6e8f799cced2327c0c602b6f6d22fc7d51fb20809fac665f24c3cfd"
+    },
+    {
+      "path": "crystal/32x32/apps/layer_output.png",
+      "sha256": "c8fc256e7aabbc11e92108256c30b33ce856ca66053aac91666d20c06ac60c30"
+    },
+    {
+      "path": "crystal/32x32/apps/software-development.png",
+      "sha256": "7cdecb0f80a8231c23d066dedbfa42b5a3abb8b8b0eeb7d5774117c4419ab3bc"
+    },
+    {
+      "path": "crystal/32x32/devices/unmount_overlay.png",
+      "sha256": "852f6766cd40c1acc5c458719b256ac34d95bf7e2976e4fa343edb28c23db82a"
+    },
+    {
+      "path": "crystal/32x32/filesystems/file.png",
+      "sha256": "7e2be1d47218cee4c8374fcc7371f91e3b3d7db8ad76340813061e2cf3351378"
+    },
+    {
+      "path": "crystal/32x32/filesystems/file_locked.png",
+      "sha256": "12900905e72b64ec11ca320d97f0637dda0a9d12e168e6a57b9c184e4b066f2f"
+    },
+    {
+      "path": "crystal/32x32/filesystems/folder_images.png",
+      "sha256": "2720a120a900fc02c35a241151c6f22500d096b341d8e6c3a033e0ac64537252"
+    },
+    {
+      "path": "crystal/32x32/filesystems/folder_music.png",
+      "sha256": "627bb61b371f1bbbaf99ea170138473489b2e5b608badec5703378f74b737a75"
+    },
+    {
+      "path": "crystal/32x32/filesystems/trashcan_empty.png",
+      "sha256": "1863c9493042652540624cb08cbdf47b9b3c297f08b2720ec77e5067f44bb050"
+    },
+    {
+      "path": "crystal/32x32/mimetypes/font_bitmap.png",
+      "sha256": "1144d8bd8d37fbffc98bf128164be42e51ce6f470a2ad4bbeafba590abca5d49"
+    },
+    {
+      "path": "crystal/32x32/mimetypes/gettext.png",
+      "sha256": "e96a7a9c680eb3ebc0b9fa4dac74a3098e50e660b769d94cc08fd9ac156e85a2"
+    },
+    {
+      "path": "crystal/32x32/mimetypes/log.png",
+      "sha256": "e6035e6cf51074cdf86d8e3769918644be0107a12198753ad7d8d8843cb858f1"
+    },
+    {
+      "path": "crystal/32x32/mimetypes/man.png",
+      "sha256": "e715dfae5ae9cf8f0656de93f5ade90fe7b793e8adf469eb31ad3be0b48fb7db"
+    },
+    {
+      "path": "crystal/32x32/mimetypes/midi.png",
+      "sha256": "8115538c79ad9a2957a7f710915bca12bd162dd1efea0d12f3e8a876c69f9600"
+    },
+    {
+      "path": "crystal/32x32/mimetypes/pdf.png",
+      "sha256": "a5397385ba25ec83e5ce148eabcb2a01af648c2360bdd6fda541a67b44e47d25"
+    },
+    {
+      "path": "crystal/32x32/mimetypes/shellscript.png",
+      "sha256": "cb5cc3b93e18914aabfb2094059689f00f739957a7bf9e340e01528ebaf7e604"
+    },
+    {
+      "path": "crystal/32x32/mimetypes/trash.png",
+      "sha256": "f2684db9773a44e29bd948e3294afc5f06a1fc58979fe326e1669848e89addf1"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/resources/SampleBrowser.properties",
+      "sha256": "23dc852bd2105e8e0daa158258b60b2c4e7cb24d74a8d5bcce1895e498e2c9a6"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/resources/SampleBrowser_fr.properties",
+      "sha256": "a0d2f32215201a761936c28ce169eb14450ccee523f8adce6ab738448279daf5"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/resources/SampleController.properties",
+      "sha256": "75aed5162fa345edb393643da8e0c6058081eda117b189b1363fdb4ddd7c9ff4"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/resources/Trainer.properties",
+      "sha256": "f349d577d1a73b5008d3dda3fad9f045f2a52884506a843d6fa397e35882c667"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/resources/Trainer_fr.properties",
+      "sha256": "26a143d9b6a3680555bf5ba0020507094f09b65e0205099d11274d06f667e20d"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/resources/TribeMenu.properties",
+      "sha256": "be5eed6ad36ed59751b5237af94e5d8464faedb22a1d4fb668b846079dbdbfea"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/resources/GlyphBoard.properties",
+      "sha256": "25edae15c630b9ed38cd8fe3543d12f52293a73517e00748f9d95db3969e23d0"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/resources/GlyphBoard_fr.properties",
+      "sha256": "0dbf9513a3be69937d98f58bbfd7dbe58af1860e651bb3d9470389b2a279364c"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/resources/ShapeColorChooser.properties",
+      "sha256": "74b7dfb5d6faaf6ca88061a2344ff0452d83c3ca8ede988ad9323dea8d213d30"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/resources/ShapeColorChooser_fr.properties",
+      "sha256": "ff95223811e2b8ec69690e7de628c15a2ad8ace4f09fddaa315efa5a49385f80"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/resources/SymbolGlyphBoard.properties",
+      "sha256": "a22adecedbf2f96a8efc028088d6d2b0fc0062c2895c0e4348528d061dd5f199"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/resources/SymbolGlyphBoard_fr.properties",
+      "sha256": "e391ffb75e7290e2025bd069d3b8e40e880d6b36d3fe3f6a12598a4b2fa85c1a"
+    },
+    {
+      "path": "org/audiveris/omr/lag/ui/resources/SectionBoard.properties",
+      "sha256": "7d6f490a309bab269f08f216e5a9c805ea4be4b0b37b5b03e744526239334041"
+    },
+    {
+      "path": "org/audiveris/omr/lag/ui/resources/SectionBoard_fr.properties",
+      "sha256": "d0e515174073203f58a24ef162e973b35fb0036a89657a1f3207ad9875f0cbdb"
+    },
+    {
+      "path": "org/audiveris/omr/plugin/resources/PluginsManager.properties",
+      "sha256": "097e7f39bcca3a6ab256744ca271cf77fdf3bc3eb22da7831f8dfc66d6857eac"
+    },
+    {
+      "path": "org/audiveris/omr/plugin/resources/PluginsManager_fr.properties",
+      "sha256": "f5c2d72573bbfd8b3ddba031c4ece19fa8a2c3407cec90a83194a0ad845c9da8"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/resources/BookParameters.properties",
+      "sha256": "8d8c1905873150bb5463df211c876660e85fe7ed07bbce77d4a1bd5ecd7c5d0a"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/resources/BookParameters_fr.properties",
+      "sha256": "dd9427727aa6c5a9778a609dc3c748dcd901ff816cb492f4275b7e3c2886c28d"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/resources/LogicalPartsEditor.properties",
+      "sha256": "fd40993f6c12a86ec0876807a92803ec6157e085ee701163cdfe2cc1e8017136"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/resources/LogicalPartsEditor_fr.properties",
+      "sha256": "44c41257125bc42530818e7af28169d8918c5714b91331a83503e71002b7ccb4"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/resources/SheetScaling.properties",
+      "sha256": "053de21ced63bf6150f27afadc399c3fb74142ffcc08d3f15e0f89d10c6b6c75"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/resources/SheetScaling_fr.properties",
+      "sha256": "c91b89cd338101895b22c26990252d1acf5156f5fa676dbfaf0128953fbea42e"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/resources/XactPane.properties",
+      "sha256": "7a5840e61ca5c72d15704ba6d8fc5682b6595d7fff5411abf64a6e022d61237c"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/resources/XactPane_fr.properties",
+      "sha256": "d592ca6bc7c17af0b432208d0063ddd057554c3811fd49ad99e3884599335fd5"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/resources/Versions.properties",
+      "sha256": "7dde53dc54680691fcaf00aeba379aa9d18fd2014918ee36e533bf02e3c01886"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/resources/Versions_fr.properties",
+      "sha256": "b27fcbc8f5e978b98d8a6d543ab6d694183eb9939669f2f7a7c811bce680044c"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/BookActions.properties",
+      "sha256": "76821a54c68daa701afa344d3c0be4a99f934c5fc964b69fc3044e3a89104341"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/BookActions_fr.properties",
+      "sha256": "713d745e0e4c0f575594ea1be34fd46cf05a6d81510be7ac03aaac980a63da68"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/BookBrowser.properties",
+      "sha256": "76e126091bbec5ab038a678b34e705874dbb2771555bbd0d00335a7b4c654ffc"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/BookBrowser_fr.properties",
+      "sha256": "2193e3dc74d787792f38041b9e32b64d0bea7e94020423c9b0d0bccc982779d7"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/SheetPainter.properties",
+      "sha256": "eb00a2b51dcc81adf91aa8fa71108af691e8423d2a445ed798b0b4263e8d8119"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/SheetPainter_fr.properties",
+      "sha256": "20a617d2cc31fd6808175ea0fcfc9899559acbea824aaf4e4b3d880fc34f4f51"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/SplitAndMerge.properties",
+      "sha256": "fd841ff81d049a1f09c351cd5ac6501884bbef71fac37be0be1dfea123d05dcd"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/SplitAndMerge_fr.properties",
+      "sha256": "5ab44a9183f884c5b89376a643d610541db8e44d19623c8e1766b44f9b82933e"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/StubsSelection.properties",
+      "sha256": "43a40c88a445e7f1fd30797d1d0eae7b099dc0e4622c2f5aa0e247f55b0bf752"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/StubsSelection_fr.properties",
+      "sha256": "aad3eef7a6a47bbfe345611633fca49f85dfb2d9bb6ce0ab6f595ac34eae68dd"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/resources/InterBoard.properties",
+      "sha256": "aa34d8dbb468b72f62c89f73c5d156b5af48397bb6ffc932e51a1991b43b2014"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/resources/InterBoard_fr.properties",
+      "sha256": "92b8397827c69a841ad6ffc7d0cd12b1b3b6cb5e30aa3188d4d82c9fa40461de"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/resources/ShapeBoard.properties",
+      "sha256": "91aaacfbcb05722bf7a460d9db69527dd8f9982f9e13a56a98b2f6da22bae4d7"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/resources/StaffSelection.properties",
+      "sha256": "997698f92ce1a29d2a0b7ad4bcf79e36b2187cc03979df8ed65463b456e59265"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/resources/StaffSelection_fr.properties",
+      "sha256": "20def759c5326c0ba9c2f568a8f12091a9e4c9131d971e53fa800f2982bcbb1f"
+    },
+    {
+      "path": "org/audiveris/omr/text/tesseract/resources/Languages.properties",
+      "sha256": "d52ee822ded2023da6ecf1243ed5d88a709deee61f066d851197addc68b3d26d"
+    },
+    {
+      "path": "org/audiveris/omr/text/tesseract/resources/Languages_fr.properties",
+      "sha256": "bba0adc64d3a9f87b9a011882b2db5fa0abf37ea0e9aff19bff3fd3b7d965d35"
+    },
+    {
+      "path": "org/audiveris/omr/ui/action/resources/Actions.properties",
+      "sha256": "418e4c790312746ddf554df9a136cfdb873c0f966906928f4a72dce92b9826f9"
+    },
+    {
+      "path": "org/audiveris/omr/ui/action/resources/Actions_fr.properties",
+      "sha256": "8dea12dd1b9ea5b55dcfe71d51dcc46e1de7a10986746770164c3fc3d770b890"
+    },
+    {
+      "path": "org/audiveris/omr/ui/action/resources/Preferences.properties",
+      "sha256": "54500671308070b444a5ebf7e4f5e95c4383f03b69cf76f638515dadd5e1c27e"
+    },
+    {
+      "path": "org/audiveris/omr/ui/action/resources/Preferences_fr.properties",
+      "sha256": "82b81de1750b8d5a7ac87dec309e432ffe68ff37e1a4cca2076ca4489f84ae5c"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/AboutAction.properties",
+      "sha256": "7cca70432c2b524260936ef7455194817937168f43371c76fb7fc17256513f03"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/AboutAction_fr.properties",
+      "sha256": "ae9cfc574862fc4fe9de2f81098a88e9ff36d048872f9c25b9b258fabd4336bb"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/Board.properties",
+      "sha256": "a3e30d16ab1f93f4485d58e9d9fff2b271f4ad24d3b6c204ed77b73d97313f8c"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/Board_fr.properties",
+      "sha256": "4d48eff1abfe2af59d08fb7596b4c7c124bfb3aec94ca74b3b254f9444fba91a"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/ConstantsUI.properties",
+      "sha256": "5d7e6148616efd414a19dbf065d95b07a989b870a8bac56822decab72f161c0c"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/ConstantsUI_fr.properties",
+      "sha256": "92d5e3f660bf8cafe5aebc1ff0f7e719c94c740f15cb72c0223faf824514e335"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/EntityBoard.properties",
+      "sha256": "6db694418c88ebc2440605721b0dc19a390aeb29ea015ded7cbfa6ea44a20836"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/EntityBoard_fr.properties",
+      "sha256": "28143be90398c0e205c63c04f4ca80df944ba533a3340f67bf959a58a2be4827"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/GuiActions.properties",
+      "sha256": "582ae768ca81160c532a94081559a78af609ed8e80ff4b16e9cd20bb5d250c06"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/GuiActions_fr.properties",
+      "sha256": "ea199e735ff00e64f4aa93c492d1f4df745e963d2839242919f0af56d581519a"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/icon-16.png",
+      "sha256": "a686bcd282dd4dbb1a1c9fa1210ca5a1c3778a7decee9aae68d539132abfcaeb"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/icon-24.png",
+      "sha256": "051be0e281aa46419e2553c7150b8506f2c1e389d5c287573a5b1708bc4a94cc"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/icon-256.png",
+      "sha256": "507f823a89e086f84866d710cf3d92678913ba4b53802d177a2bda19759c9c75"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/icon-32.png",
+      "sha256": "166c6f0cc27da7179fcf154e07687337a719f546a5ff27b91bb931520032d5ce"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/icon-48.png",
+      "sha256": "e6f6c900eaf693306c4c6684165841aad6599c7ff73d991c4b6b49f1f9823828"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/MainGui.properties",
+      "sha256": "74e7ff7dc45762ca293166d4ddb7ef81f27471ee4b9999ba73c92e7014e69de7"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/MainGui_fr.properties",
+      "sha256": "fe5205628de11a52852c0646325d1a9b5f6b3e3ebdc04cd7133a3461d640db3f"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/MemoryMeter.properties",
+      "sha256": "439f2bb0f5a5f0da4bbfb60d6370cb7dd5b3130f736be67e66e8953616d51490"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/MemoryMeter_fr.properties",
+      "sha256": "7c66cc66c267143cae0fc4ed0490e3384c0d7506078b26ac020e69f5eaf35c9b"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/ViewParameters.properties",
+      "sha256": "124fcc9f1e5073257a982a62cbb7cd6170e64d1ddbf72f97cdb3d0ba70d0640c"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/ViewParameters_fr.properties",
+      "sha256": "a1892f39803584338ceeec4135eaf58fbf28b75bc06c40606d16bf70983d4071"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/resources/SymbolRipper.properties",
+      "sha256": "78097bfa14832340fc8d18d5c24465d524da399dc058e90fa2572ac99285784d"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/resources/UIUtil_fr.properties",
+      "sha256": "32c2bbe53fdb64d73e096cf6ca4cb93edcf4cf3a0044126248e0de861cd44483"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/resources/UserOpt.properties",
+      "sha256": "7a282e72896e93fbb64d4af6bf5cb503fde724e8d16600a40b62b12efa3ef6f1"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/resources/UserOpt_fr.properties",
+      "sha256": "b72baa0812ae5a15bb053900b8053f7ce64bc70d9284e7496c58fb1230d11000"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/resources/WaitingTask.properties",
+      "sha256": "b010c21846a6b17185dada5bdf08f3246fc6b793e130959157f0b3a6afb6900b"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/resources/WaitingTask_fr.properties",
+      "sha256": "671cb64d07e9d982205d8050ee4daa83decadeb7db45518a4157bfb99ad2810f"
+    },
+    {
+      "path": "res/alias-patterns.xml",
+      "sha256": "50168da367fbec922716ec948132a94265bee60e7a03e4206267e6721fbc7e9d"
+    },
+    {
+      "path": "res/all-icons-256.ico",
+      "sha256": "fa42d384704e072ba0a5b39897e5d27202d03d61d4a989b1a2c0126156844c8b"
+    },
+    {
+      "path": "res/basic-classifier.zip",
+      "sha256": "327194c47116a8ebf5771d04cea08a4e563ec93d2955e1efd990a54a9245f29e"
+    },
+    {
+      "path": "res/Bravura.otf",
+      "sha256": "dca2d90c88437a701b1c2e71fa54e76f9fa41d7deee935d74dc871ea66ecfdd2"
+    },
+    {
+      "path": "res/drum-set.xml",
+      "sha256": "6ea4ef15fbf560a5fa80028d6ae5196428abc949b49324158c864ba8f4708ff5"
+    },
+    {
+      "path": "res/icon-256.ico",
+      "sha256": "21532edaadc9b5a2a3e7e5c2d32185cb24ca5f7a0633af38df5de943fb00c273"
+    },
+    {
+      "path": "res/icon-256.png",
+      "sha256": "e4f0b3f7753d108c7ff59106b02a722b9281ca7ae5fb371bd4e8c12224c07ed6"
+    },
+    {
+      "path": "res/icon-50.gif",
+      "sha256": "897817bf0374e1a9a8d71e5d43299be0c781f879e0982f3346e1826907c9683f"
+    },
+    {
+      "path": "res/icon-50.png",
+      "sha256": "0a053d5ae5fe8c1d1ab1233d104a789dee48c6fb749a247722496cb8a65d0c61"
+    },
+    {
+      "path": "res/icon-64.jpg",
+      "sha256": "91780443ada7d2d072d66677c50237484dc83291b6fb2dfc93fc252857af51e0"
+    },
+    {
+      "path": "res/icon-64.png",
+      "sha256": "d2e414a720e168b9311387a9d0398b9a65369f84ecae7bf960870eb39ae0fa8c"
+    },
+    {
+      "path": "res/ISO639-3.xml",
+      "sha256": "d5c5f6d5d8be3755f5828a2f97eb1b5e95086c1263832a6483d308d477a4a61a"
+    },
+    {
+      "path": "res/Leland.otf",
+      "sha256": "cacca69cb750d851023d52a8e41d3373904aa82afc7247085f37d4ee6823506c"
+    },
+    {
+      "path": "res/logback-elements.xml",
+      "sha256": "d97d39700db84b2b8e1cf89c8e5deea5861825dfed98289f10b407361551f700"
+    },
+    {
+      "path": "res/logback.xml",
+      "sha256": "7d2b5b5fd7f8ff9eb2c7832f56cba6b2b1dcff1d96d8038e59d8f1ff677ea993"
+    },
+    {
+      "path": "res/shape-shortcuts.xml",
+      "sha256": "0fca4494ff40c34e9d327512c175ad8bfcedd0c900cd9ec99f0ae0ecdfbb1ca6"
+    },
+    {
+      "path": "res/splash.bmp",
+      "sha256": "94750172c2ccf4b24545adcd496f2270d278c498c2a65b23acfe721840921561"
+    },
+    {
+      "path": "res/splash.png",
+      "sha256": "812de1bea64571b88da1eada465e0f278512c9757f2be22efc9faaa77e7b7693"
+    },
+    {
+      "path": "res/system-actions.xml",
+      "sha256": "d105ae92bbfbc1624b5586bf2aa8938b2a7647f6207b0e01a54a8aee4e1b0e67"
+    }
+  ],
+  "excludedDependencies": [
+    {
+      "name": "jai-core-1.1.3.jar",
+      "sha256": "8b696cf067533545f44c2f68339e24ab1a2669153ed2081aa5be8749f4d592bf"
+    }
+  ],
+  "exclusionReason": "Legacy JAI is unused by original Audiveris 5.11 recognition; not needed to compile and not distributed in the Android/source release.",
+  "excludedResources": [
+    {
+      "path": "res/FinaleJazz.otf",
+      "sha256": "a8ea0408ef7628ca38ae29eaa1b4357d2b0bf11747f6eee3c5f9ed5cca358e08",
+      "reason": "Not redistributed: unverified independent font/version permission; default Bravura recognition is retained."
+    },
+    {
+      "path": "res/FinaleJazzText.otf",
+      "sha256": "b3421c9171d41a5c7e24c772848c87af695f012cdfab2f849d86829435a8baff",
+      "reason": "Not redistributed: unverified independent font/version permission; default Bravura recognition is retained."
+    },
+    {
+      "path": "res/JazzPerc.ttf",
+      "sha256": "310ef24d859055f1ba026fe3a86359eb3be1e3ebbcac6cb9029281952e958538",
+      "reason": "Not redistributed: unverified independent font/version permission; default Bravura recognition is retained."
+    },
+    {
+      "path": "res/MusicalSymbols.ttf",
+      "sha256": "07fb37d9fd2c6ccceb1124d0e9e7aa8a4ffe03ae2f0a3bff5e620b241b59d5cc",
+      "reason": "Not redistributed: unverified independent font/version permission; default Bravura recognition is retained."
+    },
+    {
+      "path": "res/Primus.ttf",
+      "sha256": "25f73922f6462d50a250e98cbb3b69909a7546eae8167e99592c3d641b80facd",
+      "reason": "Not redistributed: unverified independent font/version permission; default Bravura recognition is retained."
+    }
+  ]
+}

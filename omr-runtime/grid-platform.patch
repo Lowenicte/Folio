@@ -1,0 +1,54 @@
+--- upstream/GridBuilder.java
++++ native/GridBuilder.java
+@@ -89,10 +89,7 @@
+         barsRetriever = new BarsRetriever(sheet);
+         linesRetriever = new LinesRetriever(sheet, barsRetriever);
+ 
+-        if (constants.showGrid.isSet() && (OMR.gui != null)) {
+-            sheet.addItemRenderer(barsRetriever);
+-            sheet.addItemRenderer(linesRetriever);
+-        }
++        /* Desktop-only display omitted by the Android adapter. */
+     }
+ 
+     //~ Methods ------------------------------------------------------------------------------------
+@@ -116,30 +113,7 @@
+             linesRetriever.createBothLags();
+ 
+             // Display
+-            if (OMR.gui != null) {
+-                sheet.getSheetEditor().refresh();
+-
+-                final SheetAssembly assembly = sheet.getStub().getAssembly();
+-
+-                // Inter board
+-                assembly.addBoard(SheetTab.DATA_TAB, new InterBoard(sheet));
+-
+-                // Filament board
+-                EntityService<Filament> fService = sheet.getFilamentIndex().getEntityService();
+-                assembly.addBoard(SheetTab.DATA_TAB, new FilamentBoard(fService, false));
+-
+-                // Filament view?
+-                if (constants.displayFilaments.isSet()) {
+-                    final FilamentView view = new FilamentView(fService);
+-                    view.setLocationService(sheet.getLocationService());
+-                    assembly.addViewTab(
+-                            FILAMENT_TAB,
+-                            new ScrollView(view),
+-                            new BoardsPane(
+-                                    new PixelBoard(sheet),
+-                                    new FilamentBoard(fService, true)));
+-                }
+-            }
++            /* Desktop-only display omitted by the Android adapter. */
+ 
+             // Retrieve the horizontal staff lines filaments with long sections
+             watch.start("retrieveLines");
+@@ -159,6 +133,7 @@
+             throw se;
+         } catch (Throwable ex) {
+             logger.warn("Error in GridBuilder: {}", ex.toString(), ex);
++            throw new IllegalStateException("Native GRID failed", ex);
+         } finally {
+             if (constants.printWatch.isSet()) {
+                 watch.print();

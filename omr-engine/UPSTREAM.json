@@ -1,0 +1,4707 @@
+{
+  "version": "5.11.0",
+  "commit": "9e1e55cd2746037d059345881c53e6a6754bffbd",
+  "source": "https://github.com/Audiveris/audiveris/tree/5.11.0",
+  "files": [
+    {
+      "path": "Audiveris.java",
+      "sha256": "c98cea0fd8364a91cccd1d9f69a6afbb9b13f5346e6b689c0987c299c1cc1d72"
+    },
+    {
+      "path": "overview.html",
+      "sha256": "af9a9a12f67e17e55b9c7edbd6c9fc591c4d95e0d3055c366796df16c48f7641"
+    },
+    {
+      "path": "org/audiveris/omr/CLI.java",
+      "sha256": "76a86fcd84ccc312c1e4df29bd1405dd4640e08954ab2ba18e504c3c93f902ea"
+    },
+    {
+      "path": "org/audiveris/omr/Debug.java",
+      "sha256": "55bb8439b9059b18a7010c6e5203b82285b04614f59486807317bdeb94804625"
+    },
+    {
+      "path": "org/audiveris/omr/DocCheck.java",
+      "sha256": "aaef23a3245d9df7d98b663148fa81cd9ba05ba13fa03df8e7bbc5b760a319f2"
+    },
+    {
+      "path": "org/audiveris/omr/IconCheck.java",
+      "sha256": "936b531a85ac459bf02da94847dd604fb1fe7f3417d495f71a88b132461a2c0e"
+    },
+    {
+      "path": "org/audiveris/omr/Main.java",
+      "sha256": "608bc2319a16f3d7e2bb53164e4c6d707622794726d62ab27a70b708a50204db"
+    },
+    {
+      "path": "org/audiveris/omr/OMR.java",
+      "sha256": "fc7ca8c3fd9e8b35f7f057c76dfd46463e2008728a46fbe5f4bbebd612a33f33"
+    },
+    {
+      "path": "org/audiveris/omr/OmrEngine.java",
+      "sha256": "5c4e161ca6d0c8c6a4fe098544d93d99640d3882970d1f802c0c8e9bac7e7a1a"
+    },
+    {
+      "path": "org/audiveris/omr/package-info.java",
+      "sha256": "f39f1575c995aa32730269ac67f0b440cdff9b60119e4620707da171c1a345f6"
+    },
+    {
+      "path": "org/audiveris/omr/RunPartCheck.java",
+      "sha256": "9b88e5d1b02bb13834d96645199a02efb0986755383dd475a373804fbc7e8d4d"
+    },
+    {
+      "path": "org/audiveris/omr/RunSmallStaffCheck.java",
+      "sha256": "069e4b68a47a0886859644c0ede26ae12f90790972397532525faaf0a899dd8c"
+    },
+    {
+      "path": "org/audiveris/omr/RunTablatureCheck.java",
+      "sha256": "03e753acf28f4df4075eb6f12f08e6532b2afcbb96512283ad8df8370d74c2f3"
+    },
+    {
+      "path": "org/audiveris/omr/SchemaGeneration.java",
+      "sha256": "d46722b9b70dfc804529dceba40e8b4870d7cddb1a4c2de4c64f6a590cd7daaf"
+    },
+    {
+      "path": "org/audiveris/omr/WellKnowns.java",
+      "sha256": "9eec44fc769aa9a27cdffde02c9186f655760b902a0007c12eefd3d3d8cef85b"
+    },
+    {
+      "path": "org/audiveris/omrdataset/package-info.java",
+      "sha256": "2d59fa3bfea032d0d70c2c1ee10e8fcb7587831c38cf113632b574d7a57e1567"
+    },
+    {
+      "path": "org/audiveris/omrdataset/api/OmrShape.java",
+      "sha256": "43b8c6979222783371f3acc18cc2e21ad0ad7baaf99d84454a1065e2f5075e4c"
+    },
+    {
+      "path": "org/audiveris/omrdataset/api/OmrShapes.java",
+      "sha256": "36d1dd87f86e57db50c7392c2053c71393fe191cd9884387bf5bbfc636e4e9a0"
+    },
+    {
+      "path": "org/audiveris/omrdataset/api/package-info.java",
+      "sha256": "94267926b9e7352863eb5ce06e4f5d0e132d88874ad903bc29dd62d7788268a1"
+    },
+    {
+      "path": "org/audiveris/omrdataset/api/SheetAnnotations.java",
+      "sha256": "ddd573624e1e9dc5ce05e912b589434f614bc8ed7b2153e6f4a25ec4f28a9945"
+    },
+    {
+      "path": "org/audiveris/omrdataset/api/SymbolInfo.java",
+      "sha256": "f2d415e6f055a919a117a5e4989212e48723b19d1823816b0845a47a9ae230f6"
+    },
+    {
+      "path": "org/audiveris/omrdataset/api/TablatureAreas.java",
+      "sha256": "de85c3835acacc6719c6d22ab028edf73c72e0c1d57b79817eb7b39d82ac6b4c"
+    },
+    {
+      "path": "org/audiveris/omr/check/Check.java",
+      "sha256": "131a02de66807e4b906a750301c325c364ae3f6842b3793b1d73e98006df7057"
+    },
+    {
+      "path": "org/audiveris/omr/check/Checkable.java",
+      "sha256": "5ab8cd2e342aef0e48effee60da418c35f1d61a2476d96e9186f30f76916f5cc"
+    },
+    {
+      "path": "org/audiveris/omr/check/CheckBoard.java",
+      "sha256": "7f28098c499284c44451bfe9cc145d29fa59a55b87f035c02a88e32ec42abfea"
+    },
+    {
+      "path": "org/audiveris/omr/check/CheckPanel.java",
+      "sha256": "3e058c7c988d4ff0688a0799849cf6f8b29d244789abd07ca923853ba4d29338"
+    },
+    {
+      "path": "org/audiveris/omr/check/CheckResult.java",
+      "sha256": "5884ad0143e3a03942a770ce39530dd43013b825b52307fb7ed4b66d0d999b8d"
+    },
+    {
+      "path": "org/audiveris/omr/check/CheckSuite.java",
+      "sha256": "e0796508349cfe0b9a7c107f2014a02cd9bb49151f32046596b6b62963f31658"
+    },
+    {
+      "path": "org/audiveris/omr/check/Failure.java",
+      "sha256": "909c7153d58327f5ea66966ac2c7f0a2342cd808ff2e0490e1682b0afb6b859f"
+    },
+    {
+      "path": "org/audiveris/omr/check/package-info.java",
+      "sha256": "39bd613d58e2e16cb4dd1b0c04c405309a4f0c8670ea0a74b9e74ceb894ba8e0"
+    },
+    {
+      "path": "org/audiveris/omr/check/SuiteImpacts.java",
+      "sha256": "7e7ab47d9b678cab7a0b837a48e3a72ade8ce89d62a9086b803483830fd874dc"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/AbstractClassifier.java",
+      "sha256": "3eb261e257b59ca85d223e1045a3f92fe859dc7d8b80ca627dd6d2f15fa6295e"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/Annotations.java",
+      "sha256": "62ea423e817c0ce2f48abda34afdfbd5bfc7df0f93d60ccfc8d6da2cfd04a86f"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/AnnotationsBuilder.java",
+      "sha256": "f9423b95733cfab8d4871d367ba0f553a1b43b703b368c55a576ddafed9aef15"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ArtGlyphDescriptor.java",
+      "sha256": "e467cf17c414ba4634978674b6e6b1225de5bfdc986f96b7915d5c350c73033d"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/BasicClassifier.java",
+      "sha256": "e982d87c4e92a274dcde46615ff5db663c2eb26c90a2ce302b1e9e29f1be89ce"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/BasicNorms.java",
+      "sha256": "1046f090585ce7fb39bcd74ebbdba8bf0670cfecbbd21210d5ed787811cc8ca6"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/Classifier.java",
+      "sha256": "5af52d7a3fb73ab804cab568153d1cc8d3423690af5a1ebad9bcd4b8fb512023"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/Evaluation.java",
+      "sha256": "997f4679c8c685ee51ebb84494414822710de8936c41eb9052e1197a18974b87"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/GeoGlyphDescriptor.java",
+      "sha256": "74a09698bbfead2b27c9921004fe3b8358cbff5074593ff6fdfa1b3143f37b0f"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/GlyphDescriptor.java",
+      "sha256": "509d7c577e9c859cfd75e4be8706b436d05b4f93c7a976b42679838285e301ea"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ImgGlyphDescriptor.java",
+      "sha256": "c6dc15786cb3bb0a080dd7171198b228177c92af0181de54427ec3a469d0f617"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/MixGlyphDescriptor.java",
+      "sha256": "2161e0f8473229f663b776bf15f043d31376028cc6575143cede94fa39d16f56"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/OmrShapeMapping.java",
+      "sha256": "4e77f8345197124c361f07d96e469a83e32ddf9100b95fd2dbba15c21b12efc6"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/package-info.java",
+      "sha256": "dcee7693a257f3677df06d35e59388411c23cccee051c537e238f868bc3cbb99"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/Sample.java",
+      "sha256": "bcbc925372b2b3ca4397faf22234efb8ba30051160d33a25134e7fe8805ab570"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/SampleRepository.java",
+      "sha256": "eb0596f38626f9655b073b65d4544857eb48c29f1a14625c8595722e71471a64"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/SampleSheet.java",
+      "sha256": "f9f68e315c3075075bc222bc208dd78b9eb02af1e74d49776aa3f05aa88af3dd"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/SampleSource.java",
+      "sha256": "5c382008b802793923d68535969566a6b45edb70eaf10c96ccc86dcf03967125"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ScaledBuffer.java",
+      "sha256": "8071b1de1f66fd9cbeca6be5f3a2155310c6769628e6eb702857bd90d1665dc9"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ShapeClassifier.java",
+      "sha256": "3925637750a39d7a96a5848e1ec2c1cf948dcfdc8198221674c2f89b2fbee1ac"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/SheetContainer.java",
+      "sha256": "b1d5b13509ececf2ce9f2062175b9e58c56d78f5d96b0c0a70299fb00a546fbb"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/TrainingMonitor.java",
+      "sha256": "df389edcbbd05b5d89f52d534f92749bb2ef08a356ca6a935842195b3d9dbf61"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/Tribe.java",
+      "sha256": "db918df6ace750969225809281a912559ac545b0f885f892857b8181981acf07"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/TribeList.java",
+      "sha256": "551e6edebfcc06d8ccb6611f46e460832e96dcc69362cd7cf644004b7f973892"
+    },
+    {
+      "path": "org/audiveris/omr/constant/Constant.java",
+      "sha256": "75aeddcb317bd23b63f4594c8ccc452808a244b0e26cb72fb45ce690b23647cc"
+    },
+    {
+      "path": "org/audiveris/omr/constant/ConstantManager.java",
+      "sha256": "36375b14f2542ed77387b6c88901270ed9102eb986e4abbd4d7357822d55ffbc"
+    },
+    {
+      "path": "org/audiveris/omr/constant/ConstantSet.java",
+      "sha256": "a09b5fec0512f0301c929c42c1eeb6859b138faefc2d4fc6ab57e6f07af65f5c"
+    },
+    {
+      "path": "org/audiveris/omr/constant/Node.java",
+      "sha256": "9684d55a47439c2306e35e300b1531d19215c9634bec56560828122f1f12f545"
+    },
+    {
+      "path": "org/audiveris/omr/constant/package-info.java",
+      "sha256": "f2b0d20d687a5ecf9ec6db9f9374edcf918a4c3f948058a8d62c701dc0b57544"
+    },
+    {
+      "path": "org/audiveris/omr/constant/PackageNode.java",
+      "sha256": "1ee85b616826cf34f8cf3ac64deb57eb3732cecba2311d7b8914d50e68dbc21e"
+    },
+    {
+      "path": "org/audiveris/omr/constant/UnitManager.java",
+      "sha256": "e6f692d24305e98c6b0bacf3f81ad04173f660ee5574ecb229582ebd665341ba"
+    },
+    {
+      "path": "org/audiveris/omr/constant/UnitModel.java",
+      "sha256": "a6b2ae6151467b687e8a223d4b1820f38a823617cd19e0257a02f79f759c1c5c"
+    },
+    {
+      "path": "org/audiveris/omr/constant/UnitNode.java",
+      "sha256": "e35faa634cc707356dc930aea719e944bd3e333fa171135ba09d2aab5a38ddb6"
+    },
+    {
+      "path": "org/audiveris/omr/constant/UnitTreeTable.java",
+      "sha256": "a7e0c5046c03e18613c139003aab94dd71ad6910ea723c0adcc7f8f9b2de34e2"
+    },
+    {
+      "path": "org/audiveris/omr/doc-files/book_workflow.png",
+      "sha256": "22ac194138757e68c9c576756ebf2d54e4c3e7607e2d91a70cfc08d713d27bbd"
+    },
+    {
+      "path": "org/audiveris/omr/doc-files/book_workflow.uxf",
+      "sha256": "d6d225e1caba39f6d723e83cb10706f03d71abf3d224840167ba7de921719fbc"
+    },
+    {
+      "path": "org/audiveris/omr/doc-files/Omr.png",
+      "sha256": "b2e6e1aa815ca16a45e9ba60a7c493de18eb0c82285be541a3fa50f7f5356eae"
+    },
+    {
+      "path": "org/audiveris/omr/doc-files/Omr.uxf",
+      "sha256": "6eaed332f77f56df90a79326250cdc95f6fdf7edfe037b10652b9c5f1ca1a54d"
+    },
+    {
+      "path": "org/audiveris/omr/doc-files/Workflow.png",
+      "sha256": "33391ebd74824de05b3924500d1de47aded16c0866199c5056a1ba1f1a58cc3b"
+    },
+    {
+      "path": "org/audiveris/omr/doc-files/Workflow.uxf",
+      "sha256": "bcc55735f1e9c608b58bd5a408e4f5df53c9286937a8ea36865e363f6ab3031a"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/AbstractWeightedEntity.java",
+      "sha256": "699ad253cb1a28682907413fd42802b371d70b59df334a4d883a0725c16eaf1f"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/Glyph.java",
+      "sha256": "11b80828e955f154f64f67a917f981d3b32c8648df7b2b9a791f37ea45571017"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/GlyphCluster.java",
+      "sha256": "ffc5e0bbbb7735e6bf597d5163b1cd550f02e244025db41fac48ce26b06ae260"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/GlyphDistances.java",
+      "sha256": "046f8014709ad1600e6c27c2051b0aa5683b1e19d5cde43adfdbdb68499d71ce"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/GlyphFactory.java",
+      "sha256": "046d7aebe959ca15bc3701f6a19123d45944c574a8190ebb9745c376153a5178"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/GlyphGroup.java",
+      "sha256": "e4c25d666f4ae97a7e73ac8924af95762f456431d9c7adcc7c4b2eda9c817205"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/GlyphIndex.java",
+      "sha256": "31f25c33d8f5fd5d8fc23fad69c81d7758596925922c932d71b41b85e2abccb2"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/GlyphLayer.java",
+      "sha256": "bcbe3dba80a3f9d179c44e8f5201ead9fed24eb190604023380c0ac7797a6c41"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/GlyphLink.java",
+      "sha256": "65e1f5bc2737a03cefe5c43c3ddb5a1fcbd837f1fe8af1e0725fe168b192a8bb"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/Glyphs.java",
+      "sha256": "9b9bb6bed8441ddbb81b4f9114042fb60c3681a3edf32f5acd4c0ee0e619bab5"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/GlyphsModel.java",
+      "sha256": "e591079b185e7d8d09511076dee67e97229e8ae7fc7244d5d9a35e802974a7aa"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/Grades.java",
+      "sha256": "04f999eea71dd1ed25461911b938a0dfd29c2f7f46769639d12d9cc26ad4cdd6"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/NearLine.java",
+      "sha256": "40419224b9a6b562f3e51ade8528186726b1d65d1cc81478b48930f6ce643b84"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/package-info.java",
+      "sha256": "49a42b2e2a2fad92693e5c63f5da4ba89d7b5d9f4d9e87cf23caae574f22917e"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/SectionSets.java",
+      "sha256": "0e57af98615798b38f125d1837fdb1a09943dfe07d31b2443a813bdafba5d0dc"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/Shape.java",
+      "sha256": "0ddcf3c45307905f1b1a30ae7b63b4e7bf107119b1b798584ba20539b1056f7f"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ShapeChecker.java",
+      "sha256": "b610829c63c685d619923d7ce559317698d5bb9f5eb82a7d04f3147b46efa0b4"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ShapeSet.java",
+      "sha256": "07f7e6b9baf318c0897e54df7da3883eb9481fbdad69882e41d20fa80666cab8"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/SymbolSample.java",
+      "sha256": "9185929eec77476407b080d1fd23ed4b9c87308b2b82c9cb859cd2f248757f04"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/WeakGlyph.java",
+      "sha256": "09b4b3d6ebf9a372ceb7046d257863d91b200bb8afe97cc27d544e928a8c84ac"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/WeightedEntity.java",
+      "sha256": "f2dd6dfc4d429eee28258b5b76db8abb871f8050f1ed724ed4808d08e57d8839"
+    },
+    {
+      "path": "org/audiveris/omr/image/AbstractGrayFilter.java",
+      "sha256": "053dbaa5e5676ce4d2555797d8cb67030466f6ccdc33f6b0bce327f96dc2fee9"
+    },
+    {
+      "path": "org/audiveris/omr/image/AdaptiveDescriptor.java",
+      "sha256": "0c6112c1c74741e2535ae5f2b72850126f9ebbe0c631d90e46a9bb22d5863d2e"
+    },
+    {
+      "path": "org/audiveris/omr/image/AdaptiveFilter.java",
+      "sha256": "362f100a3ebf0b41d9e6107d0f362130529aa0dc37ff3de06bf029ac7d9884d1"
+    },
+    {
+      "path": "org/audiveris/omr/image/Anchored.java",
+      "sha256": "404b676422d62e1467534c40a4ee7bc508a186f8145383316193d1e048982d57"
+    },
+    {
+      "path": "org/audiveris/omr/image/AnchoredTemplate.java",
+      "sha256": "d0337a3ca4ade8e7af46413b69501f872c0868e1fe4538f111a3ac08b9a58511"
+    },
+    {
+      "path": "org/audiveris/omr/image/AreaMask.java",
+      "sha256": "58d29dcb0e18922765d66c1513bec38d9badc473e821c885fa02353e2712844d"
+    },
+    {
+      "path": "org/audiveris/omr/image/BufferedSink.java",
+      "sha256": "fd8051fb58bd9c9df4068ed88943ca9b995652d47ac5be499291154144945f5a"
+    },
+    {
+      "path": "org/audiveris/omr/image/BufferedSource.java",
+      "sha256": "ef80560edf58bea3e96de05011aee74500e10c52c46c384e33bc1700c48a7613"
+    },
+    {
+      "path": "org/audiveris/omr/image/ChamferDistance.java",
+      "sha256": "5f369bd7f815841496d2cd91a9bbd30d1da68b323e80f1a18cad923d50b213ce"
+    },
+    {
+      "path": "org/audiveris/omr/image/DistanceFilter.java",
+      "sha256": "398aa25ccdac4b270b14e434c28799561c458234818aa0b59c03b0b211c6a6e9"
+    },
+    {
+      "path": "org/audiveris/omr/image/DistanceMatching.java",
+      "sha256": "a10c3d902ecb49579c06aef07e36d27d209249f696cde8573096807fd8e6cf85"
+    },
+    {
+      "path": "org/audiveris/omr/image/DistanceTable.java",
+      "sha256": "d6933b6a245753539a7cb2ef6227d7c6fc0daecfa98429b317f578bbf652ec7b"
+    },
+    {
+      "path": "org/audiveris/omr/image/FilterDescriptor.java",
+      "sha256": "c0aec2448ee944237fedc7e322bc5ab01844eabfaaa0750225817307d4d7f598"
+    },
+    {
+      "path": "org/audiveris/omr/image/FilterKind.java",
+      "sha256": "5d9d1f87edede0dff4157319f89600cd92de897a658823c3f7b9504940e0d1a2"
+    },
+    {
+      "path": "org/audiveris/omr/image/FilterParam.java",
+      "sha256": "5bf1ff5c75e1f387630e7be8adb2716711735722fc899140015b312287cd2adf"
+    },
+    {
+      "path": "org/audiveris/omr/image/FloodFiller.java",
+      "sha256": "defebd08f4ccf5a47f72d7dbf0056bf694a05f4fab73342aa247105d45e30482"
+    },
+    {
+      "path": "org/audiveris/omr/image/GaussianGrayFilter.java",
+      "sha256": "1b374396b9d588d027272fbdcf2088b789a4ac2a42b22f71b7351515163a799b"
+    },
+    {
+      "path": "org/audiveris/omr/image/Ghostscript.java",
+      "sha256": "2c974a5388fdb0e89c412e8217abab568d562c2a6ee515e1712aec6fb38ff1e7"
+    },
+    {
+      "path": "org/audiveris/omr/image/GlobalDescriptor.java",
+      "sha256": "74a8e4ed5d259565da69b276bb40e350fcfe04db02d9995935946a5bab0930dd"
+    },
+    {
+      "path": "org/audiveris/omr/image/GlobalFilter.java",
+      "sha256": "39496d518897674611ea70d01bbcf142f2a70a94c6b5c30af9f0de18bed4337c"
+    },
+    {
+      "path": "org/audiveris/omr/image/ImageFormatException.java",
+      "sha256": "cf62c6d1c2f57526f466ea073d5f53284fa9adaa22facf9001fe0ebfe94f3902"
+    },
+    {
+      "path": "org/audiveris/omr/image/ImageLoading.java",
+      "sha256": "f05bd3a3df6848334924ef81316f86dc26e09f96d923ee9b07785baa84ac6494"
+    },
+    {
+      "path": "org/audiveris/omr/image/ImageUtil.java",
+      "sha256": "5c058ee4b6562190dcb287e9122d8e6e36eadff8a8dbff17ddaa80f9e5afa5e2"
+    },
+    {
+      "path": "org/audiveris/omr/image/LocalHistogram.java",
+      "sha256": "c1a69f51fc068122d4a62c4423ebe60884c7c3de70f1e935dad3616ccb361c55"
+    },
+    {
+      "path": "org/audiveris/omr/image/Mask.java",
+      "sha256": "673c16e66b8c626ca42b1109f06d66410e6347f699da6bbfbfe0876ca2788413"
+    },
+    {
+      "path": "org/audiveris/omr/image/MedianGrayFilter.java",
+      "sha256": "eddee5f133e0a1d755b6e7964cd1b0d01ffc521a4ee483751132886dd8ab3cd2"
+    },
+    {
+      "path": "org/audiveris/omr/image/MorphoConstants.java",
+      "sha256": "6fe7ecefd0fe7270cb533cc44adddfbd81e963238e92cfe1c8945e43bdba8992"
+    },
+    {
+      "path": "org/audiveris/omr/image/MorphoProcessor.java",
+      "sha256": "9e74b7db6a1a0a8c91e946fcdcb86110955dbac8d2efacb12da7a2d2595863d5"
+    },
+    {
+      "path": "org/audiveris/omr/image/package-info.java",
+      "sha256": "846230cb85d3c4a437bc8d281c0f8ea93719d09b345d05e5b2112ebd69d436be"
+    },
+    {
+      "path": "org/audiveris/omr/image/PixelDistance.java",
+      "sha256": "3c63486d2e42c58ca5a9f4b506f9bf3b8a2a6411bfbcfdd6e42a76adb273f7d7"
+    },
+    {
+      "path": "org/audiveris/omr/image/PixelFilter.java",
+      "sha256": "e6f0cb368b8b561e53900624bb04d13fa0cdcb8f4bef5bea58c6f4c0c3970f75"
+    },
+    {
+      "path": "org/audiveris/omr/image/PixelSink.java",
+      "sha256": "7ea284b8bfa35f22bc0680568e84ee9078e51ce1eb4ad5dfa1a6f15e1d69000d"
+    },
+    {
+      "path": "org/audiveris/omr/image/PixelSource.java",
+      "sha256": "ac703cc37c4c2fe8f634353d3e6c68167b820d5136ee1df67f490df803adb988"
+    },
+    {
+      "path": "org/audiveris/omr/image/RandomFilter.java",
+      "sha256": "7ed43067430c2cb5f261d04bde0b3e1fbb313585d481f3a088582858a283fbee"
+    },
+    {
+      "path": "org/audiveris/omr/image/SheetCounter.java",
+      "sha256": "374884ccdd28c8099111ea4cfc299cd25189657ff98ebdcbf59718f1c662554a"
+    },
+    {
+      "path": "org/audiveris/omr/image/SourceWrapper.java",
+      "sha256": "557915a314ab31b24d53e34c55e324ee0f9f046bc0b32e322e04c8dd01aa47d5"
+    },
+    {
+      "path": "org/audiveris/omr/image/StructureElement.java",
+      "sha256": "47df6123fea768a7d269781b3896fe07134f2980d4eea8345930f47700636a5d"
+    },
+    {
+      "path": "org/audiveris/omr/image/Template.java",
+      "sha256": "a67df896f0327bf9cbe00a8ac9a60cface8617c6158f2196e81ce31d89883adb"
+    },
+    {
+      "path": "org/audiveris/omr/image/TemplateFactory.java",
+      "sha256": "4c7f9b6cfc90cf5cc89530f152d00f6295ab52f189fb827586384f6c52e1cb49"
+    },
+    {
+      "path": "org/audiveris/omr/image/VerticalFilter.java",
+      "sha256": "5ebb6d5230559b34b951ea5b478488c8879cc02734e06d2e946b5f4343a8eb15"
+    },
+    {
+      "path": "org/audiveris/omr/image/WatershedGrayLevel.java",
+      "sha256": "58602f2b70a01660516f468af7b9582760a99ef5c6ab6f8702df006c12775d3f"
+    },
+    {
+      "path": "org/audiveris/omr/lag/BasicLag.java",
+      "sha256": "870cd5cefdea16dae2eb7a7857b27f2759303ffa0abdf3505f421600a4627523"
+    },
+    {
+      "path": "org/audiveris/omr/lag/BasicSection.java",
+      "sha256": "4238b661997ee75f245f8b32828cc6dd1d89a44587d7e744a021666efbd5da3c"
+    },
+    {
+      "path": "org/audiveris/omr/lag/DynamicSection.java",
+      "sha256": "c6b997c472918eacbdf9dcaf63e7447a4f21d2436a990a1afbd229bdc3b456da"
+    },
+    {
+      "path": "org/audiveris/omr/lag/JunctionAllPolicy.java",
+      "sha256": "746254f5602c26dc66fe73daae307c9822083a514e72ecb7f139c7ba6f146b53"
+    },
+    {
+      "path": "org/audiveris/omr/lag/JunctionDeltaPolicy.java",
+      "sha256": "e228b27ab5fae2d8aeb31840824bf7a7615bee211aa945ab992c04dd46e63be7"
+    },
+    {
+      "path": "org/audiveris/omr/lag/JunctionPolicy.java",
+      "sha256": "1538b66571cac8e80b7464b4b72eef755297894d2e270211033932c31269bf61"
+    },
+    {
+      "path": "org/audiveris/omr/lag/JunctionRatioPolicy.java",
+      "sha256": "722df580dc635a8a5f2419b4a3fe854d608177261fa1cc9f785a856fb37f024b"
+    },
+    {
+      "path": "org/audiveris/omr/lag/JunctionShiftPolicy.java",
+      "sha256": "3b9bc10b0c435a5e7c5ac05e6d7238f9ff51fea019832c71603404867182463c"
+    },
+    {
+      "path": "org/audiveris/omr/lag/Lag.java",
+      "sha256": "f5d902bf10e7bb3742bc043978db9d98e8c1b73a32bdcef5003b4dbf0994f07b"
+    },
+    {
+      "path": "org/audiveris/omr/lag/LagManager.java",
+      "sha256": "a5bb914a25603e8aa5c85d3b75b74689bcdd50725e45fc4f97ae0ec64ece8232"
+    },
+    {
+      "path": "org/audiveris/omr/lag/Lags.java",
+      "sha256": "f333415baed1b569d4f8ff388912ceaed5c858ea7d80e2c9ff53a41df09cafef"
+    },
+    {
+      "path": "org/audiveris/omr/lag/package-info.java",
+      "sha256": "b3785ee12d59bbe1095d2b2648e104d190ed77e48885944055ee90786a407fe8"
+    },
+    {
+      "path": "org/audiveris/omr/lag/Section.java",
+      "sha256": "6dbc058f8e8921aeb4a00c2494ed8be3e2d2fb4348981cbec0f16d17812483ff"
+    },
+    {
+      "path": "org/audiveris/omr/lag/SectionFactory.java",
+      "sha256": "6cd4e597bc1df76430cc78ccd031ba99bf977df93436c48f544721b743849d7d"
+    },
+    {
+      "path": "org/audiveris/omr/lag/Sections.java",
+      "sha256": "2bff5993215f9ffd13839aef4905b96d1e373318d6e987ff94145f45bd2844b7"
+    },
+    {
+      "path": "org/audiveris/omr/lag/SectionService.java",
+      "sha256": "e2b196c67d9afa671d77efa027ea2ab458c1a525a6917fa9d84cbe014d64f7ec"
+    },
+    {
+      "path": "org/audiveris/omr/lag/SectionTally.java",
+      "sha256": "83913dc6bcb53cd229b470ba0546e525c0785c0f2d42c86bd60cabef9ddb9ad8"
+    },
+    {
+      "path": "org/audiveris/omr/log/LoggingStream.java",
+      "sha256": "cab57a5773c4d1e9757115a767a43fb1e22c5252f8c586edd1e3f577b92959f2"
+    },
+    {
+      "path": "org/audiveris/omr/log/LogGuiAppender.java",
+      "sha256": "a8bda824c834f532d2a45e248475782609de43ca667e43d2bf54a31a2c02efb0"
+    },
+    {
+      "path": "org/audiveris/omr/log/LogPane.java",
+      "sha256": "badd44c3cef9fc3cf0a50196f3c76595dc69298c47f864951af70b398124fc2f"
+    },
+    {
+      "path": "org/audiveris/omr/log/LogStepAppender.java",
+      "sha256": "0564a955c73a10337c5a079e9d3329f4d73beed4483b86360dc315217ad734fa"
+    },
+    {
+      "path": "org/audiveris/omr/log/LogUtil.java",
+      "sha256": "e8006ffcef5b4d79896b851f0bae2214546653899017717ab91dc0a4351eb94b"
+    },
+    {
+      "path": "org/audiveris/omr/log/package-info.java",
+      "sha256": "68bae3f8264b08f4292251ddb5041e96e6b8feb1cec3d25b33bd283e2f965ce5"
+    },
+    {
+      "path": "org/audiveris/omr/math/AreaUtil.java",
+      "sha256": "0af548f3089fc25ba991e4289ba4e783620a57d19a9d634c87f7320120d26320"
+    },
+    {
+      "path": "org/audiveris/omr/math/Barycenter.java",
+      "sha256": "d3738ca7bf07d652c9928285a495ad07c65365dbda96376c7a7d85677a57d16c"
+    },
+    {
+      "path": "org/audiveris/omr/math/BasicLine.java",
+      "sha256": "8a6a4171f984432f6197a23296dd63ac345b342863a9504a9fb74aa5f3a28561"
+    },
+    {
+      "path": "org/audiveris/omr/math/Circle.java",
+      "sha256": "09a3801fb1f3d3a2b2395d4197b99dfe9654651fc4d70768dc678cf130010f36"
+    },
+    {
+      "path": "org/audiveris/omr/math/Clustering.java",
+      "sha256": "87b090a82abac1c75bad0a2f69590f83a6edab88274fddde2f9f9c42f9a00cf1"
+    },
+    {
+      "path": "org/audiveris/omr/math/CubicUtil.java",
+      "sha256": "65dd7a4367edb22572f647c59dfa82e285665986d5bef74559b5ff222850c8ff"
+    },
+    {
+      "path": "org/audiveris/omr/math/Ellipse.java",
+      "sha256": "0b3a136c584eb3b7f3673c84c5c0fae852b433fcfe651baee042bc3e97ebe889"
+    },
+    {
+      "path": "org/audiveris/omr/math/GCD.java",
+      "sha256": "b68bd62ea7b09067641016210e6e26e9e93e2898c912d3d70a0f32110b344705"
+    },
+    {
+      "path": "org/audiveris/omr/math/GeoOrder.java",
+      "sha256": "4c79a9722356f7d083f61ede57d96dfc47f3fcd5f2b68446b089593f47b88b9e"
+    },
+    {
+      "path": "org/audiveris/omr/math/GeoPath.java",
+      "sha256": "b0c4712097359217fb3ec4d7ae1b7ce0ea37c632d8af2d9c329466587af4d3c4"
+    },
+    {
+      "path": "org/audiveris/omr/math/GeoUtil.java",
+      "sha256": "965330f11b923a258d7ead0a0edcd12f2f9821c05683bbbf7554d58aa36a22ba"
+    },
+    {
+      "path": "org/audiveris/omr/math/HiLoPeakFinder.java",
+      "sha256": "cb2293479b3377aba702af84c9d45fce7251f6233ed61b9dbb22b5d57c8d4883"
+    },
+    {
+      "path": "org/audiveris/omr/math/Histogram.java",
+      "sha256": "146b2c37278e98e7ff632ec67e90a6e5e939c49761b6567ad88c674d5a40d80f"
+    },
+    {
+      "path": "org/audiveris/omr/math/InjectionSolver.java",
+      "sha256": "5255cb93b8123899a2d32a4d0afc60963112176f9b33c5a7ff478cff3369ca45"
+    },
+    {
+      "path": "org/audiveris/omr/math/IntegerFunction.java",
+      "sha256": "0617dc0e53de5e940567239e6a816e5395f1054b4f6886ce99fd472cdbec1798"
+    },
+    {
+      "path": "org/audiveris/omr/math/Line.java",
+      "sha256": "4eec33fadbc6049e05e67f72e26f4db68e0a42e5814a3a2a44ed6fbbaaeea568"
+    },
+    {
+      "path": "org/audiveris/omr/math/LineUtil.java",
+      "sha256": "3644b4c4ffd627bf554c8dd4045ba273f2cb7f7a6e938d8d68c45540844405cb"
+    },
+    {
+      "path": "org/audiveris/omr/math/NaturalSpline.java",
+      "sha256": "f4ca1cdaf7e6e7dcfe6043e95ace4fcb8c9c0b1a11909fa978e26ee300da850e"
+    },
+    {
+      "path": "org/audiveris/omr/math/NeuralNetwork.java",
+      "sha256": "b0659cdeae65702ed7e2676ce0116f763ccdaa70bc6c21ac2e41a14d016cfb28"
+    },
+    {
+      "path": "org/audiveris/omr/math/package-info.java",
+      "sha256": "e3a59b2cf763fcda6e959035ee68e769e7577d0fd2a8737e9d0cad69b4d12f2f"
+    },
+    {
+      "path": "org/audiveris/omr/math/Parabola.java",
+      "sha256": "eaab78129042f024c0f8639d16c15e91a7017a24d59495ec9ddab31cc31782eb"
+    },
+    {
+      "path": "org/audiveris/omr/math/PointsCollector.java",
+      "sha256": "f67020be75814d60c2b25923031c0dc5120c7780a5204cee768219a8aa3023c0"
+    },
+    {
+      "path": "org/audiveris/omr/math/PointUtil.java",
+      "sha256": "81357763d9facf62c4979ef88c4cb117080cb685539971009486dc7460905338"
+    },
+    {
+      "path": "org/audiveris/omr/math/Polynomial.java",
+      "sha256": "ff92a04158f94ffbe933ac0dbfe3bd5c7d99b369ec7de287d5c2a1c606e29e81"
+    },
+    {
+      "path": "org/audiveris/omr/math/PoorManAlgebra.java",
+      "sha256": "c007e63694dbb7b363f0f8fd1a1e26fe266fc8d1e4c0b6f8e92562332fb38203"
+    },
+    {
+      "path": "org/audiveris/omr/math/Population.java",
+      "sha256": "3351552f1436a9fb01eb84eb7150c41883e8d52c0b0236c997804e76c423e976"
+    },
+    {
+      "path": "org/audiveris/omr/math/Projection.java",
+      "sha256": "733b9a1b48ef37fec44a69cf265850a3b92d767ec4c73606de614f6694ea99c1"
+    },
+    {
+      "path": "org/audiveris/omr/math/Range.java",
+      "sha256": "9b032e9199121dc1f4977337ae75cf35c025448159c07e2acd0919bf45e73944"
+    },
+    {
+      "path": "org/audiveris/omr/math/Rational.java",
+      "sha256": "9a7124bd244102e19908e5ebd78089ddf3f9e7420981269298c678e0ba1a8e0e"
+    },
+    {
+      "path": "org/audiveris/omr/math/ReversePathIterator.java",
+      "sha256": "e923aa5ceb06c6a7f72d1a27cfef3597f32a889fd400d5100ac49ac650ab46fa"
+    },
+    {
+      "path": "org/audiveris/omr/math/TableUtil.java",
+      "sha256": "66a5c7f8b79de6027bf9d47210ee31105eee49a3401bd9ddce0003645fc7f9b2"
+    },
+    {
+      "path": "org/audiveris/omr/moments/AbstractExtractor.java",
+      "sha256": "fefc2d6db31137a92ad86a7fe9507d3a699351e12b5397349fcfb31b3c247d36"
+    },
+    {
+      "path": "org/audiveris/omr/moments/ARTMoments.java",
+      "sha256": "5a73d44a779433d93ae3ba41d582037f6ef236d871eee07c7f69f54a232aacc8"
+    },
+    {
+      "path": "org/audiveris/omr/moments/BasicARTExtractor.java",
+      "sha256": "a15fee0d1b0d6cda44286c7d0f43ac146e7c4de278fca3b5debc96f2d450f198"
+    },
+    {
+      "path": "org/audiveris/omr/moments/BasicARTMoments.java",
+      "sha256": "58aaabdebb7e1505e6b16b306c01dc16eec0f1dd7fb77a7c53c9c1784c323f7a"
+    },
+    {
+      "path": "org/audiveris/omr/moments/BasicLegendreExtractor.java",
+      "sha256": "c6e373c8d95672aefbd64a254440552b6e235a0f66cd29646827ac95c6bf1066"
+    },
+    {
+      "path": "org/audiveris/omr/moments/BasicLegendreMoments.java",
+      "sha256": "a49af6eeed22d2c82b7c681f7b205fe0408189c749259efe4b667f16d86e4dcf"
+    },
+    {
+      "path": "org/audiveris/omr/moments/BasicLUT.java",
+      "sha256": "fb11db0363e73b5b4c5c527400ae5daa85140f5198410986d146dc2581997992"
+    },
+    {
+      "path": "org/audiveris/omr/moments/GeometricMoments.java",
+      "sha256": "0404f02a043f60a75d8ed81496b944bdafe3b0041281736370d914ffed36bd0b"
+    },
+    {
+      "path": "org/audiveris/omr/moments/LegendreMoments.java",
+      "sha256": "50516b21ddcddb25afab05cb05fbbe00094e1e62b9d38774dfaad02e4b5bbd9d"
+    },
+    {
+      "path": "org/audiveris/omr/moments/LUT.java",
+      "sha256": "b69c27c5ca64c4dd41d4f14189b18a06906f6e705996b03762876abfced6d1ad"
+    },
+    {
+      "path": "org/audiveris/omr/moments/MomentsExtractor.java",
+      "sha256": "dc14057b7615d31a14f44830f4ff474e6e2ee0c8daf79cedb6b088cfb5fcc7f3"
+    },
+    {
+      "path": "org/audiveris/omr/moments/OrthogonalMoments.java",
+      "sha256": "301eae683d2acfbca8b7d4301a83b1ea586e39658b4373e19509bbe8590ea136"
+    },
+    {
+      "path": "org/audiveris/omr/moments/package-info.java",
+      "sha256": "1cafabdd1593c09ec7c1e94b6b0b0613ff7f9d0e0a27923fb884d1d68361febb"
+    },
+    {
+      "path": "org/audiveris/omr/moments/QuantizedARTMoments.java",
+      "sha256": "b4251094cfadd6a9ad22e0b627365c9e41801a27963d3beb760bdae0c16f56e9"
+    },
+    {
+      "path": "org/audiveris/omr/plugin/package-info.java",
+      "sha256": "dbeff8f1765d50b5861f167f53bdd203e65c60f024a8bbf286a07e1ae18393ae"
+    },
+    {
+      "path": "org/audiveris/omr/plugin/Plugin.java",
+      "sha256": "c4d5b61330ee39934e3d626262d3d65f69e695db14df3c58b5a4cd57f3548369"
+    },
+    {
+      "path": "org/audiveris/omr/plugin/PluginAction.java",
+      "sha256": "d3f1e09d3845528f2d10bd3f71161eb71366896befc97790cd7b058e5b1cc79b"
+    },
+    {
+      "path": "org/audiveris/omr/plugin/PluginsManager.java",
+      "sha256": "93c051641f517d16e80021756670153af5eba8566c9beb0a3bebc35f34945449"
+    },
+    {
+      "path": "org/audiveris/omr/run/MarkedRun.java",
+      "sha256": "ec9ed00a13ae12ca5318806d80a1d167c6441c313a714afc32b5760720389e65"
+    },
+    {
+      "path": "org/audiveris/omr/run/Orientation.java",
+      "sha256": "1efef05ada0cb59e6fe1c0c12dca3a08b19f3c5db5e3fafacc5918bd8f12c88d"
+    },
+    {
+      "path": "org/audiveris/omr/run/Oriented.java",
+      "sha256": "4f6a8a2edebc716151947f331d0eaa9218fefd8d9795cded5cb14638b062dd8f"
+    },
+    {
+      "path": "org/audiveris/omr/run/package-info.java",
+      "sha256": "04246bd22d952a99cdb79fc5493478b9da29a9aeadebd35ba0d17903cc3cf02a"
+    },
+    {
+      "path": "org/audiveris/omr/run/Run.java",
+      "sha256": "1892a3afc61a107a42756fd27000ea1be61cfc316b111c71fcb3fc2115b41798"
+    },
+    {
+      "path": "org/audiveris/omr/run/RunBoard.java",
+      "sha256": "c5b5845e632d3d516d1ca059bb80ffe665b1bb5a5c514d8128ca77239f63b11e"
+    },
+    {
+      "path": "org/audiveris/omr/run/RunService.java",
+      "sha256": "5c3b4db977af8b4eaaa4a02ce6123a17410fa1610288bce931e20eaf9d68e414"
+    },
+    {
+      "path": "org/audiveris/omr/run/RunsRetriever.java",
+      "sha256": "c7f0bce8eb162c48bc3915d55cc2762b3db94972a43216ae5e7c5652e4c23968"
+    },
+    {
+      "path": "org/audiveris/omr/run/RunTable.java",
+      "sha256": "0a1d100fa7540e537983a1eb89d204098d3fb51f3f34c6264442147388840982"
+    },
+    {
+      "path": "org/audiveris/omr/run/RunTableFactory.java",
+      "sha256": "d4211b2aa47fe1c4eb6988d1b259b5234da781647d5720eb1e04e8f302ec10a2"
+    },
+    {
+      "path": "org/audiveris/omr/run/RunTableView.java",
+      "sha256": "a8819d7fe7f0e19eeae911d6b9be97c1aa06d4ace5c051b09349dc40ceaaee5d"
+    },
+    {
+      "path": "org/audiveris/omr/score/DrumSet.java",
+      "sha256": "e25683a61ad5faf73c7ba740f35e563aa0a68bcb567ea430c24bed7e83fe8401"
+    },
+    {
+      "path": "org/audiveris/omr/score/LogicalPart.java",
+      "sha256": "28254bf21e91741a7e7978b38d1598abbee67ae91ca959c89f45c587effa8c94"
+    },
+    {
+      "path": "org/audiveris/omr/score/Mark.java",
+      "sha256": "1cb64398269c2d1afb1503445f8a83c0617e01060e328929c4043fba9eff885b"
+    },
+    {
+      "path": "org/audiveris/omr/score/MeasureFixer.java",
+      "sha256": "cba0ae2a238c7b6592de384285d3c90d60f188436073d0f392c3dc707da63c26"
+    },
+    {
+      "path": "org/audiveris/omr/score/MidiAbstractions.java",
+      "sha256": "7d443783688efe697bfc33aec68234c2913b6044c9f133f92bf10c89c3a2ed0d"
+    },
+    {
+      "path": "org/audiveris/omr/score/MusicXML.java",
+      "sha256": "e6d4160d69b3e712e9152293dd46609b635c02385aea6efd4637e106c42d89a8"
+    },
+    {
+      "path": "org/audiveris/omr/score/OpusExporter.java",
+      "sha256": "a06b5317e42c83db0d49360d0df35a5bf087a6e82c1211cff7fb55a196c84316"
+    },
+    {
+      "path": "org/audiveris/omr/score/package-info.java",
+      "sha256": "357e3c923cbda44d1338dcc4ef3604020ed5e0d7cde6ed4bf45a8cd5705bc655"
+    },
+    {
+      "path": "org/audiveris/omr/score/Page.java",
+      "sha256": "32c001996d3025ad9b362206f836040765b1a62bbf4745ab17cccfdbfdb15a99"
+    },
+    {
+      "path": "org/audiveris/omr/score/PageNumber.java",
+      "sha256": "327f7f974a5f4bb76134e76a2ea38a4db76ead62552fb87425a4f221affe47b1"
+    },
+    {
+      "path": "org/audiveris/omr/score/PageRef.java",
+      "sha256": "b67d0021544befb59761a459f5799fc6f1a3c282f77b56e438597aedd356c941"
+    },
+    {
+      "path": "org/audiveris/omr/score/PartCollation.java",
+      "sha256": "325b1ddc65ad66dac7ac35597d8c60b8a507fc697f81a0583cdf2f22b4d0656f"
+    },
+    {
+      "path": "org/audiveris/omr/score/PartData.java",
+      "sha256": "6696bf700cc22a5e8e6e86163c67368feeb182eb13f45d42ffe7411ceea61466"
+    },
+    {
+      "path": "org/audiveris/omr/score/PartRef.java",
+      "sha256": "8a88d44b32cc9646de604b161ace84ad5e54fad93a39a51882c53817a9f9c62e"
+    },
+    {
+      "path": "org/audiveris/omr/score/PartwiseBuilder.java",
+      "sha256": "490ce0a76e54be61778f887e6e5d5a00a478ab6e83454cf6cfdfba19ea8f6e61"
+    },
+    {
+      "path": "org/audiveris/omr/score/Score.java",
+      "sha256": "f06f45c1086e07f4ebe37fc88f1c1dd1e547b14f96bd838798a7e44bfc33cfa5"
+    },
+    {
+      "path": "org/audiveris/omr/score/ScoreExporter.java",
+      "sha256": "99ccbb388b91897536fdb2d12c00b574723f19abcd6e8fe2bb34c3239a01a1ba"
+    },
+    {
+      "path": "org/audiveris/omr/score/ScoreReduction.java",
+      "sha256": "93536b55a876ee6461ddaa81819dd28c715e5f71d5535020e349b05f9236df5e"
+    },
+    {
+      "path": "org/audiveris/omr/score/Source.java",
+      "sha256": "6eec725dd0990db1d10c1563222ca38e7af580309ed61bd35ec58eed222064c5"
+    },
+    {
+      "path": "org/audiveris/omr/score/StaffConfig.java",
+      "sha256": "9244cc68382727bec6da18853c8777e3ab77424110b5fb53e4f0e8e34104d6c5"
+    },
+    {
+      "path": "org/audiveris/omr/score/StaffPosition.java",
+      "sha256": "cdcebe3e43afb2dc944da33a12761e4469f9f2bc154b9f93ff2d1d646ecdeb12"
+    },
+    {
+      "path": "org/audiveris/omr/score/SystemRef.java",
+      "sha256": "7928022dc12ebaef4b782fb6864c1232a517892fdc19c8e3a9452bb470d6f213"
+    },
+    {
+      "path": "org/audiveris/omr/score/TimeRational.java",
+      "sha256": "3a0a93817a897ee0f90103980d634d70b8f1c901be1c573efa61efd4013b3c0d"
+    },
+    {
+      "path": "org/audiveris/omr/score/TimeSignatureFixer.java",
+      "sha256": "ffeda6934a5959442bde18de59ac6cdad6cfc37b0ad3fc75733df6bb1a8fe5de"
+    },
+    {
+      "path": "org/audiveris/omr/score/TimeValue.java",
+      "sha256": "2d08b472c7ee3b3b0daf11c9b4685c3f156957ddd2f52dcb530ac17d6e3cc479"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/AliasPatterns.java",
+      "sha256": "c2d1233ad2f55f70b2c5e163a7e08d55f5d9d63aa2b05627d27ef30d1c123a72"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/BarlineHeight.java",
+      "sha256": "13edc216c87f487d6c2198c7382fe1a5f2f1d7a74661826fea0af837e43f9bde"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/Book.java",
+      "sha256": "2cac9a011635a65aa3f336cd82889cc4271bf8a3b3dbcebedf7ab8228cfd6b71"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/BookManager.java",
+      "sha256": "47ce30db395c1c04ccdfde6cae729cc932bf8ac8fe01b3becce91bdc13a7077a"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/DataHolder.java",
+      "sha256": "c333c6a70d299975fcc980d142eef6616ea1561b0b426704592974088e623869"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/DurationFactor.java",
+      "sha256": "2202c9cd7f224ce00e3815fdb0f636dda7063d69bfbe213871ac74548e38d614"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ExportPattern.java",
+      "sha256": "35d368e901a447375ef0178b352c45f12005e14fcfaf6914efb67156c9f6ec72"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ImageHolder.java",
+      "sha256": "59ec149bd7dd8fe2fa9afc7d382791d1c27bda49fe218381ffe65163de547b3c"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/InputMode.java",
+      "sha256": "2eb8b06209f675a2fc272812fc6cd32a81e2f40cc6ed41c4a4ea49c361aa1f86"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/InputQualityParam.java",
+      "sha256": "c5e86edbd7ef68fdc8f8d094a983d75414d92cc619a0842c2558db2040f6ea99"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/OldStaffBarline.java",
+      "sha256": "2b228e5aeb9c535c1bd425923f310bb6dd1dd464545f59a2551f9362867c07d3"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/OneLineStaff.java",
+      "sha256": "a9dd7bcdef8cabe8ee53665ddb304ed04252ec6856efe9b870bb95d3d79dfd6c"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/package-info.java",
+      "sha256": "584138a68057061967756412de29a5696f89007c4218666f15ebf50cfa6065a1"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/PageCleaner.java",
+      "sha256": "f787d2059b81aeaa96427b35b8168dad4dc81b81da848e7d2c586a608a6f0d14"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/Params.java",
+      "sha256": "56580ce7f7ba557c74e2ca1a3318b1bf075810fa0b5878c51c92b48c938566da"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/Part.java",
+      "sha256": "a57e2bb280a6d8e56316e8fe79ee3bf11be69f883f4c8c694d9b2a421cd35aff"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/PartBarline.java",
+      "sha256": "c0bbedbef77a97169680eac950b9cc67fecd392d9f73ed65ee6ffeed28b5dd82"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/Picture.java",
+      "sha256": "53bad3e22aac88a109c3670c21cadd89c680078d619c4f03bac49a5cfb4974bf"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/PlayList.java",
+      "sha256": "bb22b88fc0443d9190765b2bbd3c4ac55231b7d06de32d4da6a8263d75ef7a31"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ProcessingSwitch.java",
+      "sha256": "362eb79adefd5da302aedfe0815d61a02d5fe0799dbb41117eb1f6f980b751cc"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ProcessingSwitches.java",
+      "sha256": "2f29b71f01623cb8f07e821144b551cbff80f1132d5bfb29e0d80eaa391ed668"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/Profiles.java",
+      "sha256": "73804bfaf7949695c23b996468702871ba1e261e72d65ba12bcda64e61cfd768"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/Releases.java",
+      "sha256": "cbda5d2687ed3ffe27fc44246433312caaf2bec6e387f119eeabbfd8e76e6077"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/RunTableHolder.java",
+      "sha256": "ffefa8f21d9df81fb65583480ffbdcb6480acfcb63dec61761a6b0b6a9ea0892"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/Scale.java",
+      "sha256": "25ab64d3a18063bd5cc5249c05c649e3cff27c79b69ce3a501515329276fecfa"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ScaleBuilder.java",
+      "sha256": "7838e016ea4d0723751b57985b81cdc35fc5345f4d33d71983fde4778fefae83"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/Sheet.java",
+      "sha256": "ec99566a50314dc3f1a026c6767ad0be7d6bdb40b7ccbaf5f8cfb7a5499e59f8"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/SheetDiff.java",
+      "sha256": "3ba2929c30ffb594146311576d4f059fb534f0e74778f24d0fe2e5ef624b6cf3"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/SheetReduction.java",
+      "sha256": "315154b76498ca17ed867bf2e69a48140afa124b44d80d1dc38e2e897dbdc76b"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/SheetStub.java",
+      "sha256": "bddb2007eab849877e82d4a000127e5b5cefe8fb9d82d80de4b8341c271bbe3b"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/Skew.java",
+      "sha256": "77ffef88497042407a5dc29e7278ad996cf9c4e8f3cf05fa3344227056529037"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/Staff.java",
+      "sha256": "ab1bf02960acb0c20f0c1e8f5e0c8b2765d52f4efd0b2d27abd14ec085a05d57"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/StaffLine.java",
+      "sha256": "1b9bd544246b78e37bf022ea3dfc8243fd8db508f2e7b9db2aecdf7c0d4b3744"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/StaffManager.java",
+      "sha256": "3fc3f109b1255dbdc58914c11d3d9f8f3027f6124f49192cd0dc1ec86ca4a77f"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/SystemInfo.java",
+      "sha256": "ca5046588d72fc9eef0f21d6957cd2d34d63510599ca3f89aa70a73a2a690952"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/SystemManager.java",
+      "sha256": "4a36c6881db7ef070ca7a577015ca8a151b71be99ab63f50da29938b2ffadaf2"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/Tablature.java",
+      "sha256": "f2b314d8d3888c5d699f4ebb211ab89931e599da132215e72919e81b2a106c16"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/Versions.java",
+      "sha256": "c261d946d7ecc16da196ddd285ac5e05d866cc9ab932395f06166767fd54190a"
+    },
+    {
+      "path": "org/audiveris/omr/sig/BeamHeadCleaner.java",
+      "sha256": "0023b8c37229201cf71e63713e749ec999c497eb063551d1d48540304a594ccb"
+    },
+    {
+      "path": "org/audiveris/omr/sig/CrossDetector.java",
+      "sha256": "9ed36dab38da7794f39e5f882217bedbeababf6ecfdc0af3f524aa6b3ab31b89"
+    },
+    {
+      "path": "org/audiveris/omr/sig/GradeImpacts.java",
+      "sha256": "f0b90aad2d26675f4518153e6395d8c528960b146f1a32ca5d272d5297d7e840"
+    },
+    {
+      "path": "org/audiveris/omr/sig/GradeUtil.java",
+      "sha256": "e7fedd800456c64d7906ba252ee5e6a3881ab9dc3cf4da07a7a0913dbbcb6597"
+    },
+    {
+      "path": "org/audiveris/omr/sig/InterIndex.java",
+      "sha256": "830ee77262bd9b631d352e49ddc150055e621ad9cd76c2a0671fc2233b662b7a"
+    },
+    {
+      "path": "org/audiveris/omr/sig/package-info.java",
+      "sha256": "adb54a1ebd9a0510ef5b639cb0a4af29373dab026c3e21ba7b77120edace3af7"
+    },
+    {
+      "path": "org/audiveris/omr/sig/SigListener.java",
+      "sha256": "19b42c96257bd78fc9d4bc428242590ae01832b395aebdeefe26e081ceadc08d"
+    },
+    {
+      "path": "org/audiveris/omr/sig/SIGraph.java",
+      "sha256": "6b6ff3172d1f194566a7f59aa2c854cb62ea9c4deab79a43b6b0b85e1d4c4c2f"
+    },
+    {
+      "path": "org/audiveris/omr/sig/SigReducer.java",
+      "sha256": "6d1b2517d3d0fff6f37c337f6bb1fc02b4ab8ce1dd1dd0ecf3ab4d1e4b2ab244"
+    },
+    {
+      "path": "org/audiveris/omr/sig/SigValue.java",
+      "sha256": "eab71e6387ecbf5239d7b291b440a2128da6660dedf03c70f488bfb0cf0f3c63"
+    },
+    {
+      "path": "org/audiveris/omr/step/AbstractStep.java",
+      "sha256": "db08c687743060869c692410c9a25895859c6a9a2c3bbc59743be3e01987e605"
+    },
+    {
+      "path": "org/audiveris/omr/step/AbstractSystemStep.java",
+      "sha256": "0b28f77cdba2d3d4505bd827be48d63d60c5fd177a2cd8e3001538318f542a05"
+    },
+    {
+      "path": "org/audiveris/omr/step/BinaryStep.java",
+      "sha256": "81eeea478a4269243a02061e5d2a43d1280b523afd0e5a922e1ca2df48f59498"
+    },
+    {
+      "path": "org/audiveris/omr/step/DeltaStep.java",
+      "sha256": "89b1686d5fc0a5687840bbbf325ff5e4eb831e61b6d7ae6680a893cb9c5ef450"
+    },
+    {
+      "path": "org/audiveris/omr/step/LoadStep.java",
+      "sha256": "73366fe4c5b233ddd2fb4025ccc3a7f3ed3fcdb2a1eb6153d6ff38760dfc60b1"
+    },
+    {
+      "path": "org/audiveris/omr/step/OmrStep.java",
+      "sha256": "e5f312d5b4bb1450d0a9d8d14884a2fc5e93513989839285d6f8c9e047d00a44"
+    },
+    {
+      "path": "org/audiveris/omr/step/package-info.java",
+      "sha256": "7d3e4548c2598cd9384c1196d56fe139316c61035a85d6133a4d15c31500c71c"
+    },
+    {
+      "path": "org/audiveris/omr/step/PageStep.java",
+      "sha256": "86e1ce01dd012951594f461e8613839d2fbd75fa975f7fe4eaa974b9636a22c5"
+    },
+    {
+      "path": "org/audiveris/omr/step/ProcessingCancellationException.java",
+      "sha256": "a1d946954fd5cf69e1be19f5684123836d168e69508121758261b57ee0447256"
+    },
+    {
+      "path": "org/audiveris/omr/step/ReductionStep.java",
+      "sha256": "25c02d85a5ba4270a035e5347fe125df336d7c6368e148a936bc9c046b6acee4"
+    },
+    {
+      "path": "org/audiveris/omr/step/RunClass.java",
+      "sha256": "e55b914a4cfe25c087be77ee177475d67e9a5f5c5f115ed23c64504832dbe665"
+    },
+    {
+      "path": "org/audiveris/omr/step/ScaleStep.java",
+      "sha256": "1c499e5ed78ab6877754661f71cad9b6c6d1ef096e7e5722f05675c9176b3d77"
+    },
+    {
+      "path": "org/audiveris/omr/step/StepException.java",
+      "sha256": "179ea4ad5bb6bdfb4d404755400b3e404f093b1e6088359499c8856cc283db36"
+    },
+    {
+      "path": "org/audiveris/omr/step/StepPause.java",
+      "sha256": "4b0fe6a0a23a7667158cc3a288d14ac7694a282aea63974dd161932add920dfc"
+    },
+    {
+      "path": "org/audiveris/omr/step/TestStep.java",
+      "sha256": "0a7a27a977a379951533e68fb032146946b3f10087b18c2c7fa323afe1a62047"
+    },
+    {
+      "path": "org/audiveris/omr/text/BlockScanner.java",
+      "sha256": "5d2e871df7962b660350448279d2fc8441c84115a63d0d60b24f1a7e8a95888a"
+    },
+    {
+      "path": "org/audiveris/omr/text/FontAttributes.java",
+      "sha256": "c105d40cb4f9667543609626b9e6471e3c18285e3b8f1ed1c82e640ffac987d5"
+    },
+    {
+      "path": "org/audiveris/omr/text/FontInfo.java",
+      "sha256": "ecd0627dc4cc8450206c0d9a7290ba832ffa667e41e8fab12036f7cecd669852"
+    },
+    {
+      "path": "org/audiveris/omr/text/Language.java",
+      "sha256": "b26a8eec460cdf173bd3ed87130b786168bb2f6f4e267e8e96e033b5d6d64cb7"
+    },
+    {
+      "path": "org/audiveris/omr/text/OCR.java",
+      "sha256": "61801f998b64cb29be630d7364f7c56bbfa68f024080e747bfab7158cfad1c1d"
+    },
+    {
+      "path": "org/audiveris/omr/text/OcrUtil.java",
+      "sha256": "f80b8f41a0aa1fef8196db9738d09f3fef9b76a10b5b222434af754a1fcd247c"
+    },
+    {
+      "path": "org/audiveris/omr/text/package-info.java",
+      "sha256": "f07344fe6e6d4e8935f01e45181da623f057d66894064e2c21915368b9236ff1"
+    },
+    {
+      "path": "org/audiveris/omr/text/SheetScanner.java",
+      "sha256": "6a9d259688dfab264de2b82e95d7f250ce56f4874ce337bc7e9e995282f308c9"
+    },
+    {
+      "path": "org/audiveris/omr/text/TextBasedItem.java",
+      "sha256": "7b6424dbb8b8404cd9cde763f467997b191aaab3d7eb00b06948156fd4365de5"
+    },
+    {
+      "path": "org/audiveris/omr/text/TextBuilder.java",
+      "sha256": "3fec0ba7d04fec85b49665a9c911b6fc342914914278bb373df9ee8dc5905f71"
+    },
+    {
+      "path": "org/audiveris/omr/text/TextChar.java",
+      "sha256": "cc9fb0b7ad3f80b33fd4ca01cf0060ef0cf57a8bcf90e6b21b46aa206befb206"
+    },
+    {
+      "path": "org/audiveris/omr/text/TextItem.java",
+      "sha256": "47bcb56fabc695bfbcd8879e18c2f0268bc9e642d8c5ca9636d48769446aae73"
+    },
+    {
+      "path": "org/audiveris/omr/text/TextLine.java",
+      "sha256": "ade24c9dd2dd9c59259254713f3476fa1b55ae9c7f2a7ecccf478846efe11ff4"
+    },
+    {
+      "path": "org/audiveris/omr/text/TextRole.java",
+      "sha256": "cc974884205d048f7e1089cdcd15230a391f74bbc8958642d7e08339891aa1c3"
+    },
+    {
+      "path": "org/audiveris/omr/text/TextsStep.java",
+      "sha256": "0bb855ced156111efb8531c3b2e8e2a057b5b4d11aeecaadc356d7788d73576d"
+    },
+    {
+      "path": "org/audiveris/omr/text/TextWord.java",
+      "sha256": "fffa394e56c47905b2810fbf8f23d70319cdd86a85ed488d03e0071bb261a91f"
+    },
+    {
+      "path": "org/audiveris/omr/text/Word.java",
+      "sha256": "f4fdafdb56efa7cd257c774d5016d1881f93e3d749d0ad42c1af24b4d301d1d3"
+    },
+    {
+      "path": "org/audiveris/omr/text/WordScanner.java",
+      "sha256": "968749c9c4595559cdc55e5d081b506e3c607a5c157e875b09c3aa29acfed28d"
+    },
+    {
+      "path": "org/audiveris/omr/ui/AboutAction.java",
+      "sha256": "c83ce41795567934be661f29a4ef8a36589bcb3c33d818017fe7719813ec5991"
+    },
+    {
+      "path": "org/audiveris/omr/ui/Board.java",
+      "sha256": "1cff883204fafa166f1b747b1ce131aa922f69730a2a49ae16925a3b73ed184a"
+    },
+    {
+      "path": "org/audiveris/omr/ui/BoardsPane.java",
+      "sha256": "582bdb8631151bbbae1dab736ada58f53e061a307995e429e4e1233db4c2ee69"
+    },
+    {
+      "path": "org/audiveris/omr/ui/Colors.java",
+      "sha256": "20310fbac72c85911bfbf669da6baf8724af87f1d8a9a3ab8c825f5e9faf2deb"
+    },
+    {
+      "path": "org/audiveris/omr/ui/ConstantsUI.java",
+      "sha256": "b47e8e0127e76dc85c30737a82e1e2af0fb96146b2ed19df1dd3fe9083c3214b"
+    },
+    {
+      "path": "org/audiveris/omr/ui/EntityAction.java",
+      "sha256": "0ea18743e63003355b42642df2633b31faae900ce242560576454b11f62f488b"
+    },
+    {
+      "path": "org/audiveris/omr/ui/EntityBoard.java",
+      "sha256": "040ff99be9c05292391edefc76b4e7654298887ef084dcf7bfa690e41d17c59c"
+    },
+    {
+      "path": "org/audiveris/omr/ui/EntityView.java",
+      "sha256": "a337ccb2535acca836ae293596a0c5c4c0a58cb4f9ae4e090bf372034ba812b1"
+    },
+    {
+      "path": "org/audiveris/omr/ui/ErrorsEditor.java",
+      "sha256": "87f31623f2923e345e7367deffbf66ae01fb60de7a235c13fe5cd588b47be605"
+    },
+    {
+      "path": "org/audiveris/omr/ui/FileDropHandler.java",
+      "sha256": "fceba05fe7280d22528333a7fa9e57962f6d7a61befe55868d8db1f1f4be5970"
+    },
+    {
+      "path": "org/audiveris/omr/ui/GuiActions.java",
+      "sha256": "c363db2f1e968d0820725887f4c5dbcbbf4494b00a13e1cd0cb13e6650d216b1"
+    },
+    {
+      "path": "org/audiveris/omr/ui/MacApplication.java",
+      "sha256": "6e4dbe99d854bd6b7896dacb98192e57c6869ab4a559d1e48669708bcb4cb120"
+    },
+    {
+      "path": "org/audiveris/omr/ui/MainGui.java",
+      "sha256": "e6f2a8e99569d4ac1b77162866446c757bb01a2bf321e3a6429cfb891f8ce785"
+    },
+    {
+      "path": "org/audiveris/omr/ui/MemoryMeter.java",
+      "sha256": "8d1fcec5521b7a8f8608f91d2d796a70a3c3eaf6becbcda0538af483553c28b5"
+    },
+    {
+      "path": "org/audiveris/omr/ui/OmrGlassPane.java",
+      "sha256": "e40308b3f1b4cb2e7bb88f0cab8c720ec233073fa85e0e705c8bee6ab8c7aad9"
+    },
+    {
+      "path": "org/audiveris/omr/ui/OmrGui.java",
+      "sha256": "2b6d226fe0166e21c791152a2141f5823d4d41d08d8b9d9393b30c9d07e4c635"
+    },
+    {
+      "path": "org/audiveris/omr/ui/package-info.java",
+      "sha256": "34e35795c3c355a47a57451ba70b1505ff3d9c2b3cc96e1a71431d18d2c5575e"
+    },
+    {
+      "path": "org/audiveris/omr/ui/PixelCount.java",
+      "sha256": "6ae2f4bc99231035f8967642686715f368d1b5f926670e1c0c2ee0809a9e21ed"
+    },
+    {
+      "path": "org/audiveris/omr/ui/SpinnerIdModel.java",
+      "sha256": "8da0da3308153a36c30c7c12dedc9d679463285e954567134e15bae65a8e7b95"
+    },
+    {
+      "path": "org/audiveris/omr/ui/ViewParameters.java",
+      "sha256": "dc322034b17c0e66e73effb2b8e6f9c4c0d17aa9a2c5ea1e037c312430bfa66f"
+    },
+    {
+      "path": "org/audiveris/omr/util/AbstractEntity.java",
+      "sha256": "7f892f4ddfbae2a59c9af15524840658e6fae6e97d96cb3f77069c86555f5502"
+    },
+    {
+      "path": "org/audiveris/omr/util/AbstractNameHistory.java",
+      "sha256": "73d0c8152b347ed02cb3ac472c76134eba2f8414fa6ce7412f6f077e32c48ed4"
+    },
+    {
+      "path": "org/audiveris/omr/util/Arrangements.java",
+      "sha256": "7c138b24e21e5df9666fbfe3088840b00817e93e3a26d089b24f4723ffbb1762"
+    },
+    {
+      "path": "org/audiveris/omr/util/BasicIndex.java",
+      "sha256": "7c747248365477c9381d004891e88f96273c0796a26f7417192fdaaeac8d3707"
+    },
+    {
+      "path": "org/audiveris/omr/util/BasicTask.java",
+      "sha256": "eee52c7e51dbf6281acae3080a773d59a3a5a268341ef44f481fb6678b8cb789"
+    },
+    {
+      "path": "org/audiveris/omr/util/BrokenLine.java",
+      "sha256": "4d59558ff1f337f3ce9ebb064b8b022059282365ae676b967703bcb36b3fb77a"
+    },
+    {
+      "path": "org/audiveris/omr/util/ByteUtil.java",
+      "sha256": "8de5279ff5432ad3db14f3960679a6899d7501ddb9d4c2a66fcbcad49aec75df"
+    },
+    {
+      "path": "org/audiveris/omr/util/ChartPlotter.java",
+      "sha256": "2780de236a05f4eda8f236750a454ed6621212bb8fb0dd0b45aae6da37db684e"
+    },
+    {
+      "path": "org/audiveris/omr/util/ClassUtil.java",
+      "sha256": "8a1f98d1561f62d8bac8b5471509611879b9ce18ff7a08db0a34cb08a36a1cfc"
+    },
+    {
+      "path": "org/audiveris/omr/util/Clock.java",
+      "sha256": "0b7aea8fbd41135e67a3d7e98f2313f220c0d51ab33e77b15a1f8439ecab7653"
+    },
+    {
+      "path": "org/audiveris/omr/util/Concurrency.java",
+      "sha256": "6b83572143cbd99fb0f80ec7cb47dea720a5201c30ea2490b23200d09c33bf00"
+    },
+    {
+      "path": "org/audiveris/omr/util/CustomXMLStreamWriter.java",
+      "sha256": "ee0b35d97043f48cd877d8385099097df41a24315662214dfa42cf2b48abf8c3"
+    },
+    {
+      "path": "org/audiveris/omr/util/Dumper.java",
+      "sha256": "85eadfc58b9866d9c340cc0c31ccadd2bbc445bf7671074c26d0e18ea9ce0b72"
+    },
+    {
+      "path": "org/audiveris/omr/util/Dumping.java",
+      "sha256": "1b37cff5c4162f551d0989fc1e4d1dad4904ee6f19cb97ff9f2c17ec8218f0a0"
+    },
+    {
+      "path": "org/audiveris/omr/util/Entities.java",
+      "sha256": "2d838b63f112fb0e24b480033a705576bae5461f3160b9e221918ae6c7ee88cc"
+    },
+    {
+      "path": "org/audiveris/omr/util/Entity.java",
+      "sha256": "bf33c94fc0b2f12bce0f6bc857fc3ad348606e53120a73c864adf84a2fee19f2"
+    },
+    {
+      "path": "org/audiveris/omr/util/EntityIndex.java",
+      "sha256": "3631e038dc937a5bb986c3626f4db8e97cb58a9aa31a926a0ed874c403ced77a"
+    },
+    {
+      "path": "org/audiveris/omr/util/FileUtil.java",
+      "sha256": "401365246670c0ef6d81dc3d1d559f7a97ae912a4c1d69e16ed5c25c185d06b5"
+    },
+    {
+      "path": "org/audiveris/omr/util/HorizontalSide.java",
+      "sha256": "93317a0f8dff70d58178918804a3f5d951348c9811cb62a3e2154c0456a0abce"
+    },
+    {
+      "path": "org/audiveris/omr/util/IdUtil.java",
+      "sha256": "3cedc8e6870289d53730ecd8b2d89bb7d7c5746c29863808bd25430bfa7522f3"
+    },
+    {
+      "path": "org/audiveris/omr/util/InstancesWatcher.java",
+      "sha256": "6a61b849b82d44da74c99452f33644148b6a8e286d290de734f73c82e85d5a65"
+    },
+    {
+      "path": "org/audiveris/omr/util/IntUtil.java",
+      "sha256": "64c5cb55aee8b90a905ab4df806e6ec7f3b28ec58ce8786ec1095e802f27647b"
+    },
+    {
+      "path": "org/audiveris/omr/util/Jaxb.java",
+      "sha256": "0c16639bf7900fe6f966fc9a068ae094e182d7606445bd90c70f292b2ffd95c4"
+    },
+    {
+      "path": "org/audiveris/omr/util/LabeledEnum.java",
+      "sha256": "eb25f15ab606d0b8bb1ef9dc42d53fc3cfa328e4c0ab24aa25e6a8fd825e5b47"
+    },
+    {
+      "path": "org/audiveris/omr/util/Memory.java",
+      "sha256": "5bc77dd0a2dffa8f3dc2f15c1b6c5d4e1d286630dcf0f3d0a2b460daedebfa2b"
+    },
+    {
+      "path": "org/audiveris/omr/util/NamedDouble.java",
+      "sha256": "0d6474aea2674321fe5c148516d3fffef8fc2d399f3e9a34577b1c47ebfdcf9b"
+    },
+    {
+      "path": "org/audiveris/omr/util/NaturalSpec.java",
+      "sha256": "45e54133e06facf546d133bc06ea1ff9b876b91ef0197991c119b1cc5008b553"
+    },
+    {
+      "path": "org/audiveris/omr/util/Navigable.java",
+      "sha256": "a4866dfa1871797ff6b41836a64507b0434734c7e35c076c3f36b03d950835f5"
+    },
+    {
+      "path": "org/audiveris/omr/util/OmrExecutors.java",
+      "sha256": "2cda0eef6d1b20f0eef44a14d02ef900cdf46ad547b03508cb28a0394b0627c1"
+    },
+    {
+      "path": "org/audiveris/omr/util/package-info.java",
+      "sha256": "d988cb9baf4cdfd35ed329908de7de55c370dc7ba730f2fb1615d1d19996ae1a"
+    },
+    {
+      "path": "org/audiveris/omr/util/Pair.java",
+      "sha256": "80cf4ccb99f9c7283b8040ce0be4620e3f55bac1f846bc5fc58390f2dd20dd7a"
+    },
+    {
+      "path": "org/audiveris/omr/util/PairPredicate.java",
+      "sha256": "f06cf23e554e702afe802169f835a05bd1d38c90c0666c48db00ce12b84b44de"
+    },
+    {
+      "path": "org/audiveris/omr/util/PathHistory.java",
+      "sha256": "993d1d80564cc8608f5e03bac6e3f1448f104fe4ef87fe95ec5c220de7a56ea2"
+    },
+    {
+      "path": "org/audiveris/omr/util/PathListTask.java",
+      "sha256": "2efb2c40a43f654ed126aff38fc35b4a041e70ad8d33452f0b920e1f3ac1b752"
+    },
+    {
+      "path": "org/audiveris/omr/util/PathTask.java",
+      "sha256": "01e7de1962ee4705a091df7e23614cc4f88149a4d2795949b5e3317fe24168ee"
+    },
+    {
+      "path": "org/audiveris/omr/util/PersistentStringSet.java",
+      "sha256": "eafac9b13086f28779bb1f36a9bf58bca7fcbca11a6db0bda59122acba99dd55"
+    },
+    {
+      "path": "org/audiveris/omr/util/RegexUtil.java",
+      "sha256": "029c6e9549063741d30f2dccd6e958cb417d55fd44b8da5f8a02c0175a62cd00"
+    },
+    {
+      "path": "org/audiveris/omr/util/SheetPath.java",
+      "sha256": "a6cf804233b6eed98c38e4d9ad56dabc8efbcf9f04ec073132fa9ffaa9a32361"
+    },
+    {
+      "path": "org/audiveris/omr/util/SheetPathHistory.java",
+      "sha256": "175b2200b2a892fd8d1ebdd43d3cf698c6757d1551dfa4a7018dd2dd879f6b2e"
+    },
+    {
+      "path": "org/audiveris/omr/util/StopWatch.java",
+      "sha256": "d145bd2a06c0efedacc92949c6c2ff114f66c487cdf27b758ed4465dde62c238"
+    },
+    {
+      "path": "org/audiveris/omr/util/StringUtil.java",
+      "sha256": "572f7d62994f1238ce278c53798c23ef231e6d3e8e459d6f149587bb96fdaea0"
+    },
+    {
+      "path": "org/audiveris/omr/util/Table.java",
+      "sha256": "ddce84c5be6133ca48f533cb480e8a85738573190f6256e517191253277b6867"
+    },
+    {
+      "path": "org/audiveris/omr/util/TreeNode.java",
+      "sha256": "9fcaee6e0be12635714aed2e7c70f563b3ca9b1bb169b799b45f63864d7d7d2a"
+    },
+    {
+      "path": "org/audiveris/omr/util/Trimmable.java",
+      "sha256": "5a8a43b95401bf234d6ac56b587339a3356590c94c4e84fd5413143cd4849a50"
+    },
+    {
+      "path": "org/audiveris/omr/util/UriUtil.java",
+      "sha256": "0fc354e20bf31f67a7c2a8fa956ebcc725f88a0157cc016a52bac1b0ad514541"
+    },
+    {
+      "path": "org/audiveris/omr/util/Version.java",
+      "sha256": "0d7f45d3c348e28e72de08b69b582326d976c7c321c3ffdeb39e42821b4ac2c5"
+    },
+    {
+      "path": "org/audiveris/omr/util/VerticalSide.java",
+      "sha256": "ce2c8e26ccc094f251f56d4adf6a2a3fc12f76c51e93b9da7075053e5f1ac08d"
+    },
+    {
+      "path": "org/audiveris/omr/util/Vip.java",
+      "sha256": "75e6d9b4d999c95fb146fac5fcbea9427b56898d21225547be05b80346d3ab7d"
+    },
+    {
+      "path": "org/audiveris/omr/util/VoidTask.java",
+      "sha256": "86a448ab5a030afff5ee31aba13462e706105cc7e3377ea80fa8e0ce711659d5"
+    },
+    {
+      "path": "org/audiveris/omr/util/WeakPropertyChangeListener.java",
+      "sha256": "d8b3b7339583b928c6e9f334f2ebfd75a24c37ea9cab3a859532bdffc3d480a9"
+    },
+    {
+      "path": "org/audiveris/omr/util/WindowsRegistry.java",
+      "sha256": "e8ff5d622756149537ded677aa7cd4340c4ec756aa14c391db4a559c9482b849"
+    },
+    {
+      "path": "org/audiveris/omr/util/WrappedBoolean.java",
+      "sha256": "d79426e4627eeb2fdf2e15ee64955fe57567737cf76f8debc8ea006f79df81e6"
+    },
+    {
+      "path": "org/audiveris/omr/util/WrappedDouble.java",
+      "sha256": "dc01cd9941808b278731b9c3e5bff5872c1025e5b49e92c915c852f6f5253bd5"
+    },
+    {
+      "path": "org/audiveris/omr/util/WrappedInteger.java",
+      "sha256": "2b01a117a4d89dd932f34f372ff69713845ab1204532df8226a9ca6bd7158f66"
+    },
+    {
+      "path": "org/audiveris/omr/util/Wrapper.java",
+      "sha256": "17555c741138fee87669bc84996abb7263250c22709ab669d9f5d718c594d552"
+    },
+    {
+      "path": "org/audiveris/omr/util/XmlUtil.java",
+      "sha256": "a066b561320a1d2947cf79a0c96a5cd45a67d05da1dfc9f0e7c8f67d6a77dfe1"
+    },
+    {
+      "path": "org/audiveris/omr/util/Zip.java",
+      "sha256": "9e2b7fd5d2663461e3969cc354476008e27d19473a5cd7078c7abf6fc1188e1c"
+    },
+    {
+      "path": "org/audiveris/omr/util/ZipFileSystem.java",
+      "sha256": "9db426ec313d705ce67d1bc33ca3a1605ddc49dd16187fe732cd4b20d8a24eac"
+    },
+    {
+      "path": "org/audiveris/omr/util/param/ConstantBasedParam.java",
+      "sha256": "e129a3989611abb364c9b9759aa395a755002cf59c75b78f08848b02fc22881a"
+    },
+    {
+      "path": "org/audiveris/omr/util/param/IntegerParam.java",
+      "sha256": "d2fb579e5c2161a869d2a80a55245ec094d1bc3b023bdaa8dbe0efc2febbff9d"
+    },
+    {
+      "path": "org/audiveris/omr/util/param/package-info.java",
+      "sha256": "3077536d89c599cf52d875d348970ca8cae706432d834b10fb1f017f1e2f14e6"
+    },
+    {
+      "path": "org/audiveris/omr/util/param/Param.java",
+      "sha256": "436b7fa44a84b74d7c09082985fed6d2c077e3730cf319bc6c2902f66acdb12d"
+    },
+    {
+      "path": "org/audiveris/omr/util/param/StringParam.java",
+      "sha256": "022e4234ad354b16b55825135267c9aa6d0775461b5573c0c4cea623a9054b2a"
+    },
+    {
+      "path": "org/audiveris/omr/util/param/doc-files/Param.png",
+      "sha256": "23b204e8f943ba69de4ebab780ccc12ebd19c211801d7b78e7579ea93ddeb100"
+    },
+    {
+      "path": "org/audiveris/omr/util/param/doc-files/Param.uxf",
+      "sha256": "6315d6e76add0793f54f70f45bfd2eb1669c32e5ad24c8992f386479b508632a"
+    },
+    {
+      "path": "org/audiveris/omr/ui/action/ActionDescriptor.java",
+      "sha256": "433f9fbb2fc5471329b17732e198094689c3cde9a89c932aff8d9352238a7751"
+    },
+    {
+      "path": "org/audiveris/omr/ui/action/ActionManager.java",
+      "sha256": "a83123388a8c80545624a929b75cf34ebfec0aa0d4bb233359f067747fb93df7"
+    },
+    {
+      "path": "org/audiveris/omr/ui/action/Actions.java",
+      "sha256": "9e23c25137c9861bedd77f83b2773f77fe2e3c2339740c9e8bcd25490a790718"
+    },
+    {
+      "path": "org/audiveris/omr/ui/action/AdvancedTopics.java",
+      "sha256": "4cd40a39ac6405b2d9faa9c3c2e89c35273ea23181c44ed771db6d3fd3d2e687"
+    },
+    {
+      "path": "org/audiveris/omr/ui/action/package-info.java",
+      "sha256": "911319ee2e8ad8c9ccd87512d201e373e98bc76453b71ffd15ebf32e31d4900a"
+    },
+    {
+      "path": "org/audiveris/omr/ui/action/Preferences.java",
+      "sha256": "153d5ed76b0ca7bbb716a1e58541cf00762e8e7d5233d8d53edbb5b82fd35b72"
+    },
+    {
+      "path": "org/audiveris/omr/ui/dnd/AbstractGhostDropListener.java",
+      "sha256": "c9235e674472aab36706e47c03f84eeb7a7c35911f1feb4aba82aa8df9144336"
+    },
+    {
+      "path": "org/audiveris/omr/ui/dnd/GhostComponentAdapter.java",
+      "sha256": "7f45ec6818e014be810b1c81b2565c81258588424d519a934911015896f1c610"
+    },
+    {
+      "path": "org/audiveris/omr/ui/dnd/GhostDropAdapter.java",
+      "sha256": "3c2fe830cc5125666ddc80f437ddf5bf9cfa449214236b0720016a82a3c24469"
+    },
+    {
+      "path": "org/audiveris/omr/ui/dnd/GhostDropEvent.java",
+      "sha256": "661d942b7e48b9a6c1b7c316f14626a062200b4a94bba070d3280181afc7b207"
+    },
+    {
+      "path": "org/audiveris/omr/ui/dnd/GhostDropListener.java",
+      "sha256": "da8c5886b209196b2294b594a83df86a324de40895299fbcd5c7c189b5823d22"
+    },
+    {
+      "path": "org/audiveris/omr/ui/dnd/GhostGlassPane.java",
+      "sha256": "9cc7da8884da19963947ec922da3b33a3e433a284271ca72c55f31099a96a2b4"
+    },
+    {
+      "path": "org/audiveris/omr/ui/dnd/GhostImageAdapter.java",
+      "sha256": "1a0d983f83679023fce1cb77b78831a721ed9ee67803c2af94c94ac44a136769"
+    },
+    {
+      "path": "org/audiveris/omr/ui/dnd/GhostMotionAdapter.java",
+      "sha256": "b2677bcb0fcde52071d5beb35f9a0ae419d29c9e164eead25ad99635b7a653a6"
+    },
+    {
+      "path": "org/audiveris/omr/ui/dnd/GhostPictureAdapter.java",
+      "sha256": "c6ec746d13e781361621c5c0d7f204552de43d8bbed9e2ff6ee4f6bb095e9f20"
+    },
+    {
+      "path": "org/audiveris/omr/ui/dnd/package-info.java",
+      "sha256": "3a96d8144f02e0d2b77af32e64d1eec7aae988371b1738c452c6604bd0ad7e71"
+    },
+    {
+      "path": "org/audiveris/omr/ui/dnd/ScreenPoint.java",
+      "sha256": "48bd5e07f07f32416c5ec629bcb1785a504b3f063a22040a2664a1227b6f3ceb"
+    },
+    {
+      "path": "org/audiveris/omr/ui/doc-files/Entity.png",
+      "sha256": "73cb10430bb68048a1254004138444ceec46b94088f835425ad85bf42c008bdf"
+    },
+    {
+      "path": "org/audiveris/omr/ui/doc-files/Entity.uxf",
+      "sha256": "1712cbb07a4776b0b6f6184bbca0843144461cc2a4f4365aef05bf6dd7ba6797"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/IntegerListSpinner.java",
+      "sha256": "05733e724cc503ead4e4e9dd9920f84cb3074d75377b47eec885dddec3412505"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/LCheckBox.java",
+      "sha256": "7672a259da5f3bc1e04ab8afb692ca0be8470f42d8c98045f426fa7fb3b4433b"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/LComboBox.java",
+      "sha256": "c5786bf2d0ab6c5902ed8c767d73889f585819838c92f5e3ab725340ccfcd3dc"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/LDoubleField.java",
+      "sha256": "a48107dde01a69a54e2f00ecb921310fc3f8b61aad36d011859aa3b9f44c5c4d"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/LField.java",
+      "sha256": "88f53a3f1d85f8c36f289445ddc06f56c9e4e3b98a3bce6a936ba39cc63910d6"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/LHexaSpinner.java",
+      "sha256": "354bdf92748b1ba3a64e6714e659b37684165127c5781c17556818785dfc7f76"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/LIntegerField.java",
+      "sha256": "d082a6d308cccc899c40f868568d3d7fca78e7574c6d055e3c83fadfb11df834"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/LIntegerSpinner.java",
+      "sha256": "e7e27c837c303cc2daa99a06eeed970a4ca9c4bdd885e707953a372e33436ccc"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/LLabel.java",
+      "sha256": "82a0cf4a7e02da8695b216ae25f3bdb6b40fbed6e6648da87393a74c2423894f"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/LRadioButton.java",
+      "sha256": "8bb18254fe9c5e3e6999e4b4e42da3461d50a4c13031ebc4db24af42b68c073e"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/LSpinner.java",
+      "sha256": "5bd6ca21b831a25c8415df9204864904771d5af9405ce807173217c3051a8753"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/LTextField.java",
+      "sha256": "daa3623820e7ecf0634bb42e18152b87dbd6524c80dcde685ab17febd50df30b"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/LTextPane.java",
+      "sha256": "2b7d6072171e68c7b1eee17b8ee9177cf2a4e8bc761fed0481c5a42b8f3377fa"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/MusicPane.java",
+      "sha256": "542c286eba79b69acc0ae86c88a34d68b410ebc9ddc807afbf6080a276d8009f"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/package-info.java",
+      "sha256": "588029f0eb806375aff84506b7b60c74f34b84656fefe1a852eeb5276cab7aa8"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/SpinnerUtil.java",
+      "sha256": "45860fac097a09a869250f83b8f29152a18b44c1e4fdd78f412fffd363ef814b"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/AboutAction.properties",
+      "sha256": "94381841c04bf077a1b7e72e82928cd013bdf70649b7ccbcb22da67cf5186f46"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/AboutAction_fr.properties",
+      "sha256": "c131c8dc0da02f161fed89812459ba4e150f09ade5c77e925d66b5629224c671"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/Board.properties",
+      "sha256": "f9fdf8a7d73603c52675616b3df58281b5fd2e4eadd83d6ea21c45b8c468261b"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/Board_fr.properties",
+      "sha256": "32423b4f5ab0586d16ff767ca3828b8a57c27f9965cf476443ee210a59172438"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/ConstantsUI.properties",
+      "sha256": "987ae960e9f9bd1dec78a831548003d3f7db3bb609c09c5edd6719edd8ad83e9"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/ConstantsUI_fr.properties",
+      "sha256": "125de5820b9f408c633e9d9281d1567705b148cf61c782ff795380bcf92ca255"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/EntityBoard.properties",
+      "sha256": "8d94f2466316f67dd248eeae145643a2b1d1ec9334c2bb7c6859273663b502ad"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/EntityBoard_fr.properties",
+      "sha256": "8a2fac0851d1b37553a2a11bbcffd189cb4865115871547c760dea5f25c16f56"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/GuiActions.properties",
+      "sha256": "1b77be5ccd3deda5adae977bda70c2ad1c3f131418280c96c84567fbb5f1000d"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/GuiActions_fr.properties",
+      "sha256": "9ec5370da19689306bc657da0d3b674e38ce63471e3c67bef5432f0ebe653463"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/icon-16.png",
+      "sha256": "a686bcd282dd4dbb1a1c9fa1210ca5a1c3778a7decee9aae68d539132abfcaeb"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/icon-24.png",
+      "sha256": "051be0e281aa46419e2553c7150b8506f2c1e389d5c287573a5b1708bc4a94cc"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/icon-256.png",
+      "sha256": "507f823a89e086f84866d710cf3d92678913ba4b53802d177a2bda19759c9c75"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/icon-32.png",
+      "sha256": "166c6f0cc27da7179fcf154e07687337a719f546a5ff27b91bb931520032d5ce"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/icon-48.png",
+      "sha256": "e6f6c900eaf693306c4c6684165841aad6599c7ff73d991c4b6b49f1f9823828"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/MainGui.properties",
+      "sha256": "6ee0aab7e10beaa87c13a4df2962a494ef5adf2b88d6ed661eda6640aa6ad0ea"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/MainGui_fr.properties",
+      "sha256": "eca14fbdc8f5908ccb94d6ac2b38da33d26d9a8d424c94b64e38f3ebf8c76708"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/MemoryMeter.properties",
+      "sha256": "d5e548041f5351467d804821732a643f1f43cf27bd72cd5181c598531dcdd15f"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/MemoryMeter_fr.properties",
+      "sha256": "26861446d47edacfc7c3913dff1e2b6454c0d3596958e94a4c804e092da77ac7"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/ViewParameters.properties",
+      "sha256": "ae45540d4437cfb3afbdec822fc9f13844efba9ec8e1be141c15e0c98999a5ec"
+    },
+    {
+      "path": "org/audiveris/omr/ui/resources/ViewParameters_fr.properties",
+      "sha256": "b0e654551d9029152373e29963d61a97bb1fd7e0ae3c4025c9724950598c6fe1"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/AnchoredTemplateEvent.java",
+      "sha256": "840f28b3dd128e48f8d42cd666a77b5db1d15b33bb75b29d8ca15b77f1fca922"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/EntityListEvent.java",
+      "sha256": "4fddb7592cca6e816286ee2d8dbea3995871d8566b88fa955d5aa000aa86a6ab"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/EntityService.java",
+      "sha256": "275e06b945bf03d263df7520bf69586b3184755376334a85dfc4ea89803ab23a"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/IdEvent.java",
+      "sha256": "4be9689d5a8e99dd129c3d8d32e013f991da00b918d674b784a3f334537053f8"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/LocationEvent.java",
+      "sha256": "2d6dba24ed6149b17d6af0e5d14fe2bf3e340ea288b863c5124e7da2425750a6"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/MouseMovement.java",
+      "sha256": "8b3b37d69b9d9a86e9b7b1c74837b6f8c425ccaa1f212dfd8be5e7950e15c32f"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/package-info.java",
+      "sha256": "9c3b4abfbb5e5e48bd65e98cfc1bdba42ebfb4b9552b5bad88e76f2dbf361a82"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/PixelEvent.java",
+      "sha256": "bbfa342a0f7e5b434c1bfb035c09eae920d959d7400c249b8dd8c9fb52317859"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/RunEvent.java",
+      "sha256": "1cdd143972df0f2220695a8c07e7b178190814807dc62cb5c90deb802acf945c"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/SelectionHint.java",
+      "sha256": "35b4d17a957021080aaca3ca0e94394a1d05f15c9543980d5101da3c85d4b4fe"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/SelectionService.java",
+      "sha256": "063efd15ad3fc6d25ce82e34d984dd63bf6db5b6dbede7df088dfd4f851b5e1f"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/StubEvent.java",
+      "sha256": "a2043a1b3a8a451bab440f3804f62b80129a64688afc3b7c7d72595d19e42bbc"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/UserEvent.java",
+      "sha256": "3478055d456a93652b08c3b9497c41744029b2345a666cfdc5065e9322cd03b2"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/Alignment.java",
+      "sha256": "f941246be398ede2508facfbba30dfbed0f9e91ae713eeaf63fff0c39c6ea6ac"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/ArticulationSymbol.java",
+      "sha256": "53aee64a0a1bc414d8ecf7751ab3558e017216f4bdaa98f7ac84dd00a9b697b3"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/AugmentationSymbol.java",
+      "sha256": "291ba6256f47dca3acb3ba9a0c451a9ea0c1bbef259e267b219f90fbe8d39f42"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/BeamHookSymbol.java",
+      "sha256": "af178fcad5cdafbafab498e502f4909e3b067af08d3c7ba99dbd19cf1ec47f07"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/BeamSymbol.java",
+      "sha256": "5bc43afd8a8eed5bdea9bc4321e718404ac7285c242447e3d179486956b3ccf3"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/BraceSymbol.java",
+      "sha256": "792ece58e461358b523ae4a96f8672bd4a4a4cc36d9cf7d140b03d762a8fedc9"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/BravuraSymbols.java",
+      "sha256": "f5accfd5711386365f71089cd41009a763f2834ffdeeb7b41a56baf6cf8959bf"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/CodedSymbol.java",
+      "sha256": "f754523a13b8109607681f0aaacfd5730adc5dcb91b00653c51e3987f788f233"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/CompoundNoteSymbol.java",
+      "sha256": "c42ee18ac43d3a42c819b9b647b70a211a2d7e61b5b98e6829b29de60a8cf3aa"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/DecorableSymbol.java",
+      "sha256": "858a49f7c322b092b2bdd092494e44c50d1a1d0cee215d72a6f94e174fdf3a98"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/EndingSymbol.java",
+      "sha256": "ade3c1568118cc60ff5438ed7e67cd7ff2f3707beeb9bd2869bcbb63ea8fc1c5"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/FinaleJazzSymbols.java",
+      "sha256": "74bc67c145f9f22fd3b6229b4aebf46ca24b4a36a35479720680bcac29c457a1"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/FlatSymbol.java",
+      "sha256": "e2f8f373bb21b2d2beb1e3a4f5cef654b24f296b9d8a588ad7bd99c694d452dd"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/FontPrintOut.java",
+      "sha256": "7f7e2b603829621dbf52ae5beecd4ba48a630bd90f1399938139dfdfa880ad51"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/FontSymbol.java",
+      "sha256": "e3c6181d471b6116ab48e0b41b21a1aee8b041361cd8096027d99583a57c58e3"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/JazzPercSymbols.java",
+      "sha256": "fff5a2b710f07f61a2a68fdff847d0407b1a55b74516f1931842e086da53e284"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/KeyCancelSymbol.java",
+      "sha256": "c340134817f0ffad251b145c16f102c6e88cd89abd5f97d9c46bd20da1a3a548"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/KeyFlatSymbol.java",
+      "sha256": "39dd49ce0d027a4d576f03b383a3c7b6206dd1fbb6ad1315a3e02c18ba78540f"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/KeySharpSymbol.java",
+      "sha256": "e8da5ea76a6970295b1b278d4b7856bfc0461fcebf8cd9dc9a3804645aaaa25b"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/KeySymbol.java",
+      "sha256": "f2b9b9feb8004cd33a03b5d1985faafdedcd102c7f9e0e0fc3b8c89407088614"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/LedgerSymbol.java",
+      "sha256": "8543fa5bd1f3d41b25d43db6a84ad829a0255eee69d322ebdd7902e148056c85"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/LelandSymbols.java",
+      "sha256": "552436e1d8ccb128a52a3616dbf4fcc3d62a3bcc3b8b9711216b989e40dff89b"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/MetronomeSymbol.java",
+      "sha256": "68653a4de3c41fdecdf55b0b5c6d72519d1874c7e4d32fe661d5687f129bd4f3"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/MusicalSymbols.java",
+      "sha256": "cfb101201844e70e4c9386cb170d5f081f66cdc24ce8436880ed03cadde4e91e"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/MusicFamily.java",
+      "sha256": "b1889f3c526311a7dee70b67fd8908216756d8e5f90feeeb42065f57bd8139f1"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/MusicFont.java",
+      "sha256": "0e56cf2174e36c9c6e99a6f50a45bcb86c9b689e5bc841fcedf6528597de3d8e"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/NonDraggableSymbol.java",
+      "sha256": "bc72be5b2d38ea4d388bb8b6df8e64c48ea59ec572269163c1dfb545509c966b"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/NumberSymbol.java",
+      "sha256": "c593be28d79be42b00773a0a9c0169acc47bf6d8643fe842a4860267fa4c3ee6"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/NumDenSymbol.java",
+      "sha256": "2d7d46e0f2588e0b9e21a388b1932c68ec5ea141af3f6a582e26b2d37bbacc60"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/OctaveShiftSymbol.java",
+      "sha256": "1c59abd5c61e4b5ba76e3d5c99d19a0a31e3e81c7b2c7e93b40da237610e9ba4"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/OmrFont.java",
+      "sha256": "f335a923775f968f0768cba0ea76de0113d806a96c51a259689e587f20eb388d"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/package-info.java",
+      "sha256": "274e4e53581ab8a40abc1a3ea3a9002a69cce04e590fadfd32cad8b7624ff5ba"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/PrimusSymbols.java",
+      "sha256": "60bbd7572c02150eab9138bab53ffae8723ee43e347ebc504a631e7cb9ff4cd0"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/RepeatBarSymbol.java",
+      "sha256": "8b049d13fe3ebacbb55bae038087459514d21abf12a94bb92dfbebf358a5845d"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/RepeatDotSymbol.java",
+      "sha256": "bd0eca04327c990b5b28dfb0512d6e973c9d417542a4db05e0c0446ae272298d"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/RestSymbol.java",
+      "sha256": "00b3508efe7b9916e6ebcb930da6ceaf2b9ebf8573d1cde62a249b98f8c376bb"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/ShapeSymbol.java",
+      "sha256": "6d6b9844ff0fdb4c1b1b2c1d7750794a343cb0dd7e641003898bddaca62b3db5"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/SlashedFlagSymbol.java",
+      "sha256": "d9c7923b6ae896d7abae744f5fd8fd84f77b0874876e07864e11c39cff739b40"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/SlurSymbol.java",
+      "sha256": "482500a39d91196ef8b1881dc1f2b1a1aa807307ad2e7b04adce04bc29e94339"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/SmallBeamSymbol.java",
+      "sha256": "087539716e3550ba02bfd142798827f2ef4df45ca14b4895c226621623d8f1c4"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/StemSymbol.java",
+      "sha256": "c1d2d136a6e1e67b221501e107c04c1cd7299f3ce4b54c4d2578ee7784727bc2"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/SymbolImage.java",
+      "sha256": "6109762b729d0d66f75a9a0683c786bc7a380f19c87f6ef476ceed44383e5b34"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/SymbolRipper.java",
+      "sha256": "e3f67a36972b0dbf109b1d6a942b765c604e202efaa3f8f95572327de01ce2e6"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/Symbols.java",
+      "sha256": "a1c781dccab950bbf766bc49a45d4e24cf147fd7d33753f3cf2c4181e7ffc909"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/TemplateSymbol.java",
+      "sha256": "fb95eee098535a27537facef7194839bf8356f70804e157bbd8127247218d2a3"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/TextFamily.java",
+      "sha256": "4c84852091fddab49d204bf271b297608ae2e1c3345f21d4b5dbfce377313e5a"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/TextFont.java",
+      "sha256": "945357e05dfa91d32c255c558ae1b70345cc7e8b853ac766e8677b1b76ad1ecb"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/TextSymbol.java",
+      "sha256": "79b67589704541e83dbcee0b9e29b7ec37a405002e596907b26357beb49c2ac2"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/TransformedSymbol.java",
+      "sha256": "af7e64b4319f33ce59ccefdda31d8bc81e97102910840ee93e9368d8c2ef64cc"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/TremoloSymbol.java",
+      "sha256": "5f27d93b4a39b5bc7ddab24d752f1704ed7d2a10f97316822cedacf4a47583a9"
+    },
+    {
+      "path": "org/audiveris/omr/ui/treetable/AbstractCellEditor.java",
+      "sha256": "c366a4b6a7db0266e179775e8bddccb4e5278e68507f43ebe4ea904f20ff264e"
+    },
+    {
+      "path": "org/audiveris/omr/ui/treetable/AbstractTreeTableModel.java",
+      "sha256": "1ef0bbe09b345d30d1aafbb30f19b17ab61eb55e04ee6627493f5e306369889c"
+    },
+    {
+      "path": "org/audiveris/omr/ui/treetable/JTreeTable.java",
+      "sha256": "e0372395f3dae7db4cc2b8bb0113fa6d9c9f08a92d505b7c351650515098ce03"
+    },
+    {
+      "path": "org/audiveris/omr/ui/treetable/package-info.java",
+      "sha256": "e47e9e45e23aa766f88f537b35f1fd28d7a208d060771a7fae7023af4c5a2325"
+    },
+    {
+      "path": "org/audiveris/omr/ui/treetable/TreeTableModel.java",
+      "sha256": "90f0f42bca81248438e0bf41fdff8247ea182110a2b262df3c209bd94852b0d5"
+    },
+    {
+      "path": "org/audiveris/omr/ui/treetable/TreeTableModelAdapter.java",
+      "sha256": "4c86c93f50efa1597de976d484d79dc1c5b9d5500777aeae75cddea8946d6a83"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/AbstractMenuListener.java",
+      "sha256": "16a91a0f798fcf0df565c75fe678737ca58ecb81213114fdd264fcc046269f09"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/AbstractMouseListener.java",
+      "sha256": "77c155bcfc8c8a89008b57d8eed1a834c9ec578a55dbc66bb1287f8c342791cb"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/AttachmentHolder.java",
+      "sha256": "1c1806c69ca91bd48261117dab90613d3c5e9afc16fa0698efa2b7ffc962a75a"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/BasicAttachmentHolder.java",
+      "sha256": "f07b259d3cbe361443317141c564d12c5fab7a66d5296bd6c6b8c97006646a63"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/BrowserLinkListener.java",
+      "sha256": "0840a5ee192b223fa34c058bdc1cd52b04097d0e08d278a327c1683c91a88cb5"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/ButtonTabComponent.java",
+      "sha256": "5dc0a2c216e3cf64ffcc03d6869a727db3ec5dcc96724f955854f222893f6e4a"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/ClosableTabbedPane.java",
+      "sha256": "85cfa0d943a1814ad8f64626e3766036f3556e96cfbc383da762bd06614bd28c"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/ComboBoxTipRenderer.java",
+      "sha256": "dae2ce3be6027f8fc0bd59752a41973f0bd005172eacfb88c8f8fa164e01979f"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/CursorController.java",
+      "sha256": "899c8e30019671ffa6c07e19a23eced7f41e9702a302d431a27f25ffcdb4b391"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/DynamicMenu.java",
+      "sha256": "49da3857d31db6e18bf9bcc1eaf406788744ebaf3678eac62d5faefee0d0e293"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/FixedWidthIcon.java",
+      "sha256": "f8a1d04ee7623a52b97f3e60e55e82a9bf1172d86288bb2b2048e59e9f3f422e"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/ItemRenderer.java",
+      "sha256": "4ff558626a17b6bd2fc91c5c724f79460a8e25709eaf12f24c66763c8e8a0051"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/ModelessOptionPane.java",
+      "sha256": "65f29c9321fac95aa72efebd1117291f21ca5efcc2426c10cf77080008906c81"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/OmrFileFilter.java",
+      "sha256": "7fe4da12cdd56cab2df7e0ed5bc3b39d23aedf67a696c39da7eb7c775625f460"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/package-info.java",
+      "sha256": "7fd1b81e41bd069ddafd573531ecec1a21c7ccda35e8345dd0b0c422d5f65c1b"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/Panel.java",
+      "sha256": "f0e2b67dea01032e727c6b991d488ffe5ff1f05c1a3c75a14e48063a163db40d"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/SeparableMenu.java",
+      "sha256": "1a1de311331d613abbcb595fc469d9828c958725b5b30781a06f86e80cb50964"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/SeparablePopupMenu.java",
+      "sha256": "c000f39762ebad1a0add4103e3dc64cd8af4d6192e0205aac93d6c23e2ddb12b"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/SeparableToolBar.java",
+      "sha256": "333311bc4accb02813058e37dd26f2b62af9fd19c93ea35a1dccea4fd8f9703d"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/UILookAndFeel.java",
+      "sha256": "aa3f302f8007333e4abaf9e37d91b60e6292823f43a93a3765c0a2803aae988d"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/UIPredicates.java",
+      "sha256": "a3ee0e1148696b298f07b180921839cf1426c7ac97b310704ab9282d7c6db265"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/UIThread.java",
+      "sha256": "8f88eeafeb71178b458a1fd322b615323d4f1cd467828e17ce18627096eb1fbd"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/UIUtil.java",
+      "sha256": "2599b884f5627ea05529f0055e5874c5a1d40deb027d0dafd02cdd3de0dc779e"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/UserOpt.java",
+      "sha256": "73ad84ff14cce490772d78d976b5f3ecbd583d9d3c040872b66616d4b40168f8"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/WaitingTask.java",
+      "sha256": "35da8d1c15568face03ae1e0046c5d937c6766825522e873bc7291a4c7cbd9bb"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/WeakItemRenderer.java",
+      "sha256": "2852f0d5d60015b933dd4487b05938efbe3743b87d214b391000579b66514ce6"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/WebBrowser.java",
+      "sha256": "57b1c61ac67d97bbc55551b8274110770c3458b09d07632e167a5c91bcb0e25a"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/WrapLayout.java",
+      "sha256": "4f0ac1c95cd4ad2a8723c7726d44595ee5b1016c3b0f06ddb663cae79c2f0e0a"
+    },
+    {
+      "path": "org/audiveris/omr/ui/view/HistoryMenu.java",
+      "sha256": "c755a8a9ad679d60973afbb4041fa7888debdc1619934e62c7d07517cb447691"
+    },
+    {
+      "path": "org/audiveris/omr/ui/view/LocationDependent.java",
+      "sha256": "e3e996eb203676c4dcc94c47c41353b07db9ce1e0fed2cff9d67e8661920575e"
+    },
+    {
+      "path": "org/audiveris/omr/ui/view/LocationDependentMenu.java",
+      "sha256": "45c694156f88ea3e1af7378a12b7e99dea03d6547234e4b03f09e2896b764de3"
+    },
+    {
+      "path": "org/audiveris/omr/ui/view/LogSlider.java",
+      "sha256": "22a295d403ff74c16da32ca2cc2b39d6bc247a54bad2ab89aac4705c2c02ecf4"
+    },
+    {
+      "path": "org/audiveris/omr/ui/view/MouseMonitor.java",
+      "sha256": "645cfb7dffa0cbe6939c69059d846378ae4e9e37b62bfd2ba65fa190d000a9e8"
+    },
+    {
+      "path": "org/audiveris/omr/ui/view/package-info.java",
+      "sha256": "638c749d7529241577bee047c405b085c5316a993f91c240ad68bb416452067a"
+    },
+    {
+      "path": "org/audiveris/omr/ui/view/PixelFocus.java",
+      "sha256": "311379b9b9c2188f7403fea00d382f924d7dfd86e883c905d02dd3df00920058"
+    },
+    {
+      "path": "org/audiveris/omr/ui/view/Rubber.java",
+      "sha256": "c240b21c87cf5581b3b5a4bef742b3d0bda85dd0aec5f1552cce6eb0adfcb92e"
+    },
+    {
+      "path": "org/audiveris/omr/ui/view/RubberPanel.java",
+      "sha256": "9fa21cc32ec2b69c938b68a826003be787d262c25c001555bb665ceec0c92dac"
+    },
+    {
+      "path": "org/audiveris/omr/ui/view/ScrollView.java",
+      "sha256": "e4d2515f43ea4fbb275bcdf0778e06b7cb93b7deca7d34d62bf69c80f0bd8cac"
+    },
+    {
+      "path": "org/audiveris/omr/ui/view/Zoom.java",
+      "sha256": "8ebab14a684c1fc018888b1367df8568fc15dec3e4ada74b62dba84dd2de0630"
+    },
+    {
+      "path": "org/audiveris/omr/ui/view/ZoomAssembly.java",
+      "sha256": "26674f222d29a5bccf5264f4d3ec667e56984496cc6df6542afa9db6570b93a7"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/resources/UIUtil_fr.properties",
+      "sha256": "9d70fff6cb6be7016cf24ec14d162295804c0e3e19c9852da2b4fb0c120847b6"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/resources/UserOpt.properties",
+      "sha256": "77306d8932637984a4251408a6b388b0f3bdec0d2592665ad924168ccbc2c099"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/resources/UserOpt_fr.properties",
+      "sha256": "c8a52e4aa84b27fe26561e19113faf28f9f94fc1379ce12b34ba1b54a21bcb1a"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/resources/WaitingTask.properties",
+      "sha256": "729d5a78631239cf88790d4652223a4cc310fb69c578af53c67a17f3bbed0dcf"
+    },
+    {
+      "path": "org/audiveris/omr/ui/util/resources/WaitingTask_fr.properties",
+      "sha256": "52104a816e67377ff43ee89047e2b23ee7b378c0be8e814f91efb32de5b40644"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/doc-files/Symbols.png",
+      "sha256": "b3f5ae41d257b2379cdae6e75e4ce290582f708e7622d335da37c33fb7786954"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/doc-files/Symbols.uxf",
+      "sha256": "fd7cb349cb423616584fb05ef052c3ece36e7b23d2a0e80b84b4d708f88cb367"
+    },
+    {
+      "path": "org/audiveris/omr/ui/symbol/resources/SymbolRipper.properties",
+      "sha256": "021f2916b11b33dbece907b1886bf435a17382a4177134f64ee4423f4a096315"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/doc-files/Events.png",
+      "sha256": "0e25d37b2cf3c0bc8cb47d0b3780d4e0bf7d17b08663e1d98179d90ae4bdbbb2"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/doc-files/Events.uxf",
+      "sha256": "8a2ccef09d0a0951718efa1cdaa6d56206eef8827cdc683dac536304161ef4c1"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/doc-files/Flows.png",
+      "sha256": "5abffc5c45f7ed745675e5aefe44fcd09970685fd0ca61c7becf8c3ac36e3eeb"
+    },
+    {
+      "path": "org/audiveris/omr/ui/selection/doc-files/Flows.uxf",
+      "sha256": "35c364eaa33f493a5026a5b4be405ce15ac4f5264442c91a75b6535e4cff0032"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/doc-files/Fields.png",
+      "sha256": "f50afb0fb83f2347fa2be1455524cd6d07010c7cc5826b37f5109db60bee0525"
+    },
+    {
+      "path": "org/audiveris/omr/ui/field/doc-files/Fields.uxf",
+      "sha256": "0b763a1a47c9ecb3488fee071b035e78e05ba770469035ff141cd152a4550388"
+    },
+    {
+      "path": "org/audiveris/omr/ui/dnd/doc-files/DnD.png",
+      "sha256": "3d09e5be97370edcae914985359d7f50e4afc6af1d20fb1f4dd8fddde240923f"
+    },
+    {
+      "path": "org/audiveris/omr/ui/dnd/doc-files/DnD.uxf",
+      "sha256": "170edaf115d0fb80fac2750baa1d85181110a97a580890875fb305d3a0b7bb9d"
+    },
+    {
+      "path": "org/audiveris/omr/ui/action/resources/Actions.properties",
+      "sha256": "a835bc7c1794d62e8ca9bc872b574a9870a6fe55498b56b3cbb445654dd15142"
+    },
+    {
+      "path": "org/audiveris/omr/ui/action/resources/Actions_fr.properties",
+      "sha256": "838846c30023b5b1f3022a7a33b056000528171313c4cc800f8d334ba3bdc513"
+    },
+    {
+      "path": "org/audiveris/omr/ui/action/resources/Preferences.properties",
+      "sha256": "fbc0cbe848059b3142b890e87b3cd756b993e8f532d15765c689d2e070f0fc2d"
+    },
+    {
+      "path": "org/audiveris/omr/ui/action/resources/Preferences_fr.properties",
+      "sha256": "3fd67144c48830de9b40b8527342af0d107ed85a7c589af41735143cc31da11f"
+    },
+    {
+      "path": "org/audiveris/omr/text/doc-files/font.png",
+      "sha256": "1fe794f9545086a20fc1a8065d797a9f74933232e38ef488f7db503bd6deaded"
+    },
+    {
+      "path": "org/audiveris/omr/text/doc-files/font.uxf",
+      "sha256": "ca3db55b8f8fbba2003a96a763b5d020daa7a4e40d7745e0e734e5cd4930a4f6"
+    },
+    {
+      "path": "org/audiveris/omr/text/doc-files/Text.png",
+      "sha256": "229c36506d96a112c584669875a9b263094a2d4d242264bba118b218a38380b4"
+    },
+    {
+      "path": "org/audiveris/omr/text/doc-files/Text.uxf",
+      "sha256": "be97be94976eef9c946a29126868f061191fea924f274ffe2f385cc3aaae9012"
+    },
+    {
+      "path": "org/audiveris/omr/text/doc-files/Text_Processing.png",
+      "sha256": "6dfb9b57e6ade3851c1d4b1afa844b85adebe3d1b5de3177f00a161dfbb52b7b"
+    },
+    {
+      "path": "org/audiveris/omr/text/doc-files/Text_Processing.uxf",
+      "sha256": "9a0e2a29b424b51c43e92ef0836e38add61ac1fe820b4464e7fe8257584fc288"
+    },
+    {
+      "path": "org/audiveris/omr/text/tesseract/Languages.java",
+      "sha256": "b233ad7e80ba95a8d7e80c9755886c476b6c471b8ccc790404802838dcdbe512"
+    },
+    {
+      "path": "org/audiveris/omr/text/tesseract/package-info.java",
+      "sha256": "e55240ec611e75268b68c16d9ad466ace9b6085695f534b8f7adc2e115211f34"
+    },
+    {
+      "path": "org/audiveris/omr/text/tesseract/TesseractOCR.java",
+      "sha256": "f29d52b96e9ea12b60edbfab27245f2548f25469a869a0ec695a5e7288f0d9bb"
+    },
+    {
+      "path": "org/audiveris/omr/text/tesseract/TesseractOrder.java",
+      "sha256": "c6b544ccdb382dc2f3873af4b4faef1bddba17e09e931271fe3965b8dd3cf186"
+    },
+    {
+      "path": "org/audiveris/omr/text/tesseract/resources/Languages.properties",
+      "sha256": "1128f1dfce3e7ab3443f1f6088c03fbba5016807a42496e3f141ea7b2dadc7f1"
+    },
+    {
+      "path": "org/audiveris/omr/text/tesseract/resources/Languages_fr.properties",
+      "sha256": "29e315b71e97c1e4918977bc2ef7671ffde8f56bd7bc8672c074490b44952c35"
+    },
+    {
+      "path": "org/audiveris/omr/step/doc-files/Step.png",
+      "sha256": "68efb7dc2acf3281f64a0e3f9b4225e3a415102da1489015f6217f999e4d7b86"
+    },
+    {
+      "path": "org/audiveris/omr/step/doc-files/Step.uxf",
+      "sha256": "ed427d882abbe84359e1ecad9dfb19deab164e0052d7f70fbeea9993fdcbaa4c"
+    },
+    {
+      "path": "org/audiveris/omr/step/ui/package-info.java",
+      "sha256": "4809b079ba0a8e361245c41aef70bf56fde227a612aebff8cf8a51a419c4dd0e"
+    },
+    {
+      "path": "org/audiveris/omr/step/ui/StepMenu.java",
+      "sha256": "92a9d9379bb547bcebc8c183466673a72f772b1b0f235ad78f1bdd23c12cb7dc"
+    },
+    {
+      "path": "org/audiveris/omr/step/ui/StepMonitor.java",
+      "sha256": "c02e510b7214ecf9b00c98a7252dc402339f635a9d7e2f90b49f98b9278285f0"
+    },
+    {
+      "path": "org/audiveris/omr/step/ui/StepMonitoring.java",
+      "sha256": "af02759f9508973a97f866bffe4880c468067fbdcaa0367b8619e12528b895be"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AbstractBeamInter.java",
+      "sha256": "9a9723bcbca45a686b643bc62b97df91137c341531c3862456916150c61b8d9c"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AbstractChordInter.java",
+      "sha256": "c65453b636f624054c40675aaa877d17d0e7b1551fb4457702e91d33b0f7588c"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AbstractDirectionInter.java",
+      "sha256": "2023ecf56f93dabffd2d0f7cd4581f9fac2af868ee0ea5bcebcee3e97ae6eed1"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AbstractFlagInter.java",
+      "sha256": "726307467a94e62641fe6385851d970348ffb66a78a08e09bdb216601fa33900"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AbstractHorizontalInter.java",
+      "sha256": "e99978243adc774aee3f078328b6cf789cdbec6a03b623be0981631728cf92f9"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AbstractInter.java",
+      "sha256": "06899dae74d5adb6dc7be927647c4b4ff3a184838b144faac4d1fcb59ad02548"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AbstractInterVisitor.java",
+      "sha256": "690c372dfcda0acec2b315884e5c1c034d0f748b7c5de8603b955843093dbf57"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AbstractNoteInter.java",
+      "sha256": "a2ceb3c00fc849c7852250c7a89b38c51f4a2c823996461bc30c5d7ba5f3998a"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AbstractNumberInter.java",
+      "sha256": "912310171e03dee02e46e0692d9a1890d6d71cef7d7b591a4b6f2d131fd3ced8"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AbstractPauseInter.java",
+      "sha256": "0d8ddda4be39abeb4809cf915c2d695e84b816761aa9007980472911a24a228d"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AbstractPitchedInter.java",
+      "sha256": "e83880c7464fa9448496275760b2e2e6d092482f32d2be05bb73cc79f7732746"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AbstractStaffVerticalInter.java",
+      "sha256": "84557f21314ebdb764d79dd516ec2f45b2a4fab1fa8f424520926860562dbeab"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AbstractTimeInter.java",
+      "sha256": "5d71d0e5b196c803727c65dbb2053270e59d7779e71e7667563fa79b61816a91"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AbstractVerticalConnectorInter.java",
+      "sha256": "ba731f63fc24f71f2ca8b8d42412cbd8ae558be9c2b7247513b076dc051def26"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AbstractVerticalInter.java",
+      "sha256": "39002b48db8b6f37436276b17ee9aada0db410a0cd1823b91a02906dce45360c"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AlterInter.java",
+      "sha256": "9e5a545549b2f0e05e76fd906895bf1bd8c0290530c379cedafae2da11bf159b"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/ArpeggiatoInter.java",
+      "sha256": "f7eaf4a2d8e2a4f7c44ee8fd68c9f3333512a7eb0042a4677e17d3a8486e8811"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/ArticulationInter.java",
+      "sha256": "066ba13b7da051b71335919d1a4a62a4e010953dcf450321191cb92ab4e559b2"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/AugmentationDotInter.java",
+      "sha256": "4741eeafed3105f42e908dcb810eea65d7e41400a305f1a693ed7235dc5fa87b"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/BarConnectorInter.java",
+      "sha256": "c57cd28951ff55ae6c9907f7283784956f6fbd9fe50d94bf425c2038e1d16be9"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/BarlineInter.java",
+      "sha256": "04fbca03c0b2aa7bfc1fb4a1328be886d608795427a7c77ee7826d1fad06a132"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/BeamGroupInter.java",
+      "sha256": "7ae2674590e63187872b504717f69238a0ab0a8f2137cd45a43ec1e77d95f89e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/BeamHookInter.java",
+      "sha256": "7fba710e28cc37098bb42eebfb5dc767f9f1f11a964a7ffacb099c3bf523e01e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/BeamInter.java",
+      "sha256": "0b2381e3a2b3d82be86a67628f1c46aeff5de350e62068e085e9460fa5de564b"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/BeatUnitInter.java",
+      "sha256": "31012f44b15e1ced9a6c67ffa792303dcf2529a159d52ede794775edc388d054"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/BowInter.java",
+      "sha256": "cc4e7541308f55a811edba7e3df3d07ee975ec05b1f2cf6734aef01f27614570"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/BraceInter.java",
+      "sha256": "69c9056d710fac481e06ed7fa8dba86e0cd5c9d679fb0bd7d0f4fdfe32876013"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/BracketConnectorInter.java",
+      "sha256": "e6c73e03e1fe745b09d1531da77fb7a3dec1cbe6755dd42961c2dafde6bd7b8f"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/BracketInter.java",
+      "sha256": "3eebd8b47545947618bf06944942d6850dccfc74c82cd21a08c80810ffb39a62"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/BreathMarkInter.java",
+      "sha256": "df0889d4308699327a2d745408fb435a6629d63f7a3f02aecdfa8a1d3a5f1196"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/CaesuraInter.java",
+      "sha256": "67fe99e551deb30dbc3e098e6bfc3bfa28705ca6cdc00aa2ebabaf9ab4adfd62"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/ChordNameInter.java",
+      "sha256": "b6af5a455a2e8cda7c25bf7026b4d0f2226489beb95122d94c3708803d6cb255"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/ClefInter.java",
+      "sha256": "0b8a281e6a96473ba8364cba63bb5c83fc99718e93819d528bf62d502ddc9f45"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/ClutterInter.java",
+      "sha256": "bad99094627e39a37b3f5fc6fa56d79ce229938b799dc79da1eb2897efdba917"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/CompoundNoteInter.java",
+      "sha256": "54dc650dd8d9f625069b112b370785bf02e32cb7cf6dba8cf06498cbf4f4c909"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/DynamicsInter.java",
+      "sha256": "f1fa64c5af4b53c71e54799c9d05a88424e8659a81e30392d1fce9c2dfe29ca0"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/EndingInter.java",
+      "sha256": "312e38ea5f672a0c05011e426b2a44b0b6f4b8aafa3601db018bb5bccd404030"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/EnsembleHelper.java",
+      "sha256": "4f33733276b05aa4e9b72ec1bb960b2a214f20e2652e310287c237f66ec74cb3"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/FermataArcInter.java",
+      "sha256": "dc9706fc0d9f3e0548b2dd5ecd8bb0a5660d60c0df6873cee647a81884ba4edb"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/FermataDotInter.java",
+      "sha256": "01c23dc3793c2d7729d78f5702a08f08d2a000c496fcacae480a015d942a1659"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/FermataInter.java",
+      "sha256": "64d70def5559089b6ff6412f043cb7cba696ddfb491c54acca0e80515d2ed178"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/FingeringInter.java",
+      "sha256": "4ee36d70f612523a32904d4488bb1c7a10c98b281fda0469e388567647c59b09"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/FlagInter.java",
+      "sha256": "c046cd14dcfe7b35924ccc7ac6aae00ff7d1536fe200e8f98b0055fab9402065"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/FretInter.java",
+      "sha256": "4f7a176b6c426c0e9c2013fac243ddb37b8021722e675661cb1d1e83021605fd"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/GraceChordInter.java",
+      "sha256": "aeb7215544f474a7db3440d2bf25f5a2737a5fc37c93883fa382ced699c261b8"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/HeadChordInter.java",
+      "sha256": "2da9fd939ba5f7053d6ee4c90930518fb77e2621f23265574b07d66d75ba74e3"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/HeadInter.java",
+      "sha256": "ce32f3497972606ec696f59928e51bc9b057e74f13dcbc7306a73f7c46d99fda"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/Inter.java",
+      "sha256": "8f9b05a7e8b75a6f6636f99ebfa6011d5a38caf61fcfc544529e29882dd3b5f3"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/InterEnsemble.java",
+      "sha256": "5be0c6f25a7ab5cd7da36a39d81f8cb8c99f66ab46834f13d1eb064bb2d92904"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/InterPair.java",
+      "sha256": "536613033430b133bc0d7cd89a452c9cc12049bdcdcac76ba9966241895e960e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/InterPairPredicate.java",
+      "sha256": "63f6fd009d6bfb7386db808cd754ba8a0dcf92dd36cf8f76066569aa3ebe85da"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/Inters.java",
+      "sha256": "8b4dab0fe3505d19523f08fcc25dc20d5d449e0419f23a0398aa319db78b588e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/InterVisitor.java",
+      "sha256": "ac52b02a88d09309bad6c7d9a15f7567313596c26b3bc23d2d335aac49c1afa0"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/KeyAlterInter.java",
+      "sha256": "dc6d3681a822ad0e932cda85fb7191a4183d5437ea8d4f8372887cc83e04aa66"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/KeyInter.java",
+      "sha256": "9ac79a8dfc2756929a10696623ec811357e9bc991310f6c7bc5d7e9ea3f979c8"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/LedgerInter.java",
+      "sha256": "33841e91099267c9e394684acde89377e0199b16bb9b883ac6483221b6fe3e14"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/LyricItemInter.java",
+      "sha256": "eaf9d62e5a54788120ac6c9712d4f64081c6b1110200a8e100363917ba3bf7aa"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/LyricLineInter.java",
+      "sha256": "bd2c66eb5a699a91ad1507a95ff43a2505a91c36dadfb96ead7b3133df67b99c"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/MarkerInter.java",
+      "sha256": "0b0fa167e215c7b7f43f30a3d5dd56ac0a71d9c3eaf2c46440c134a7d2eea984"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/MeasureCountInter.java",
+      "sha256": "313b4980c73421b71bee117362bd56dc576112d7482009fc03bd8d214812d22a"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/MeasureRepeatInter.java",
+      "sha256": "eab10bf80128e7feff175907387b3596734c9aa88b8e26c6d33d61410c9749cd"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/MetronomeInter.java",
+      "sha256": "ff00f8fbfca83198690f611f3ec45fb6dd6666f8e970bfd214e97b55af18ecff"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/MultipleRestInter.java",
+      "sha256": "e5ff7b1756373e0f2165a2b937bc9c19b185dee5c848a7612029c5f694377900"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/MusicWordInter.java",
+      "sha256": "376fe9cc0f89e68eb41a04a3fde5859b803d7c104fa25c075d27372674005f1b"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/NumberInter.java",
+      "sha256": "2c49b44d065bb83094d6c3188ecb290809f866629c7744ff7e84a8d48a252206"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/OctaveShiftInter.java",
+      "sha256": "3ee20f9fc34f9803b40e2fdc58847270a1e5b9c106e847fe94ecfb17d887e66c"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/OrnamentInter.java",
+      "sha256": "64796a3eb6824c71d5923fb4f96436873b582f6b25ee35bffc31aeb87ae22605"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/package-info.java",
+      "sha256": "bfb60ba91bf8f7ed8d4c519302647a1400c6d87a809ed982808b57a88c74a78f"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/PedalInter.java",
+      "sha256": "4417e45d19acc135042d0554b1cf9c0e0fdd27d13a8dafa02658bf9e0b619014"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/PlayingInter.java",
+      "sha256": "74c77975189383a37dfabad9b608cf6203d39d7e4812029d5161cae68636dff7"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/PluckingInter.java",
+      "sha256": "1a68d11dfe2529e2126b4d69379e4cd61edec453dd7a79cc5ebba712c04c1d61"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/RehearsalInter.java",
+      "sha256": "4cb2d077baf855ce3a4ab825644769530021a11e9f69c50cb10470147bf46596"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/RepeatDotInter.java",
+      "sha256": "81e4c8ab36979233b9594310eb58bea8d5d603988cbecbfd57eb155134654bbc"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/RestChordInter.java",
+      "sha256": "7a34b2dea157a2d1837f085b9d9fbcfd8df2cdfe773011f2ec3b0350d1b08257"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/RestInter.java",
+      "sha256": "cae927879fa97f0b16098ab07b6c49f8ae0bc41779db61d01521dd22786d320a"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/SegmentInter.java",
+      "sha256": "d680b7097c9a8967f96f10f343d6be592870acac495ecbeceae07494b2784977"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/SentenceInter.java",
+      "sha256": "8db0faed1ec319d27833eae8d4e8747cd0ff41cd45e6dabb92012280c235093d"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/SimileMarkInter.java",
+      "sha256": "20de915a889e24b8a264ed9eb117c856e1ce1f522e008194bcf0bd504dcc8514"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/SlurInter.java",
+      "sha256": "317847fd072e85392d3adb961a42f7e0ab2087c7bdd8a6acc96dba8dfdf7e05f"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/SmallBeamInter.java",
+      "sha256": "fc9539822da28e165f9a7e3b6c2da42a1175fc3940d3ddd661056ec20f7722d6"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/SmallChordInter.java",
+      "sha256": "3bac6d4cd559424e965b0d5501fc851e9a25d0c36d1d71cb9552af09ddd01d64"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/SmallFlagInter.java",
+      "sha256": "197177553962a97fe2a48a3a3573f0d2493eeb37dc7a80d0923b5243b268cb56"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/StaffBarlineInter.java",
+      "sha256": "632c21b282dfa366ad7a3c13e5d10f0c337b54acb4c648f68416a9a2c59152f5"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/StemInter.java",
+      "sha256": "bcdb1b67694f45de89a9ad8712222e77af7c6e29247f5edd487d8dcabd11eeec"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/StringSymbolInter.java",
+      "sha256": "b849c33a8e6136dfd17d764608ea78d90dfdd61bd4511ac768b1bbc91f65fe97"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/TechnicalHelper.java",
+      "sha256": "5278b34e100e2664995df5b3d4f7cc5460c0bb89d10b10dc3bdd5043f4d78ab9"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/TimeCustomInter.java",
+      "sha256": "42a9aae51b37f250768952b015b5980bdcf0f6ede6a01dfb1b5f74909d185003"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/TimeNumberInter.java",
+      "sha256": "cb5d5c71c2d3b2903289b3afb085fb551b110be2404fddf083750a2fe75312c9"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/TimePairInter.java",
+      "sha256": "9fe9c624fc2636d33d4b09170fc872628ad030418d76934557c9ff2b51f0deff"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/TimeWholeInter.java",
+      "sha256": "3dd4a7fcfe638202d825a43f980119fef81c0cddb809ce65558d0050a4ad7084"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/TremoloInter.java",
+      "sha256": "c4c15d448e6dbae91561c7169170bbce2a9328fca44edb6ddd6717bfa59a43a6"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/TupletInter.java",
+      "sha256": "7adc8b88dba6f16904c072d7fd864848c4172e9e7560e8525c21de68031d6584"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/VerticalSerifInter.java",
+      "sha256": "2b287c262dda36de241168d6dee989da23f19c38a7883424fe914f34645d12bd"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/VisitableInter.java",
+      "sha256": "e6594bbf4899f183dd90afed6e84f74cd0dab0089d9d3e2157dacdabbbfa4d76"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/WedgeInter.java",
+      "sha256": "657246cf90234291e42cd826cd62995f6ba2c4f95d4d92509156669ae26f779e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/WordInter.java",
+      "sha256": "aecc549df47815dc06fe10d6c9c76e5aae65c132c9a916f3be152dbbff51b0f8"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/AbstractConnection.java",
+      "sha256": "bd11a796c1d176f42b087e31c23bffb004eca7cad4749a0f36ddff3573265f81"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/AbstractStemConnection.java",
+      "sha256": "71b7605365e81231eebf1e6207c389162fd924f2cdfcc84f8de3cf8903fa690d"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/AlterHeadRelation.java",
+      "sha256": "9aa62e928f57f46db0dcec9a15c654b0213441e88e1d65579553dcb796b2fd75"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/AugmentationRelation.java",
+      "sha256": "0586a5a4b69a17a71384628dec6e5ae0a0825eaac5748c841b54181f3892bf74"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/BarConnectionRelation.java",
+      "sha256": "eed0f2612953a9d5dba67c863a3fc5791a8c1b0f7747ce764eac23ba24d672c5"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/BarGroupRelation.java",
+      "sha256": "24543c4f0d9403577ddf0677947c3f5f7789c799a1fa7e9f61095e79e8a0561f"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/BeamBeamRelation.java",
+      "sha256": "119c283955cc2bb713844c7fc37a7c61f42e4391781a6e2e47b3670958ec4e21"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/BeamHeadRelation.java",
+      "sha256": "94976f962ab541f0ee05e4ccc150087732837d4003371ca03a174a7cd3d53b22"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/BeamPortion.java",
+      "sha256": "705661a3ec88ad26b8b686916d0f465838edcadc42ee9ac252b3f6f03bfa1cb2"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/BeamRestRelation.java",
+      "sha256": "6eb53814d265d260329b9aee029fa1de0b5506db70778a83b38ba0239d47fffe"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/BeamStemRelation.java",
+      "sha256": "3ceff58fa9b298d97f325372d0e5a9b363755f3ad47cac7b66b07bd8d1e735f1"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/ChordArpeggiatoRelation.java",
+      "sha256": "11a552adfe7d7de87e349d4b540586cb9a2ca5866164242ed33834dac78b8d5a"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/ChordArticulationRelation.java",
+      "sha256": "0988ee871491d2716597fb8a877e0d24dad64e628d7c5ee4d2db906ca6b48206"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/ChordBowRelation.java",
+      "sha256": "091cd1168e9dca8ce470caff52d12ff9aff63855869ad290854b903ef305a0e6"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/ChordDynamicsRelation.java",
+      "sha256": "ea0eaf31bdee26d2a861283584f7e8ad4a79fe0da5f85178dd8ce1d6147bbfaf"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/ChordGraceRelation.java",
+      "sha256": "429f77300a6c196423bf8403e28b1dfdc4ccb0b71db787bfed18ee10a7ba21d4"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/ChordNameRelation.java",
+      "sha256": "b405327a2135d0f116e19c9aa799a87bfa237bdef109a1f086d2618c77105e98"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/ChordOrnamentRelation.java",
+      "sha256": "fb72a6ab3007d5289f4cfcb5eefb32477ee76af1d9bfaf6b7b661051e4700e0f"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/ChordPauseRelation.java",
+      "sha256": "e8daffba7f9bf0b17c480b0593d1f43796d04f0865c77b296b499f7ab6f2714b"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/ChordPedalRelation.java",
+      "sha256": "5ae58644052d0e23e4dc98f358628e772a6223691da73c533f39d6993fdc391e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/ChordSentenceRelation.java",
+      "sha256": "03a568775a547c83330cf0aad8ace960d8c1836a6358ae07f53bb7a812b6e4e7"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/ChordStemRelation.java",
+      "sha256": "80899bb830f65b05dfb546b9cb7ea0e4a38b9719b2dca2dc1cc76db0d5686cb1"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/ChordSyllableRelation.java",
+      "sha256": "da790f8c572a73cb077c0b96b9fac0cfa0031b0146f7d77f363a4b1aa3b80beb"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/ChordTupletRelation.java",
+      "sha256": "f581cb9fa0b5f7e884b610d7143e662af29c3b1c2779b3eb1acc051696108b8f"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/ChordWedgeRelation.java",
+      "sha256": "aba2a0a338e88f0938fa2402e1c8a5cf9fb20201ba98b4c5d4c75f8a773b9563"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/ClefKeyRelation.java",
+      "sha256": "137fb2cbe1cd8f5ab55493b9388938aa404062b02e9812db7df0cdcb0fc99649"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/Containment.java",
+      "sha256": "f28a217c92156ae65862876c8f638f391fe1a90f355ab7b78f2457f966c96f14"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/DoubleDotRelation.java",
+      "sha256": "0acac9bd8bb88dfeba5e293a78a2fd5e7383a2b9f89f09b9306f563b1943adb4"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/EndingBarRelation.java",
+      "sha256": "50b4c9b6c5fe1329fee774d082e74cbba0b735067815e7c73a88b608ada961a4"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/EndingSentenceRelation.java",
+      "sha256": "98528865f0713f07886fa27f52649c7ba2c64affc0ce04414ecbe8cab4031ee4"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/Exclusion.java",
+      "sha256": "e11b275769ab1dded6344ea234ac387c719142dd9e0f3a2fc09417f05347459b"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/FermataBarRelation.java",
+      "sha256": "992dafa12416600ba2e5c677079d3d804e75960711cd721c7284a36c999a9bb4"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/FermataChordRelation.java",
+      "sha256": "53ca34855b65c920069005a9526a4d49097c014e3bdde75b23e7a80ca99a7684"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/FlagStemRelation.java",
+      "sha256": "14bc68d01ee904aea27949e6fa6b0dbb38b8b54ccf8762eac690414b2fb37b4b"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/HeadFingeringRelation.java",
+      "sha256": "6bccf5966d58dc873d0e55ba75047ca20af1af230497e947e38b096636020e6e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/HeadHeadRelation.java",
+      "sha256": "61cb30e85dc84ebd0c06c4fd80c2989570e94707ec0d8f94f2e30ec2634eaac6"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/HeadPlayingRelation.java",
+      "sha256": "50fa520468eca38dc7d0f9200995415314b18ce6032e83970e3042114e21b601"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/HeadPluckingRelation.java",
+      "sha256": "bda0fdcc436fe180f658bb01381767b5a4272e66ce77403e228cb52ee1366d91"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/HeadStemRelation.java",
+      "sha256": "f8828725da97dc44d9bb350adbb8e1055eb73934d0d0386e54e8d95994070eef"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/KeyAltersRelation.java",
+      "sha256": "d63b4770683cb395af3615506a90975c6f851e52c4949cbe36d73883573bd001"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/Link.java",
+      "sha256": "e27734fa0f4273db91527ed969ef1881605cda32eb970bb464ea037b0f0ed34e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/MarkerBarRelation.java",
+      "sha256": "2143d80b64e4cae2c487694ed780105b9b557a0acbbc89b1aef4c35c52a3b795"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/MeasureRepeatCountRelation.java",
+      "sha256": "cb4461ebdf3424a8e87ec16576fb46305bd3c56e160f6d739495cdf3bb54368e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/MirrorRelation.java",
+      "sha256": "f8b894a57c1f4d07d70586f56955d6dc6d9e704a8eef360c21c6e5838c5c3498"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/MultipleRestCountRelation.java",
+      "sha256": "4a1f63ec71dc4bbc2b90db57615ad777421b6c7ecc2b720e785c062b305b8f0d"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/MultipleRestSerifRelation.java",
+      "sha256": "2027717599399189d06798a10667effc4dbfb7a19af7573a7ef1e1d7fb528e03"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/NextInVoiceRelation.java",
+      "sha256": "78768f96c839bde7a261e28333f43d1b12e90f78fd3bb05c1788c5163a1a16f7"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/NoExclusion.java",
+      "sha256": "1cd69cb24c90643ad927f26a1483116a6449ea30bc52b64bc1f4d03b69db179e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/OctaveShiftChordRelation.java",
+      "sha256": "153e7cd36b3382aecd9a157c32ea11b5061000bc4976310b58540fd596f18a66"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/package-info.java",
+      "sha256": "aaab6edf174ca73de49e9d8ac9e4bac9f4c33792046aad167660ea735715803c"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/Relation.java",
+      "sha256": "7bc7a0bc2f2ef571a3d8cf4a93d1d2de8bc942f1855264f64d3bddcb45588126"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/Relations.java",
+      "sha256": "a9c7f91de7357673b9778c55373fc0c756b84c1fa1bb0855efb21715254ab278"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/RepeatDotBarRelation.java",
+      "sha256": "d2bb9085400ad52290e53a8484a324cc12816b7d349ce0e4c4af98031de8cb7c"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/RepeatDotPairRelation.java",
+      "sha256": "94a21ac55cf036cc7afd0c08275377c5d3f530bb5fa0d3b7dbd8557e5ff6c14a"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/Rhythm.java",
+      "sha256": "050e0dbab9d94d113cc62e122b6866f2b1688d6371bf67098dd86f4011e73456"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/SameTimeRelation.java",
+      "sha256": "1cd79d1548cab5305b2adafae47f476534dab0c243782e1150d41167808edf6f"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/SameVoiceRelation.java",
+      "sha256": "5ae51c3ca7ee4232eb807319a928b275330e80ec8dc2556c571660da2fe1f967"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/SeparateTimeRelation.java",
+      "sha256": "2536c137a3edde836febc49904b6aa07e761b310bd6abe91a93c1c83e90679fe"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/SeparateVoiceRelation.java",
+      "sha256": "16e1e22c292796801cb317dd5d85cd8b6fb1e5062768eb86668366b838985137"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/SlurHeadRelation.java",
+      "sha256": "ce27cd34663f2929b6f9d538f86ef969cbe3e93a8468f6ac204dc24e62ed7044"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/StemAlignmentRelation.java",
+      "sha256": "c78f04824f68bacbba6891fb3f92998123e6302be9fa801a1f670dc741a19d1e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/StemPortion.java",
+      "sha256": "2290464cd5a6f66d030d5d8699d56a8d3cbb255aba9787c409df693f62dc6b89"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/Support.java",
+      "sha256": "8b6171dd1b98b842e8defcd9758e6003d315534ac3ae79864ccc2309e94ad4af"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/SupportImpacts.java",
+      "sha256": "8bbdaa99a990ded65c69aee9e99e8eb0deb82506a6c620d78ab3f4372953a8f3"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/TimeTopBottomRelation.java",
+      "sha256": "9c72538c304ac7c7855a1c699f912d20f788c84b59363b4b1d0725d38ab9b72c"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/TremoloStemRelation.java",
+      "sha256": "6ab31ac3276c3b3438f3d4d27304148ae9387cf3cb50365c08ae2d9adde47ceb"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/TremoloWholeRelation.java",
+      "sha256": "b88c61fd577be60b0cdc253238fd1e79050eb8e57933ad5e4a304a95be632627"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/AdditionTask.java",
+      "sha256": "5ba806c816148cb5c7ac1bc63195da2e36e2255abac3615268611aa4cc56405b"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/ChordListMenu.java",
+      "sha256": "a44c19a832f0977f8c9056b158fe4ad72aa482b26d36c9207ee91c26c2359b5b"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/ChordVoiceIdTask.java",
+      "sha256": "a0a38fb6cdd4b157662740d212de2d64c4b842b509c8a4a0b214f27c0ab04feb"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/ConnectionTask.java",
+      "sha256": "2c9c57ec5a21809a1e80d409f287ddcaab495039ddc73b3d5175922ea9818e2e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/DefaultEditor.java",
+      "sha256": "a5b84c210569b999f4573a2870bfeb6108a889a56a75f715d40c14dcd2ab3325"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/EditingTask.java",
+      "sha256": "6c1db5f1f816fed8931e29f10f50c5615d7cf73c0010d7a5e499aadeedab2346"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/GlyphAction.java",
+      "sha256": "2a14bb176475c8b0499eadc3ac0953cba0ab23d26684cf8b928e435dce372155"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/GlyphListMenu.java",
+      "sha256": "a7e4d0c40fd1d1b78265fd27d8d663dea05385d4e1385722dc5515ebe05070ad"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/GlyphsAdditionTask.java",
+      "sha256": "5f1d0d1919b8eb77aecefbdd5b8e9af3ab25b83b59f2930ef9db304f31225838"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/GlyphsRemovalTask.java",
+      "sha256": "97bd38a488f30e1ed18475ce7b3ccfba046dc37a769ecc2fb7ff33ad03657c3e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/HorizontalEditor.java",
+      "sha256": "d7539aadc6f3b08e62f2d710a039c7e32fddd26416c3b041959ce06afe731dad"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/InterAction.java",
+      "sha256": "19fdf0cd864497346d68cd22039dfdd4ee27bbd719a42b90d0918e0cc2a222a8"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/InterBoard.java",
+      "sha256": "24a14bd1dd426092bddad3bbdae19bc600e579a0a62f011fe5b1839fa2f56e13"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/InterController.java",
+      "sha256": "38b751a1a99b6e8b78715ac9b07a43e921e463d9bc5d2014f4f87701b5db8987"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/InterDnd.java",
+      "sha256": "7f3ee467a72577b2abc46f99d17b999331be0c910bba9159a8de209015b972cd"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/InterEditor.java",
+      "sha256": "dda00d6c7dfa55718c275f8de9ee6235a227b9c8f5aa128c2e217dafba00725a"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/InterListMenu.java",
+      "sha256": "f3fddd269a4c0bd40f438c5a28c0ee5c386bd5daebdc604e5eb2d1acd11675fe"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/InterMenu.java",
+      "sha256": "d0ae920b8a27ed556b12dca3512b30acb96aadb17a14f2bbd9cb81dde0d4ef76"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/InterService.java",
+      "sha256": "346491b14a2b08f2f8f19798f71da58878e64b954023ef85226f843dac36fb16"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/InterTask.java",
+      "sha256": "dab9dd67ae09b75b3404b87fbbb0cf61b1227f925e51c010d9d9eec16c7bf0d2"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/InterTracker.java",
+      "sha256": "ee9cf7cda638a63274b2789bf5567341f3851256bdb367a867f7cbbb968f7bcc"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/LinkTask.java",
+      "sha256": "a643e9ad06cf734f5813b86f3f6a2b88d95e5e44aa3532f842f7fbc00ff720ee"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/NumberValueTask.java",
+      "sha256": "24ff1446c959310fce8b0d1f2c22d8a7dce9b66cf9e285362699ed7eb618966e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/package-info.java",
+      "sha256": "94d8f4741804a6530a080b821c0c0eb04594a1523146762779b9f819b68d2cab"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/PageTask.java",
+      "sha256": "5b493d5ebadcf4372239425f691850f1c3e89ab682823fbecb3f27a884159ea2"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/RelationAction.java",
+      "sha256": "11f178b196f8a56407a27252807fb79ccc96c64a23e53b91f927daa42d64c425"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/RelationTask.java",
+      "sha256": "c6f252c5e5b715a89a977a87bcf316f0699e9d939191f148929c633eeee2d656"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/RelationVector.java",
+      "sha256": "3a87f7a496d342ffff9acc0ea16ef3ec28e3e980415d981f6afde24ad8dadcdf"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/RemovalScenario.java",
+      "sha256": "4857832afe03c00a2f775b47387b9ba9d035107686e0a4f683e9fcad211dbb49"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/RemovalTask.java",
+      "sha256": "7f08baf23440d2656ed2a83a09fc3d67411ca0c983c97440e2b74fba23b1df3c"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/SentenceAttributesTask.java",
+      "sha256": "0ceb90922cb8df24b6916fcf7933f46e31101d480e227bab0ce7acd162787023"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/SentenceRoleTask.java",
+      "sha256": "5a413adec6e1e0e6b78cd07583b853ba1554f7eb1b737c7076577c4db6ef9a25"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/ShapeBoard.java",
+      "sha256": "285acc751a7af4df7d0ae25be0fb9eb7b9e85eee5b06421726a92bbb1d6d643c"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/ShapeShortcuts.java",
+      "sha256": "7d6291fa4d06756a605b851a756b6d9290079c67db195c764e22ba6ccdef8437"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/StackTask.java",
+      "sha256": "4223a3b4700cb83868e13a0548e843d9d706e6329b03315f7707df0962471c87"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/StaffSelection.java",
+      "sha256": "14bce3a5447759ee4122b479a549187539639cd42f7006bb0feec5ca67de0458"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/SystemIndentTask.java",
+      "sha256": "c05293608543b6a7a45cfc0a3d31acc8d8cda1d6aa7e8156e6daa9b88f57c8b7"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/SystemMergeTask.java",
+      "sha256": "823dbc941eef677301c2df6d2ae7a2a89b905263a4629a799bb1d065147a672c"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/TaskHistory.java",
+      "sha256": "6f84ecabd76b86a133a493872df214ffda2e3b4a37c6dc1bb84378b5ca5a698e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/TieTask.java",
+      "sha256": "dd3153f5b87d71c779b7085c569d0817ddc5af70291e4cec332e3b5ccada84e1"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/TimeValueTask.java",
+      "sha256": "72e226c7e31e467a62bfd86a4fb5cb1f1dd15db55cf4a3565b57fae4f9830797"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/UITask.java",
+      "sha256": "5a7f26b44c87ccb1d8e99523eced8eb81bc81de507c0277fc8a44cdb9603b71e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/UITaskList.java",
+      "sha256": "503f3383c4b3c8750a397e01ed187f1231a5f0ef6191f3dcb84dc47945fa74e1"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/UnlinkTask.java",
+      "sha256": "eace4cf6c1048f80b35d03846f3244d3b443b87bf936e8340f01867fcc974c0f"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/WordAttributesTask.java",
+      "sha256": "5ff6f87b64c444ddfc75cd5e67e3300d794ca07e028fd694049471eeffd270fb"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/WordValueTask.java",
+      "sha256": "7f7b5082fcbec882e2403b21fe3594c3751305f0e0759ca8bde79f16e4487d97"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/doc-files/Editor.png",
+      "sha256": "ede9c6100d37104b8d64b765e412ab2b542f4c2163640142efcf60c5195c3b34"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/doc-files/Editor.uxf",
+      "sha256": "b8dffe20804a240f49bafa0654d0e852eecb0aa2935382e21e1bfc9623ddc040"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/resources/InterBoard.properties",
+      "sha256": "00670d049867efec136ff02c507d0870afcfec88281eb02ec5569da030164a00"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/resources/InterBoard_fr.properties",
+      "sha256": "d59c4c5b6334ed9c857c4abc8b2c6b037637a45c697eeb34408ef8aa12f0e284"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/resources/ShapeBoard.properties",
+      "sha256": "1f553a9c7e9d6b3832dc066d9388b95d19c543b4ca4e3bd58630c9cefdb55c15"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/resources/StaffSelection.properties",
+      "sha256": "00c6dffaf91e7a96cb94f5de039539f4e67b2ab595be27317db213e860c6ee81"
+    },
+    {
+      "path": "org/audiveris/omr/sig/ui/resources/StaffSelection_fr.properties",
+      "sha256": "1417249de452384c002428bbfe23740176f81cc3d8fe69b5e11063fd195e703e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/doc-files/BeamRest.png",
+      "sha256": "ac0b714e1b9348791d8abadc89209fdad5dbd30b3bf342e30c9481c72adf146e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/doc-files/Relations.png",
+      "sha256": "0de5c6421550e11b32f1b378c060cb63183be5744f0ce96c38ff626fb8c0635c"
+    },
+    {
+      "path": "org/audiveris/omr/sig/relation/doc-files/Relations.uxf",
+      "sha256": "b69232547d6a1b35fef1ae68db38d6864306ec7a74c3e48f7796790345aff8bd"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/doc-files/BeamAcrossMeasureBreak.png",
+      "sha256": "43c675faad10921519f5ae54f9ed6ca24db1d9061943b6a2b0e8ad576616ca67"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/doc-files/EndingAcrossSystems.png",
+      "sha256": "ba35809f7d2058cdf07c57ea5d3db86e8937d6ad46cf757e3fab4d93f80a9d5c"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/doc-files/EndingWithNoBarlineOnStart.png",
+      "sha256": "72d5ab4385b2f5c44abadcbe4b4c7532486fb1b45fbabbf489e29cf78b77ab0e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/doc-files/key-signature-7-flats.png",
+      "sha256": "aebe97fe885d6f957a992c84d08810eaca73cf2cf5f727fa8c842d38bf8bf22a"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/doc-files/key-signature-7-sharps.png",
+      "sha256": "9b4a37c589e3251dbf9a8c7768c29524933181fef3c95b483ee6700d94c3fb64"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/doc-files/KeySignatures.png",
+      "sha256": "eced7f039379e56b291547aa98e8787a1911ae4c9a45cfa2a413824878671184"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/doc-files/OctaveShiftInter.png",
+      "sha256": "fece45f1bde359699c50c63ef638c1758f2961dd0a710e9436877d12beef426e"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/doc-files/Sentence_Hierarchy.png",
+      "sha256": "33723e1bc88f15a169e8d83f0be0dae72e25fc84763f3f9e7b3a52fabe4f31bf"
+    },
+    {
+      "path": "org/audiveris/omr/sig/inter/doc-files/Sentence_Hierarchy.uxf",
+      "sha256": "28488a31e13490072b3871cca8d7ae2d38aad9231f1890971e90aba8af62f5c3"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/beam/BeamItem.java",
+      "sha256": "7bbc7ea93d244ba59c2a3736eb31b10ff335e462c1ea1d3027bce18d8eafd7a0"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/beam/BeamLine.java",
+      "sha256": "07639a48b2a90c3881c9b63bd650ae269e94a9e80bf03e139936beaf68b0589a"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/beam/BeamsBuilder.java",
+      "sha256": "fa9505b66f2bae9d03a49b69f2f26a27c4c40a4ac18e973123935fe99a84c483"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/beam/BeamsStep.java",
+      "sha256": "b522f09e2959a8eb66e505335430e54b9995b316f6ff268fd6aa9da9551f2b48"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/beam/BeamStructure.java",
+      "sha256": "33a50275684724b1d4dfaecc1c6d7b1b86c94b23522d5ca4cdcbd002e77e4f2f"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/beam/BlackHeadSizer.java",
+      "sha256": "f23aed49e8b8297e4960c977d748c27087151228a194b99405ae066a1570cdac"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/beam/CueBeamsStep.java",
+      "sha256": "bee7b8e0e069172e5f3d4f4d391b4a011a41ae922b85620149e6aabaee48c4b5"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/beam/MultipleRestsBuilder.java",
+      "sha256": "6d297dd085a3992d9884d755d4408bb806bd1f1b10e57804a50e60f93324d415"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/beam/OldBeamGroup.java",
+      "sha256": "56f42a2deb64f8d9e5d1047859722efcb676578d5f39ba28f921396ba97e7b7e"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/beam/package-info.java",
+      "sha256": "7fce8d646c79acde9d3f9fed93111e79977eb8fd867ae352a32a55edc27fc682"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/beam/SpotsBuilder.java",
+      "sha256": "da12c3bba41ecff1bc66f754d0149b5866c3e5fe59e350bd5e1aec1e40164ffc"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/beam/SpotsController.java",
+      "sha256": "b3e06c91f91df83930d5b706aaa01b28a590d895a39c3dbb5c39a7adbd3359a3"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/clef/ClefBuilder.java",
+      "sha256": "54d977954a8e7c84392581d6cff9f5d6f0e07ce1c1906d7c374c083c33f0bb72"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/clef/package-info.java",
+      "sha256": "2fe3b5c32f513f0507123b0fc81c7e127497fd7b9dcefd8ce9ba647bd630f970"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/Arc.java",
+      "sha256": "3d09f597bd334760da54997e32884aa6b872ef04347830b63794394dbbac4dd8"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/ArcRetriever.java",
+      "sha256": "8cdcd250868355ed585c36fded39b771a0565dd62a0648cccc36e5da092f8942"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/ArcShape.java",
+      "sha256": "33e5ec156cb8a7e9ae4a85441c4c7354ff53f49d53cb2f12f6f5e793c8c49efc"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/ArcView.java",
+      "sha256": "f73781fe6cf53a0732cfdef077502619d1a429c7940d3da6d0cc930ecf26d079"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/ChordSplitter.java",
+      "sha256": "c98bbcb9271e5ddec04ee0822267e4cca95588c0aefc378e05894b453227458d"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/CircleModel.java",
+      "sha256": "6acc86fde0a9683c8a6e1e299c08dedf64f0694102b9d26677691e5f3bfc30df"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/ClumpPruner.java",
+      "sha256": "0b77cf4e453559b34cfccd9b5f00666f4718ff3d3993f9948e1c58a901dc0d12"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/Curve.java",
+      "sha256": "6eccb19879cc15331214ee60f639978f9b2373dc8f8385a1b986838cc0fc8baa"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/CurveGap.java",
+      "sha256": "324975767249e23a11a1c12a6e22f65ce671760780067e60c8a41126a0569a91"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/Curves.java",
+      "sha256": "7c8b5d7a016c67a9d5e25c7426804f6a57a3e62b75fbc520cee37928530d81ca"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/CurvesBuilder.java",
+      "sha256": "649ebb3633aa5ce53e66a59fb209838513880d51d2eae7435f43f9eb9120bf59"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/CurvesStep.java",
+      "sha256": "a254fedf6a523fab02143658273f97a4381b1a662adc6c7818244f1b6ea23077"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/EndingsBuilder.java",
+      "sha256": "2f9a08caf8c334e0a61802f8563b3a681b8e19f1cc68196c92e0824939323aed"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/GlyphSlurInfo.java",
+      "sha256": "ff76ed3dff581a76716e24522b234e9a6b871c0bc3bf9d1caa36b1d5988372f7"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/JunctionRetriever.java",
+      "sha256": "e0eb8e57acbc294f1509278d3719518c968a904a67121cc4b54e1655c8b0b76a"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/LeggedIntersBuilder.java",
+      "sha256": "18f1b0e350023f82e193b11456bd28b07c8834e8c0ef59d3064fcaf6d1f83410"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/LineModel.java",
+      "sha256": "8dd282fb525a24c56d9dd9d0b7c8314735b6725f43a56980dd09cbb609db7206"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/Model.java",
+      "sha256": "c264cf8943fedf12c659e2a65805512062bc8a1e6262919070c393989accdc5a"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/package-info.java",
+      "sha256": "477d97f9a1aabb98a53a1d0578d2571df92799d0d457067e71755fbc3d490ca6"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/RehearsalsBuilder.java",
+      "sha256": "48c98cd18ff57b9a16ffab5071515795dbdb5db89bd21112ffa1d63a9d40d16f"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/SegmentInfo.java",
+      "sha256": "2ca1ea35f17252bc5019fd0c49d30abe423582941ce15240ba0faebbe3b38f39"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/SegmentsBuilder.java",
+      "sha256": "bd5aeb817a6e0c4a0efa5deeb231646469e060b7b52e30d46a1ea3274923ac32"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/Skeleton.java",
+      "sha256": "a0250d80b107123376cb23d812181ce8b736b9969851ebbf649b5908d5ff16b0"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/SlurHeadLink.java",
+      "sha256": "07df97b505d2b44f429f49c59f7a83351977b5b3c72ce114c51dd74e44d82f30"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/SlurInfo.java",
+      "sha256": "4babc8137e8a0602665acefd8c6131ec1c8f0dafa88ea81cbbf5563052f55ac2"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/SlurLinker.java",
+      "sha256": "d9f92f97b42aad8c3763bdae7db35b272b394b2154014c03b665baaf12fbe797"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/SlursBuilder.java",
+      "sha256": "651e4576dceae7cb2a4b8a97b632e2a17eba37e409ab625225894893b4d334b3"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/WedgesBuilder.java",
+      "sha256": "009b5d4d2cd6552f81c5ff261a57cdcd0e54590d5d6a8eb595a5f3fc89fa22dc"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/doc-files/Book-vs-Sheet.png",
+      "sha256": "f494acc65ed52ac0ef2f8cbdcc2a7699eb5dc2a3b6bca15d6c116ba6f54f2b86"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/doc-files/Book-vs-Sheet.uxf",
+      "sha256": "dd23ad66d4b8cfb2a3266801690518cec6bb03a39572d09d834dd5f1e8168ad3"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/doc-files/Cycle.png",
+      "sha256": "58227dc90a20d76b6e58b7ae0ed5f3d0b3ac9b3936c5fb04efe4576415068cc5"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/doc-files/Cycle.uxf",
+      "sha256": "36ff057a3dc8d0dcb755d9ee3dd734cdd490fb03aa30c0d9d2382023f7d9ac7d"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/doc-files/DummyPart.png",
+      "sha256": "0b3b75dd8d362f5c513baf5d881b93975a27a767d010074dbf59c5ea426cfe11"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/doc-files/DummyPart.uxf",
+      "sha256": "89574b3d80590776a006299100f1373b1b3164a54b44f56dd4bd476f06fb2f49"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/doc-files/ImageTransforms.png",
+      "sha256": "86c632bbc9801ec9b4f8f17b963041ba2518495defda42d62efb20b9a0e290ea"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/doc-files/ImageTransforms.uxf",
+      "sha256": "34ed92c03eb2693703421be0b48e339954de3c8b446d684f7222ffcf72291520"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/doc-files/Measure.png",
+      "sha256": "c5d02cdce33063507db04e846c422d5e1e8470fad60231a370eed263a910d9c7"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/doc-files/Measure.uxf",
+      "sha256": "b7373dd451834b3081649682186033f0f1963e3db22905d0ac5dea705241d3ba"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/doc-files/merged_grand_staff.png",
+      "sha256": "4eb62f8aa600e921b7878c54e8821814299b81b9f46651657fa5b2a70091490d"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/doc-files/PlayList.png",
+      "sha256": "ce0808507835f995539587be4d5d4cdb93a27120534b6a14acd483dd751bbfdd"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/doc-files/PlayList.uxf",
+      "sha256": "acb36640359993730c22a656c422f904dc946757de5997dfb951ab0bfa6f0d39"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/doc-files/SheetBinding.png",
+      "sha256": "553c8e01e0dd644002590bf67528cef637f2c4c2986c0d288434ca4d59231af8"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/doc-files/SheetBinding.uxf",
+      "sha256": "f5f6200a4d58d70690202549c39c80b8b6dd779ee732abd367bf6c444b0ef927"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/BarAlignment.java",
+      "sha256": "552f08090f81f8db0e599d882a299463d8c0a53733e270d5001d923a852135eb"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/BarColumn.java",
+      "sha256": "e1c6b90c162d2c29fd845c40afffb63f0c0894301f34b42fc5c40f3b545f1e9f"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/BarConnection.java",
+      "sha256": "aa62a74b073b6a55aaf9ad3e0c43e3e117a06ff13892de79d5813b8aeca5d864"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/BarFilamentBuilder.java",
+      "sha256": "d6bf702c16be50e7ae684248a979ceb04eeaca7b69a5a618550414194dd246f7"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/BarFilamentFactory.java",
+      "sha256": "f862a5943936e30f8b983b83850cf12bbf766cfa72ff7a15ab8e163b1953fff0"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/BarsRetriever.java",
+      "sha256": "6d040d5c7a1c963ffbcc33cafb4025fb00f4234d71fb3e81da608897e0b9781b"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/ClustersRetriever.java",
+      "sha256": "7fa59bd9e9f214e34812dc920f39807d2b725cd6593dc393f7aa05e5fefab817"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/FilamentComb.java",
+      "sha256": "18e20071225cdaf3427c72657b65969efe7b20fa5123b45de4ea84b86178a141"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/GridBuilder.java",
+      "sha256": "e2927dd8b158d014ed105622e426a71b57c34bd157165c155f45e50cbdc64307"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/GridStep.java",
+      "sha256": "75385a8873851addf8d8b14dfe7c50ca80108793f034f38b7cd08e88da371ef2"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/LineCluster.java",
+      "sha256": "cd5d2dc996e3ea4a7ae662062e9566ed2dfc9512ae07d5c736e6ff9a8944d72b"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/LineInfo.java",
+      "sha256": "dcb15ad13378c2f9ce0e1dde6349599dcfe4038d3fbce99f650a65d67af4775d"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/LinesRetriever.java",
+      "sha256": "ddd3ca3de8dbb43537e445798dd6a94b3bfca7065629e8f76ee476bb31a62a62"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/package-info.java",
+      "sha256": "71b58cf74cd63cd1f491b88551d3c8a7c79245cb287941786df870dbd4a6648c"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/PartGroup.java",
+      "sha256": "d6be48f98d62be186b416ddccbf969abbc75c1ece7c0d48f6d39ce8b0b998bd2"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/PeakGraph.java",
+      "sha256": "db213342a543a8fa62812faeb387968118b870eac1f6e074cbc2ebe12b8ee128"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/StaffFilament.java",
+      "sha256": "f47b10c3b18df67f8925206c71d984e909ff88f49a90a20203fab30ee467c20a"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/StaffLineCleaner.java",
+      "sha256": "e25b9bc51c0ee3d6f1706e61144069b830cd3f8dc9d8d9bd160f527b2e0165d1"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/StaffPattern.java",
+      "sha256": "919120e350e61b88a7a0c107bbc5e310a1573d1bf08aa7ce55c6cff21c1a54c2"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/StaffPeak.java",
+      "sha256": "4d1f6172bcd8b77d190b0b7dd98ca3c9b0bb9c5c5aa8b56e2a80b4077e38a5f7"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/StaffProjector.java",
+      "sha256": "4fd07b324a7d289de42a9909e805d56afbec9b5ceaa57dc6fc4ae0e1783a83ef"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/TargetLine.java",
+      "sha256": "632e4df6a152cb73200dd0cf3714b8c1bc394c28ffd950221d2965451899de7d"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/TargetPage.java",
+      "sha256": "1a2a55ae2b3f52068595479705f1ed405150273003373a543c7519cb54bdf78d"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/TargetStaff.java",
+      "sha256": "82995dc9af0644e65d1be9cc9f579e1e380883e667ea2c209d2ebd7eb0e361bf"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/TargetSystem.java",
+      "sha256": "78bce04983ca09f713761106bc55184dbff9ad856a28af84b6008bf31f793866"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/header/HeaderBuilder.java",
+      "sha256": "dfb50ab17f9a443049d2037a20c385e2f22d2fd4e353762bdc18c17721325140"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/header/HeadersStep.java",
+      "sha256": "0495251f6031508eaa25c9f377fe3541fae66e0d63c2d239ccc8f44bc9a567ae"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/header/package-info.java",
+      "sha256": "eff75ae452b6c1812b6eb791bad43a12bace89f5d15e15d0adaefd5a656ccfb9"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/header/StaffHeader.java",
+      "sha256": "e01920687bc16d23e141872ce927d2c84499090cbc7f4aaaeb1960dfe5bd370e"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/key/KeyBuilder.java",
+      "sha256": "009c58b47f8aba41e5210feccd04aa85c3a5303366794b92eab30513b10362e4"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/key/KeyColumn.java",
+      "sha256": "f4c76698b918fb90d7432513fed066cca38b19e84f45cc295b8b8b04822545cb"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/key/KeyExtractor.java",
+      "sha256": "1f153edb8eaa2ba633656e3e347bf5aae7a4886953bb40ca07aa76ac8d9dfe33"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/key/KeyPeak.java",
+      "sha256": "92f0714539ecb8bfa6659bc0cfa9ab8a35f19e5056d4ab9bedb69101d84aff74"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/key/KeyRoi.java",
+      "sha256": "a25b3ce12e5987890156d00ad2fb92739438fa8e49302b96d659a4b809afb6b8"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/key/KeySlice.java",
+      "sha256": "553a1ccfc5c1b198f09ce69c8a7fe1ab16c7ed48249747b0656a3fc46ef2078b"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/key/package-info.java",
+      "sha256": "61804952152ab32106ce7ff08f6a2f2c4d460f4b202629e69d51fdc4c18f61a4"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ledger/LedgersBuilder.java",
+      "sha256": "29cdd670b931466cec055cf13e5bcda0e6d9cba60777e16825888cb7e025a949"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ledger/LedgersFilter.java",
+      "sha256": "8bbe4f6d748ff43b38d1cecc0268bfe14c55c8a83c232e69c03dbead96865db2"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ledger/LedgersPostAnalysis.java",
+      "sha256": "81202a3d8b10912c132a8340d3de6d6a70782d39cd15e0972410a95212f46f3c"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ledger/LedgersStep.java",
+      "sha256": "2fdc3e7afbca10b82001c578ffb41fbca325dc78210c1ef0e7f0f7f5efeeed94"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ledger/package-info.java",
+      "sha256": "39d91496beb9ecc870b567c551ed4ab2a2cfccc28aeae1efe515c0edeb464b59"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/note/ChordsBuilder.java",
+      "sha256": "ab1b0467c92fa3157e1d6d59d7a96fec40de787b54d512d9f69fd329f5427f4b"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/note/ChordsStep.java",
+      "sha256": "70eb6a8022498dac214b831eaae0192771d74ee88319d25be3899fc93bbd86e0"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/note/DistancesBuilder.java",
+      "sha256": "31464fd855407b2258cb22c441b44da5184f114f608d0d6963debc31e4285181"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/note/HeadSeedScale.java",
+      "sha256": "4b1bcfa684ca95ca563d6f9afd674c25240567d8c92e411de0f0979cd0fc4d71"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/note/HeadSeedTally.java",
+      "sha256": "cb77046b3162c2c36a831738d179825b71fd86bbc45e6834d22c4f5e62115fe4"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/note/HeadSpotsBuilder.java",
+      "sha256": "f82b5d4e5108584fd0acde7158a540664161b6b1faa460d594d8b302cec04655"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/note/HeadsStep.java",
+      "sha256": "1afcf9fd5e4dc1e9637312d467504fbaf921397fec87c99e022357b464fc226c"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/note/NoteHeadsBuilder.java",
+      "sha256": "397de423f9168337b9f9b2acc693739cf49422122d48237e2107e6c896bc3b2c"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/note/package-info.java",
+      "sha256": "27cf88701ffb3890f0d7892ba38da0fe8c4f78d3d4a2235a266ee66a90869e01"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/resources/Versions.properties",
+      "sha256": "7dde53dc54680691fcaf00aeba379aa9d18fd2014918ee36e533bf02e3c01886"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/resources/Versions_fr.properties",
+      "sha256": "428cf98f941fecd6157e2e510a05d61fa7c59bb8b175e0683dcd8839a455b8b8"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/ChordPair.java",
+      "sha256": "a6676e85dab68bd063a93b9358e3bacefe15ef6cacbe8f35f824e14563a96933"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/ChordsMapper.java",
+      "sha256": "d37501029454a693f425173bde8ea5acf911c0c83840d0adcfb3c4851270f28e"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/Measure.java",
+      "sha256": "c1299a305ff168ffe57b5a537da384ca63d69beda5ecc57bd2f64ce0f372e611"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/MeasureFiller.java",
+      "sha256": "d78916d4cf5c5e9802b80b519435580234a84cfb00da7dcc56c58349227682c9"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/MeasureRhythm.java",
+      "sha256": "48715c726cc2ec451e10b905a8695659176395ae947819d14cdf946ee29f2fcb"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/MeasuresBuilder.java",
+      "sha256": "4222036cce38a1f457f177bd78992b22952f9f619c67fa1ee7684d87d77924d8"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/MeasuresStep.java",
+      "sha256": "15252f017ec0e0de3ddd6689529d3bc0dc33187f90bc4f41c31fe52604df1cd6"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/MeasureStack.java",
+      "sha256": "9d0f711b03636cbc3b307e3a593ed9674e3e6536aebf5a9d0745529e5e1a5ad3"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/package-info.java",
+      "sha256": "1528ee08d453c752278b5ff967f2f2034367de6591bff818be5ed92f4e0bd890"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/PageRhythm.java",
+      "sha256": "257ae1e4261fcfab65ece13c35ea0189f6a7b3db4a24fc946f745fa4b1afeb5a"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/RhythmsStep.java",
+      "sha256": "12f20e88e7ad45b7d6bddaf74e887a3934dfc33e32206d1524e679013d104114"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/Slot.java",
+      "sha256": "068e83b8b95bfa67402daa9d4a9d5d09104ba0fecd81ac005a127f51939b5ef8"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/SlotsRetriever.java",
+      "sha256": "c89ee39debad67625bd9714c55bcd6423d00868478a2e53632e40e75100f0571"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/SlotVoice.java",
+      "sha256": "544ec12a9f5eca86bf92e2a8bc063e0dacce13666654b31284fceed4e2e23d09"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/StackRhythm.java",
+      "sha256": "acce4c9e88b0b4cdd633b64143d6fa795d72a893d48a182df1e62c3999eea3fa"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/TupletGenerator.java",
+      "sha256": "cf466f9cf6431044b8dcf0cb321d8313af2b1b96b47b07b294158ea069b23261"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/TupletsBuilder.java",
+      "sha256": "f32307513c237c56e682b4a1b9647604e7bb097689bf8e7b8427cd83e333ab45"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/Voice.java",
+      "sha256": "5cb2bd8f4e667f283679d8de13b1f774ba32a35eb0cbb9f6138e40337d8a89c1"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/VoiceDistance.java",
+      "sha256": "e729964a302e521a2b3768387935ef1b0df0781d53800c7cc961884343fbc0b2"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/Voices.java",
+      "sha256": "6083ba31142072253331ce533af285986211309ed7c4240fcb0b1137dccb0c68"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/stem/BeamLinker.java",
+      "sha256": "131f91f6605ecf03463ef4b6021a461240f99d7dfe2b1a1b94b0213d158d1747"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/stem/HeadCorner.java",
+      "sha256": "f3e84dc9366e079ebfc27b8ba23172b6601b3768d2e3103a595d65b1c248a2fd"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/stem/HeadLinker.java",
+      "sha256": "f51893627e9e1ddaca77daba9166098cfa6d8cc99ff8d094aa9138c13ad78993"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/stem/HeadStemsCleaner.java",
+      "sha256": "25b66141a9744664f2b69e2b9d686c6e52d4d85ee598dad87697512e5bda66eb"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/stem/package-info.java",
+      "sha256": "bdfc77cc094f5c2737855499678e45b8bafde4f9ff78077a0dfb43a25a2cc72e"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/stem/StemBuilder.java",
+      "sha256": "9ce4e7f191c62328b4b92b1780aaf1a8b9141a3f8d56ae92047627501fab9042"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/stem/StemChecker.java",
+      "sha256": "b943d41c3916b303e1d0981e271699c314ead59adc7acef9bf8c54c2d4d9e531"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/stem/StemHalfLinker.java",
+      "sha256": "c3bff3351e0977b34d8c85b6a3d41c447c6adce2bb724a286db61e778d946bb6"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/stem/StemItem.java",
+      "sha256": "c76edbb31069c6fd2ad126208f52669dbc632a6a8e0d6bd1e622816bc3c325ca"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/stem/StemLinker.java",
+      "sha256": "d83d5322306848309bd94aa5f0d9a5cb2d9e5a1e51d9e9b46193eb2a5e8fba31"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/stem/StemScaler.java",
+      "sha256": "2ee3f03318f2435b420a45877ae69cfc6655e2ef0737dc0e2dd24cef000dd3c1"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/stem/StemSeedsStep.java",
+      "sha256": "ab4b0f6eaa2fa48f07f12d9f67eb1d80288840329427952782f69779480c038d"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/stem/StemsRetriever.java",
+      "sha256": "26e95fa09905b39ea0dcae2b65a85b4e4fcb49b772c57f97f332a00c4dc8b9e7"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/stem/StemsStep.java",
+      "sha256": "791a2c7d25e944b026277f25057809e2bfe27137c7ff06bc7dd1ae5d41e5a6ce"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/stem/VerticalsBuilder.java",
+      "sha256": "d2f0c3918a5003ac40fa8b45800e49f7d5359e2f5d695885f5c139caf66025ea"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/symbol/DotFactory.java",
+      "sha256": "c43b667b8d794c70ceb7013e7cfd7200c15645ba90bd036a712a69b06412ffeb"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/symbol/InterCleaner.java",
+      "sha256": "d036386407c689864fb2de2dc95959a3f3a55ec376d1f2d6afdca9fbd38331cc"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/symbol/InterFactory.java",
+      "sha256": "2230888cc56c1dc2d3e6678572079afe78984fc333cb2e1c35105697cd4c361d"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/symbol/LinksStep.java",
+      "sha256": "3ecc860eb44670fca086d2c3f2c90a0ce1032745a19f94ac96e5ac38f22f9ac5"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/symbol/package-info.java",
+      "sha256": "fd41b5c45c9a8e62fda488bbd74f8ab8667b4b128415865f0dc7d46739a6a3ef"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/symbol/SymbolsBuilder.java",
+      "sha256": "47c18cc7605d0c5a91ed3c2fccb174d79bdaa003f584872261841ba445ec1cbf"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/symbol/SymbolsFilter.java",
+      "sha256": "700b1b72b78beb4b616c56428978b666c056c664488ae2cd097c641a415ba712"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/symbol/SymbolsLinker.java",
+      "sha256": "c03f44d394b3236a752494882f14adb66c4daee8a02d64b3cbd8d8c6d8caee91"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/symbol/SymbolsStep.java",
+      "sha256": "613f3b22ecc5a83c38e9595f11e10834286eebb14f779ff45b5fd969f944bca9"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/time/BasicTimeBuilder.java",
+      "sha256": "40c48f601a266a8cf924b6870b61c696fe42eabd2305c7eccd3e141998ca40e4"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/time/BasicTimeColumn.java",
+      "sha256": "e632a8244dcbdce58b3733231933def4379d2d3e39fb8c3de4991c84c0ce3853"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/time/HeaderTimeBuilder.java",
+      "sha256": "b2e192e2477759365c81d68fd067a278db0de822e41f5bfe4c0a53ce25c87be8"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/time/HeaderTimeColumn.java",
+      "sha256": "bfaa0734e6d979a40e22787514be9d95e631cd5cba70aa1e1521b2557fc5de4c"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/time/package-info.java",
+      "sha256": "7ec61c6f716153cff083bd76283e67aaa29686ef108a2e4f104e0d4f25602138"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/time/TimeBuilder.java",
+      "sha256": "4a9568eb699cb5476e097a4b225585c29aaf375cf9cc9eaf91d5771d7c16d5fc"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/time/TimeColumn.java",
+      "sha256": "40775b4e23614fed87ee73b3fe16225f380942e06958915796190b8842d56413"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/BinarizationBoard.java",
+      "sha256": "5bd7553fa8e50fa177187f067da0b4e7af9f93b7b782fd1db96cc727eb01fbf2"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/BinaryBoard.java",
+      "sha256": "273e387ed013634c1bedcaae1b47383d46643e4dc11e8f977a93f428446b178b"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/BookActions.java",
+      "sha256": "64008dc020797e10af37246f7a8bec77d062821e56c0c17a63e2ab8cc81f7c69"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/BookBrowser.java",
+      "sha256": "07b6376593ae4ec9be4516324c0b929fe3b05f45fef357189517bbc19490c06f"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/DistanceBoard.java",
+      "sha256": "1e1fbb0624be5d5e16533c325e369adcbf47aada0d1fbc955c86f1d28ad41e1a"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/ExtractionMenu.java",
+      "sha256": "304cdec837489f1ed3c94f0fb4b7728c7e43e38ddae8542fb209cb771b157aab"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/ImageView.java",
+      "sha256": "9cbd7b4e29d4e2867404a37372d784582748b3134cc798e9810629a879eb4843"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/LagController.java",
+      "sha256": "7aac0383631bcfa8544028f9a1c9ca2a124c956a03811863c6559636ee6ba3a6"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/NoStaffView.java",
+      "sha256": "d91e2c79c48574a4d5ed07d2279c4f13e633f5b1a04e2a063fc7b3ffa159b5ad"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/ObjectEditor.java",
+      "sha256": "0c1baf2f6f248e1e54fcc23437c76bae42e2adf8861028c3d777c749d866fdf2"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/ObjectUIModel.java",
+      "sha256": "91551f7cbe0584230a1bf399758aa02a7a41d8e02e9718e279db049bbc7a5419"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/package-info.java",
+      "sha256": "1ceff349c89070c868a3cc4f95e04059fd0b7e0c2aae7276f6567a0936e56b25"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/PictureView.java",
+      "sha256": "d853ed8850bed42bc2d46875e8bbd49e5c8018feb87a9f4052501729ee54f538"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/PixelBoard.java",
+      "sha256": "64b116a62020e2d8a554f82f5f12c9cbbf7bb3729997f023bc1f76117329d8b8"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/RunsViewer.java",
+      "sha256": "ee433f26b91c4f2b535a527f2e5457591ed934d9d02ef170b7229a9dfde7df8e"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/ScrollImageView.java",
+      "sha256": "9a6c024f41b2ff7ff7a00976d2a01b4fdfb2880142387b29b6fdd9eb36f65efc"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/SelectionPainter.java",
+      "sha256": "021537e3da5f4bb78d59b5d6a81c15c36fc567a48c3f0f8ce7cd6831d52a8bfc"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/SheetAssembly.java",
+      "sha256": "3dcd5b5758f90c0a929a15dc441d1731dc7114499ee1993c06d2af12daedadb7"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/SheetEditor.java",
+      "sha256": "da84a30249e40bf11e5eb1bf6ef58eed5d0a9baf8c62b09830905334efa8232b"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/SheetGradedPainter.java",
+      "sha256": "8eed09b08c976cd6139906b168cbca175ccd0edd2a81230115e47ae6c8de05ec"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/SheetPainter.java",
+      "sha256": "9de7e5d10ba887d5e43aaf5f9e142bb41d5e6afe9f1223bc9bbf1b1c96711423"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/SheetResultPainter.java",
+      "sha256": "545fa0d70091b632bcbe208f301d297fba4434b97e1332babe9eb7ef0ea2f36a"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/SheetTab.java",
+      "sha256": "ae2841fd929299cff6a21061d9255d0bb2e0a8dbfe3acc8e875c4cd8d545d88e"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/SheetView.java",
+      "sha256": "d6be01d25512b7edf2a02f91a502139e110d16f47b8e12a2a556279c976be2b3"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/SimpleSheetPainter.java",
+      "sha256": "d49e4e2bb411e367344864e585124c4af391de4a5ef8b53b0435a88863de214b"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/SplitAndMerge.java",
+      "sha256": "3618745f08531ff63b6f2cf5a2d89b1ab0d6379b3a4cd31c306a6feceab20177"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/StaffEditingTask.java",
+      "sha256": "8187890d0d2bf897128b294c59e3cdef863b6e5c22b6bac108931463407a6f59"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/StaffEditor.java",
+      "sha256": "66167f6b8fd28b96f1a99973ab9c42fb26588e2b7ca2627fd1082cf3bbbef5ec"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/StubDependent.java",
+      "sha256": "e52822f68eff1be06b605cd95de352eedab02488bf10b4b236eee47bffa1aac8"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/StubsController.java",
+      "sha256": "49cd9d80de500c74bbac0da9b63ea40107f3eea1a817c7e51e13f0a44f32a4bd"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/StubsSelection.java",
+      "sha256": "261435e6d50028d5f7aee57ae56d8283dea5ccad0d0e70e7bc47b9d5bbca608b"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/TemplateBoard.java",
+      "sha256": "87b17d2f1d03c973d06731ac37b3030f720b4853fef228ce2024af35b1831486"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/TemplateView.java",
+      "sha256": "0e9fce50be94bdca1204178c7773ef70ea835f2b359d91f472d8b7264a2ae047"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/BookActions.properties",
+      "sha256": "3d132e40a4459aeba91d016b7dae768e0e1ca4d7fbb7df398ae04f498355d17d"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/BookActions_fr.properties",
+      "sha256": "835a89c8148a5fbda2747eaf623ac67ec854a07b705519d15aadb77b83917364"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/BookBrowser.properties",
+      "sha256": "3b7f29f81337939b9066190980b3652eb2ab5fa36e0c1b36c3277a5d93f9fb7a"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/BookBrowser_fr.properties",
+      "sha256": "56ae8b02f2ef6e6c3a29762d912eda1353829e2e8629b6b3e878960586691faa"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/SheetPainter.properties",
+      "sha256": "937ca9533811fb8b7011628415baeda6b46574a2949811344dfc8eb9cc8c4c12"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/SheetPainter_fr.properties",
+      "sha256": "24a096d6930959b8e35ee526992cfbc226bca8dadc98100b4ba079af01254346"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/SplitAndMerge.properties",
+      "sha256": "951e969d61f2143b884d0c8f40a010a5b4e2cb1893f9cbf0ddd9365b669764c3"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/SplitAndMerge_fr.properties",
+      "sha256": "3c4f545d311c18c6266f33aad976583e860d7a4a48993fbaa078055321603283"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/StubsSelection.properties",
+      "sha256": "ab0cbe63a054837bf6040601c64072359ea29bad41bb4b0435f61c3ebfa41308"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/ui/resources/StubsSelection_fr.properties",
+      "sha256": "52ed8621a7c7a00da04cca6b93317930ade85dab4ed3e5a1610e2fa7de7b0129"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/time/doc-files/TimeBuilder.png",
+      "sha256": "f0f4a55555e736aa1adb8726ac31d1453f6a64c726406e7e877b7f7d40cd74ae"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/time/doc-files/TimeBuilder.uxf",
+      "sha256": "3efe81a573de8405a5f6ec5332e4ba533b75a0782cefc9136a6209d36cfcfe01"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/doc-files/AdjacentChords.png",
+      "sha256": "8e4f826c539a6bdc1dba8ea0e22aa515cc87d946205ce6fe4b24b293ebecbfc6"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/doc-files/AdjacentChords4.png",
+      "sha256": "df63af1955ba87187968b42383ff0d2974c49bf56e116de708927ec2643f6250"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/doc-files/EmbracedRest.png",
+      "sha256": "53580808c43f73902060dfc96a190ff15b1126a8c38a18923d7f4c1036cbad19"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/doc-files/Measure-vs-MeasureStack.png",
+      "sha256": "ecd517298652678848d37cb2cf293603124fba8204bb7f9392bbdbfe52661bdd"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/doc-files/MergedGrandStaff.png",
+      "sha256": "548e80789a76a87f2d1fe0f78b46aa5e685ef37000610b57c9014b107fc3c462"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/doc-files/Slot.png",
+      "sha256": "66755f4e41a40a8e314d81c9b82dd1f9fb755983bae2cedefeaabb1b5f80d808"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/doc-files/SlotComputing.png",
+      "sha256": "bf3d4acf59c6ad99da5b17fdee45cf8df6fc57919ac69b5913bbd642ca2bb2ef"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/doc-files/Slots.png",
+      "sha256": "2bd8e47518530206dd471de86727e649d6e84bba4ece82f0fdca115c3f031ded"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/rhythm/doc-files/Slots.uxf",
+      "sha256": "3b54d3b177477c54645d0906814c9c9a2d6e7d56dfee07359769acb809afdd7a"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/key/doc-files/IMSLP00693-1-MixedKeyShapesInSystem.png",
+      "sha256": "819897589e173e6c2c0ec8a458f795eb4a770c30e943f839a9f87b5480cde5ad"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/header/doc-files/IMSLP00693-1-MixedKeyShapesInSystem.png",
+      "sha256": "819897589e173e6c2c0ec8a458f795eb4a770c30e943f839a9f87b5480cde5ad"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/header/doc-files/TimeBuilder.png",
+      "sha256": "f0f4a55555e736aa1adb8726ac31d1453f6a64c726406e7e877b7f7d40cd74ae"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/header/doc-files/TimeBuilder.uxf",
+      "sha256": "3efe81a573de8405a5f6ec5332e4ba533b75a0782cefc9136a6209d36cfcfe01"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/doc-files/cluster.png",
+      "sha256": "1667b048be3611b62810a61985fd86009d9fb66f27173c4c9eed7fe5dabf3ed3"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/doc-files/cluster.uxf",
+      "sha256": "83f34bd8ceff14171571a52f65ef95ba85cdddadac625ea493e3bbd8eadc8223"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/doc-files/filament.png",
+      "sha256": "e8a8fce918cda6d66c40c3f2652e2685a57325c759bb4390a4fad9a455114462"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/doc-files/filament.uxf",
+      "sha256": "f725e62be19722ed5d12488227220a85ab854c7680798ca2522401a17838b2d8"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/doc-files/grid.png",
+      "sha256": "a7ae0fa6ae45c8a5874eea2b72e6cd97077aa2f7ef4f71aab6af125e8a15a217"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/doc-files/grid.uxf",
+      "sha256": "381b3392515e97fc637037ec2bb48e378f7251da616a77b73e21386e5870b187"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/doc-files/pixel.png",
+      "sha256": "cf06abcfa93bdfd0ac2606b956321a396735fdd0261dea4135ec980cdc5043c6"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/doc-files/pixel.uxf",
+      "sha256": "6b9382c7b9b1471d936a173bedf2066dca6c0fe1be6b1ac75cfcecbd737f1173"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/doc-files/target.png",
+      "sha256": "1666046b9d19c029780bd871e66edcbb50e4a132830b23f92867413e7881cb04"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/grid/doc-files/target.uxf",
+      "sha256": "0f5c61064693931f2b79dfdb79bf18048c794646770e9e781f2f276b9cc20f63"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/doc-files/longDoubleStem.png",
+      "sha256": "4a54b716f756a96c127c90e26cee3b4cb8a5a9fd1da2c41969bca92d153f6d40"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/doc-files/shortDoubleStem.png",
+      "sha256": "c5a8a9b0c3081f5885ebb0498c9498f06d493999143c7e74fcc21df028f19b43"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/doc-files/SlurAreas.png",
+      "sha256": "72b9b8306a6fbad073b4e762a297164c8f3f75b06868ec4226ddbbf962227d1c"
+    },
+    {
+      "path": "org/audiveris/omr/sheet/curve/doc-files/SlurAreas.uxf",
+      "sha256": "f4591fd9c04f1c2363e74eb8861a0707f01c021201f1d349b569769fb04d31de"
+    },
+    {
+      "path": "org/audiveris/omr/score/doc-files/Book-vs-Score.png",
+      "sha256": "3f6facc4aef2113cd4be359e0c72411cfe428f982012a20b838092f1dbd7b655"
+    },
+    {
+      "path": "org/audiveris/omr/score/doc-files/Book-vs-Score.uxf",
+      "sha256": "9d56d687e3e0f4ea02e9b8d47514eb5a6717f641d3f65ff4d6ade746ff10a601"
+    },
+    {
+      "path": "org/audiveris/omr/score/doc-files/Note-Pack-both.png",
+      "sha256": "f3c6b31458c421e5f6bdc96c5d4515c4dbb5e7233aad7f1e4e926f146cf3350b"
+    },
+    {
+      "path": "org/audiveris/omr/score/doc-files/Note-Pack.png",
+      "sha256": "ac04a6ae033fc70c786485d7c336dfe6515cb30cae4ee9dc2e928b05aaf20088"
+    },
+    {
+      "path": "org/audiveris/omr/score/doc-files/Part.png",
+      "sha256": "127ce58c15a0d7c4f3ebe26c672828f3c350d002231e90df158263b95f972101"
+    },
+    {
+      "path": "org/audiveris/omr/score/doc-files/Part.uxf",
+      "sha256": "e3f057b33dc24b0639b513f6f49c065cae0dd88a6ab50c29452fcd49414beb9e"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/BookParameters.java",
+      "sha256": "c332577897cc8d5a25d89317c33bdb7cf32e9c75bbe2016d721442852c5ff0a6"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/BookPdfOutput.java",
+      "sha256": "d473b723e3d261e839d94451d366708ef1760d6abb98e7ac0231010b586e14d8"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/BooleanPane.java",
+      "sha256": "7aa51191a5890075be35ebbcc45cd0da9dba5a26c1f510fb17e2320cb9266a18"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/EditorMenu.java",
+      "sha256": "71f524f2ab34a6f5ea06d93ff7f5967d2e662264a7dfbf2e631b232ad3e6b587"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/EnumPane.java",
+      "sha256": "5e13a677a77bc024603116a6bece7b95ffd043af0bcdda7ded638fb7b160964d"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/IntegerPane.java",
+      "sha256": "a9c30e442ae2277e3c201dfcc682d4bc9db82a808555aefbaaa64cdb21e05d5c"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/IntegerSpinPane.java",
+      "sha256": "b7a7b5e9bb06aea07cc6dd5e2d44b5f8921c314c1490904016d7e73cc78bdc93"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/LogicalPartsEditor.java",
+      "sha256": "2c9534105411aa7de0d8e8034e29e855d2c0712eb78080a63ec6c488eee88987"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/package-info.java",
+      "sha256": "4933120a3e30f2bb81195c125c153e5382ad161b469d7a31fdca1d5e58c4dedd"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/SheetPopupMenu.java",
+      "sha256": "6647fb05bbb81580d72fe53be208550a457321a45d0ad220263044f1a5344dd0"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/SheetScaling.java",
+      "sha256": "0300c2db587c340bf0f1a872f99b8e2ea50ca35f2eaa6c44ded7a599d5bb9b6e"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/TopicsPanel.java",
+      "sha256": "a6463f08157dd682abf6e496d33d6a6842945af6c4fc8fce256310b202968b52"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/XactPane.java",
+      "sha256": "be6f354cd890a9ed6e6840e65946b9db5398949d0929ad356c94586cdf03075c"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/XactTopic.java",
+      "sha256": "1bdff8fb97d35697fab526ec46ba9e3e5a649f233e48c2877fd0e4acc2f6630f"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/doc-files/BookParameters-dialog.png",
+      "sha256": "59f13f4ec55977335552d19f22bb6cf79d4cfc5fd6e29431ef6052973ca6a564"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/doc-files/BookParameters.png",
+      "sha256": "04f10831e140e30ef3b4765284f2735d111e7c5fef1b40702587337b47ea31dd"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/doc-files/BookParameters.uxf",
+      "sha256": "aaeec23af71dc497ca53cb1479348c9e6471f3415406b6916ea6da407e278cbf"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/resources/BookParameters.properties",
+      "sha256": "6c409ad39fed36787eb25eb8d9fb52c9eac03d45bd418a14fc29ea1b4a968308"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/resources/BookParameters_fr.properties",
+      "sha256": "2c9b6635f683348c821dd67930cf51581ba4e91db8b044fc07f8ab3f13484a7b"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/resources/LogicalPartsEditor.properties",
+      "sha256": "3758cee9565d0627da8eba530c985149285540f3a1865087a04e9d47ab9255c7"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/resources/LogicalPartsEditor_fr.properties",
+      "sha256": "71bdc37f1b47c92706837e267a531e612a451c45ade397c05f58e6c06f4e60a1"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/resources/SheetScaling.properties",
+      "sha256": "dcab020dc41cbf9e1df8772e662af5d90ebdab094cdeba83a1fb43e17929b105"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/resources/SheetScaling_fr.properties",
+      "sha256": "06c14f8fc44741cb427bb28f198cc1898a732741e52f8c9ccab854ee8262f0fd"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/resources/XactPane.properties",
+      "sha256": "0a98ea96d6428bb8cff9c962e8900f7d02612c528c868aae293ead6e1f03a7c6"
+    },
+    {
+      "path": "org/audiveris/omr/score/ui/resources/XactPane_fr.properties",
+      "sha256": "24f846f4440c6233f0aa8987fda702dce771426dd78da3da5575c1dbbc436052"
+    },
+    {
+      "path": "org/audiveris/omr/plugin/resources/PluginsManager.properties",
+      "sha256": "9b8314b4a79e5df8ac7c7034869ecff44aa2be8dbc4da019ca1c019c56d44b3f"
+    },
+    {
+      "path": "org/audiveris/omr/plugin/resources/PluginsManager_fr.properties",
+      "sha256": "50ce497642cd3d55b3061c39f3f220bc9386a9f8dae23495a549e201778e036b"
+    },
+    {
+      "path": "org/audiveris/omr/moments/doc-files/moments.png",
+      "sha256": "7c3181c37b173d9c3cfc5da0db3ae49718c6b46d18bee6afd69976cba8075041"
+    },
+    {
+      "path": "org/audiveris/omr/moments/doc-files/moments.uxf",
+      "sha256": "4f01f845b54bc5f0a4dbcea64f966b12898a574c17cdcceba19a8d8f54897135"
+    },
+    {
+      "path": "org/audiveris/omr/math/doc-files/Peaks.uxf",
+      "sha256": "558d5ae8a1454cf8771b3d411371150e50f5bb2fa0f4629dece4699514d35476"
+    },
+    {
+      "path": "org/audiveris/omr/lag/ui/package-info.java",
+      "sha256": "39554aefaf1e1785fe6a645d5551011e82957039c835bc92ea885f61ab8d73c9"
+    },
+    {
+      "path": "org/audiveris/omr/lag/ui/SectionBoard.java",
+      "sha256": "e733e789eeac0b03899656c3d1ae6c562cd9012518f1bbff4633eab5561d9923"
+    },
+    {
+      "path": "org/audiveris/omr/lag/ui/SectionView.java",
+      "sha256": "90745053dc3fb766c40039637e78e5d145d614aab5ab474add62f69aa7947a79"
+    },
+    {
+      "path": "org/audiveris/omr/lag/ui/resources/SectionBoard.properties",
+      "sha256": "c61861b5f0c1d4bec4d0220aa0b23f8416c1310c61128b43162926d0f3754072"
+    },
+    {
+      "path": "org/audiveris/omr/lag/ui/resources/SectionBoard_fr.properties",
+      "sha256": "e5d275bd42a86aae259a6df1567034c3979eaaa6d6b25f9f5f8046eeac3e4535"
+    },
+    {
+      "path": "org/audiveris/omr/image/doc-files/Template.png",
+      "sha256": "6528d21d13e92dc98f5812379c588b1eafd78162ca6d6c153ac9c8e94ac80189"
+    },
+    {
+      "path": "org/audiveris/omr/image/doc-files/Template.uxf",
+      "sha256": "5a9faef1dc4753ec525e7cef4ed79d3b7f870f15b65c9de656b24a8165d2f76a"
+    },
+    {
+      "path": "org/audiveris/omr/image/jai/package-info.java",
+      "sha256": "0027853421cc40f1e2be8dff6cf97bf9c0a03e97b9d30729c8513059883996b4"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/dynamic/CompoundFactory.java",
+      "sha256": "78cdbbe237efe076814784a8a3fd639feee170e36b54dd54fad0d71320cecfe7"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/dynamic/Compounds.java",
+      "sha256": "c0599c5eddda5b292c0ba1d21e4bad013b2409a6911a3d002e92236101ee3a9f"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/dynamic/CurvedFilament.java",
+      "sha256": "a1184b33bf962f747cf406befab5d1b27e5aac4ab30778f0aacf837e9e239f17"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/dynamic/Filament.java",
+      "sha256": "d29b1b6255a54eb29743dc9a7e4dcd752d15c11ad677f4187d782df165a1d6b9"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/dynamic/FilamentBoard.java",
+      "sha256": "d95bf90788e585b728c96b714e642aae37bc41b01a94bab77ea77f548e4b9b5c"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/dynamic/FilamentFactory.java",
+      "sha256": "8dda26528dd1a274af7a6908cc7f6d448f13a1bcd9be252f8e9b907e04f68f50"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/dynamic/FilamentIndex.java",
+      "sha256": "bad3af3ce69274f118c8d3312591ec8a31871f6e0e03446f830f1ada5ae12b67"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/dynamic/FilamentView.java",
+      "sha256": "00925bd2ccc54da8578d038617c7919c6613efc1f4db9e8f6f160ad9fda33bfb"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/dynamic/LinkedSection.java",
+      "sha256": "d5428d3c45b3292c1d021549658712d9c8642621e3a9134707337dfd1ca33529"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/dynamic/package-info.java",
+      "sha256": "f7dd2ad66594b94358e6c46398a37f5b04fa6113005bcdf4ddf8286b1441b93c"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/dynamic/SectionCompound.java",
+      "sha256": "c0c6cff9e46e83660195ac98dee9135e51dd720e46668d24505c868e177d2ccd"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/dynamic/StickFactory.java",
+      "sha256": "650f375c165980f87c60b41d2773c8d85218c4932688db05f1646b4c8419a1ea"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/dynamic/StraightFilament.java",
+      "sha256": "2f796d5524787509dbcf32c0c8946c7e4e5fd55110d8e7d7f4020f3d89f98e15"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/AbstractActionMenu.java",
+      "sha256": "a4f86e2df31c8300e6478ae910f57f4fe79c271f1835e8c9b591272c24b8acd3"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/AbstractGlyphMenu.java",
+      "sha256": "a9b5d41e8128afe90db646005345c19f5dc6d7dc4a80de897b064768962b5c7b"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/EvaluationBoard.java",
+      "sha256": "6cc7adc5a501b799b84a141da3bd3852c176fc9236f04cb24a863c32aff0db58"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/GlyphBoard.java",
+      "sha256": "4234ef8169ca380a62ab1bcee793c17d93a223e285fe6de6d1006b938b41a974"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/GlyphsController.java",
+      "sha256": "6f1eea09129fbea516824ba79340e875371779908a078131e16d8aaabf2bf76d"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/GlyphService.java",
+      "sha256": "6245cd71179050b4271cbeb8988ff68f62f85be9515f2e83895a29d748ab2a47"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/NestView.java",
+      "sha256": "c16268bda4f078d0a1ae8b4e7024c50e4572c50117aeef40fdd2e3603d4f3d64"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/package-info.java",
+      "sha256": "0dcafb9bf645c4bfa95fd44d208f4d7ef71178e61e928608368c11cfcd43053d"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/ShapeColorChooser.java",
+      "sha256": "77c46592334a7fc0cef6ecc0b3644f79f0990858041112c0971cebd4f5eb6fd4"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/SpinnerGlyphModel.java",
+      "sha256": "3fc8c3288d5427d9d98cef7d8e57dad904fdd288ea402fcc1f8907f5277bb7f6"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/SymbolGlyphBoard.java",
+      "sha256": "84653423157dcbc1d78a0c466a4e241954a5a68b024105d6768ffbcbfb0a56e0"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/doc-files/GlyphsController.png",
+      "sha256": "25f279ea7140bac828bfaa233d9b4061be4aa6ca3d05ec6e1f248260e91d1c02"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/doc-files/GlyphsController.uxf",
+      "sha256": "0e91f712b7123143e6106e8a8b696092d940353b521fd3ded473812b7500fbc2"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/doc-files/SymbolGlyphBoard.png",
+      "sha256": "b2c762beaed531f281d3ddad6ee5cadcb5e019becdf7e42c6347c0978f760afb"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/resources/GlyphBoard.properties",
+      "sha256": "142b2f145714750328dc2a6cc711ac27fcba0cdfe66626c35e070ca8ddd6f436"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/resources/GlyphBoard_fr.properties",
+      "sha256": "b1846d21e066687294c6aa03db5b10eb237c352e7a1fd4085e7c37a775a93931"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/resources/ShapeColorChooser.properties",
+      "sha256": "7f237818018cafeef96f5638a1b972c9c365d4b7f36d5967425f93bcf91562c5"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/resources/ShapeColorChooser_fr.properties",
+      "sha256": "0d212fa15d89a7cb76b96f927e6e961541a09418b62edf182e4f86690b4403cf"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/resources/SymbolGlyphBoard.properties",
+      "sha256": "11406f785bb230ad975d52d84f6756e8311091ca231c9dfb84efcc2e9e9c539b"
+    },
+    {
+      "path": "org/audiveris/omr/glyph/ui/resources/SymbolGlyphBoard_fr.properties",
+      "sha256": "0b335aacb55fc44b580c4c3c190b6e1d0a0f05870a17926716405c2366568bbc"
+    },
+    {
+      "path": "org/audiveris/omr/constant/doc-files/Constant.png",
+      "sha256": "84a95facb3f7acd494346c03bd5eab7910d7762cf8bd78556fb50000a48dafac"
+    },
+    {
+      "path": "org/audiveris/omr/constant/doc-files/Constant.uxf",
+      "sha256": "bb5663363015d8bca4291ca700d11ae2aeb7b3e06adf9aea7de22ab9cc11496f"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/doc-files/Classifier.png",
+      "sha256": "0bc0e0d92dfcb3d1fc21e9561863fd8f0374d12e5d4a5c189b7c2154a1ebe2b1"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/doc-files/Classifier.uxf",
+      "sha256": "9f3ebc9a20acc5ef22ace2622cd18d70a65ba7fe29b36fc21a44303027e1c269"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/doc-files/Samples.png",
+      "sha256": "ac286601e138223dcd8dd213053290fd7e52c061f2c8a08fa7775e4000417065"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/doc-files/Samples.uxf",
+      "sha256": "7c6cf57b18009aa5aaa744131ed6a9b694ff9d7a4635deceee9c4fd586289c08"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/GradedSample.java",
+      "sha256": "ff50d4ff6c137dbde15711809fe4f49f53149b86036108d02d806a113bfe906b"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/package-info.java",
+      "sha256": "f55b4b5cb40e1d6cd6aaa3ced4002c9c6b55dd65403ea137d66da607d7a71117"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/SampleBoard.java",
+      "sha256": "babab4513d417d2e3d6ce7e6d9ea723edae260f214ced5c95cb46025f86e78e7"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/SampleBrowser.java",
+      "sha256": "9ec9c263f77419ee092273adf6cad18676f4b923ea047e44a406031f2066a308"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/SampleContext.java",
+      "sha256": "4865cde094e5861c84b0ff578c664ecfbd4a9a462873b29d10d304437b1252d8"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/SampleController.java",
+      "sha256": "f339a2ceea00dec6319ca88130ac3984ddba053505095c5742280d800043d145"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/SampleListing.java",
+      "sha256": "2d32b02bc1cf761c68569e2df26e944ef27f0367e6ab770905a2c4ede8d050d1"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/SampleMenu.java",
+      "sha256": "13f47a289e27410e8a21c940cc4d2ff5d3fae8e52cd9eae54d5c7633f72f9209"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/SampleModel.java",
+      "sha256": "9319515fed73687ac1b7e65b3111142b3aacbcc5e4ea17d6025dbbf6cf40a3f2"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/SelectionPanel.java",
+      "sha256": "08d6190d3df9eb8559be1d9ec8586c3fb186873c77df53dce93b679c73a2e70f"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/ShapeMenu.java",
+      "sha256": "d83665ad2485bb37d57a9ae4d31be91b7d9d15141b84b186796feff7b874efdf"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/Trainer.java",
+      "sha256": "eec6ec0c894c857191622f85d2165093d2bd5a7d92aa9049be0665b9de5190c1"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/TrainingPanel.java",
+      "sha256": "5867f59f1559c2fc4a8dd26db2ecbb695a89f468a54832f61132d01665ccf48e"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/TribeMenu.java",
+      "sha256": "a2452fd47484d3dacd2e44f96b0abdb62060d284c988ea00265a63a844c6e416"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/TribesMenu.java",
+      "sha256": "e715cf4ea5c6469c488fc2e3454c3563edc4cc5c55a4fdb026a02989e5e029b3"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/ValidationPanel.java",
+      "sha256": "15e363a7a1572be34ffe2a2438ff93eb660c80de8c2b942cf0df115e23c02c41"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/resources/SampleBrowser.properties",
+      "sha256": "9252a2ecb51c66eceddbc75385664d6345f2dcc95ac17416cf4ce562d82b4f03"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/resources/SampleBrowser_fr.properties",
+      "sha256": "1e6cf80f48a3f3d0a3fc7c4e98e12a541ec84c42411224030c48480275e7da02"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/resources/SampleController.properties",
+      "sha256": "14824310cc2f9bfb0acfb059a561d53a6eac7f93b37f6e622c7b2298d94c1abe"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/resources/Trainer.properties",
+      "sha256": "f4f4086c8c489626ab5842a8fb08b4eb6b236ad1bbc8a3af9b7e2bd9c80a2236"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/resources/Trainer_fr.properties",
+      "sha256": "83ccc770f36d03648ad61b7bdf814f18d8ed52254885c039b842aab42958f965"
+    },
+    {
+      "path": "org/audiveris/omr/classifier/ui/resources/TribeMenu.properties",
+      "sha256": "54cd6438595f6cd38ed9d12a53405c6f5407143857343a789470814be6fa1506"
+    }
+  ]
+}

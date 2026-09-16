@@ -1,0 +1,269 @@
+{
+  "jdk": "jdk-25.0.4.1+1",
+  "files": [
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/AffineTransform.java",
+      "source": "java.desktop/java/awt/geom/AffineTransform.java",
+      "originalSha256": "62b34751338dcf3d9e21e612697295d0d837ef105e74bcc8498418fff2f65aab",
+      "modifiedSha256": "946a0541aae995738e2ce7c02fdd893d485dbd314836e9f640e5d497d226a59a"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/Arc2D.java",
+      "source": "java.desktop/java/awt/geom/Arc2D.java",
+      "originalSha256": "d872a8f505068070d53fb4c40689ee4c4b29b2d448ae8dc96b29c6bec13d5514",
+      "modifiedSha256": "e5ad02abd8d6b609d107657fcca5d9bfccfcce1a7efad38c7ddd8219d713b6b4"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/ArcIterator.java",
+      "source": "java.desktop/java/awt/geom/ArcIterator.java",
+      "originalSha256": "e39e8f5bef2e9512c326220c3f055137d7a09b50024cf47afacf2f8d5270065e",
+      "modifiedSha256": "f66745ff63911cf05a382fed7969a1fe01a8d40da5f4bfcdd41251970510b0bd"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/Area.java",
+      "source": "java.desktop/java/awt/geom/Area.java",
+      "originalSha256": "128fbd86d42f462acf3e011458450381ef70f826f3e34877746e1166ff0afe91",
+      "modifiedSha256": "4db06597bd72773a2c77ee8d2760b28d9132e8925c6e483c92e5bbb1164c9752"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/CubicCurve2D.java",
+      "source": "java.desktop/java/awt/geom/CubicCurve2D.java",
+      "originalSha256": "7f76e927464195354fffa335e0b98ee46f09bb4637230b7449bf69b251c91937",
+      "modifiedSha256": "ab08596057736c18b015e1839ceb046bf04b6326f5b94281615bb41b0f9998fd"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/CubicIterator.java",
+      "source": "java.desktop/java/awt/geom/CubicIterator.java",
+      "originalSha256": "618a2db83d2a70e0c30ca898612d11fd4c3299406dfe43357c907ab42187285a",
+      "modifiedSha256": "8bfe41e2cb5c34d60340dd5aea40cbc445eab012e35063f1a3a319d7ce09530f"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/Dimension2D.java",
+      "source": "java.desktop/java/awt/geom/Dimension2D.java",
+      "originalSha256": "ef38bed0d81d4f4fb9c1aa83b0a5669603ae526bcf152512ff76ab546fa60a50",
+      "modifiedSha256": "369cea23d8977546ba2037811d95067120a0769453b78110514059a1b51193e5"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/Ellipse2D.java",
+      "source": "java.desktop/java/awt/geom/Ellipse2D.java",
+      "originalSha256": "e6d8790ae28f665eac08dbff5f65e328d384e757501327761ad39c64d4ea31d1",
+      "modifiedSha256": "5b80501498c254cca3121bb8683cd951b6391454a8f4ec13fc6d20fa5bccd81a"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/EllipseIterator.java",
+      "source": "java.desktop/java/awt/geom/EllipseIterator.java",
+      "originalSha256": "ad90ebe844455e9cd2eb2901f8701d485b0319a3044b1aa0f9ba3f4b0349952e",
+      "modifiedSha256": "018e258b6cbb80ecf4c659b345b72e668127973654174405c491bc13067cccad"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/FlatteningPathIterator.java",
+      "source": "java.desktop/java/awt/geom/FlatteningPathIterator.java",
+      "originalSha256": "b2e7ee6a4f7d26d8c31396f3a0e5346bbec1602a3990ef53436a08ec499321f5",
+      "modifiedSha256": "1596789231d1dd132786fe62454be075118667b924b3a217c9a370b411a85642"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/GeneralPath.java",
+      "source": "java.desktop/java/awt/geom/GeneralPath.java",
+      "originalSha256": "97c2737cff86ba629856acd3e1b294e3b89c6e955fccf23b250589d5f39066e5",
+      "modifiedSha256": "5d24e2af0cf7a6d67c605b9c73c3e045892e51db4e313cdc67e8afbfeba21a12"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/IllegalPathStateException.java",
+      "source": "java.desktop/java/awt/geom/IllegalPathStateException.java",
+      "originalSha256": "c75292c3f34d93c26f6e453785fd27af1fcad0f93fa71a0f477fbbcaf5827f8b",
+      "modifiedSha256": "e7820637eadaf4bf6b9e5ce05647f3f9cce5cc58d24297fdb738a7a148487b61"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/Line2D.java",
+      "source": "java.desktop/java/awt/geom/Line2D.java",
+      "originalSha256": "c0d87ffa7c3f6580241396e3de6760d3de053b09c99d4eb9ef902e79dccdc02c",
+      "modifiedSha256": "10e9668e8662b7e815e5717c4ce96346831c5763b3967c5c67837016144666bc"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/LineIterator.java",
+      "source": "java.desktop/java/awt/geom/LineIterator.java",
+      "originalSha256": "3f92023d112e06c8bab11d49fa2f84037cbe6aceeef911f898d004b79abc6257",
+      "modifiedSha256": "26de510c82dad295d53834d90d265acc190432eaccf604a1aeed96496a9b0349"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/NoninvertibleTransformException.java",
+      "source": "java.desktop/java/awt/geom/NoninvertibleTransformException.java",
+      "originalSha256": "7d4b52157e13f937c57c426d9143de41faacb977af26ba903b5400fcd049b165",
+      "modifiedSha256": "24f9d6ca28ee59f96a6c95dbdcd150b0b393d477541cd84ad4961c1aca26224e"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/Path2D.java",
+      "source": "java.desktop/java/awt/geom/Path2D.java",
+      "originalSha256": "0059c616b22a7e53775ea4a755752d3b72eb327fdcf53ac36056f3dc82775ff9",
+      "modifiedSha256": "916838eba9e2803349b3237f2a6887fcc658910e94c59b20f7e2b5deebab9daf"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/PathIterator.java",
+      "source": "java.desktop/java/awt/geom/PathIterator.java",
+      "originalSha256": "24992ce96021f89b1b372be562771597ae8b56afd138dce9d88c8b96a1bf6813",
+      "modifiedSha256": "8ab4f42611482f69253b91fadb8d94929201b5eba5b2705c966dee2b7b06b730"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/Point2D.java",
+      "source": "java.desktop/java/awt/geom/Point2D.java",
+      "originalSha256": "f1e665bc6dbb1e251ca41fb41e7243928aff21e6f33209d658c8358b3ab47fa0",
+      "modifiedSha256": "12f31103b0afdce2fca05a2ec2369dd0c60cebdddc31a0271aa798d8103637c7"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/QuadCurve2D.java",
+      "source": "java.desktop/java/awt/geom/QuadCurve2D.java",
+      "originalSha256": "efc86f7d608fcf75bf782d302bbdba085cc36cd32908991732af89646791bd68",
+      "modifiedSha256": "5e462fb3ecb85ee0754ac4311f3e6882c4cd7caf3cea0421de6914ddc5141c4a"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/QuadIterator.java",
+      "source": "java.desktop/java/awt/geom/QuadIterator.java",
+      "originalSha256": "eeaf9d6d7f1bdb73aae9088aaf4008695df23d0a2de3c6f111c1d94dbd463a82",
+      "modifiedSha256": "19be788b92ecf2790b87664969c592c57e24b86a1dd633d139d6fcd1b39e540f"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/RectIterator.java",
+      "source": "java.desktop/java/awt/geom/RectIterator.java",
+      "originalSha256": "d904323f35950017b68941bb87ffce2f7cffd9cf6b375b5d6163af571ef81840",
+      "modifiedSha256": "680362fee61f985fed6f315e6e8322da3b348c2646056df9258a220aaa592f13"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/Rectangle2D.java",
+      "source": "java.desktop/java/awt/geom/Rectangle2D.java",
+      "originalSha256": "9efff49d8bbd1cf50cd3d789aee3a691f103dfbfc93ed873d12fd6c539885ab1",
+      "modifiedSha256": "450480b46fef2d9c67c09c04a9d0ca16161e60756f8814fa4c03a51fda609063"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/RectangularShape.java",
+      "source": "java.desktop/java/awt/geom/RectangularShape.java",
+      "originalSha256": "cea8e5ca4c4dc889378f1fae5e6ea978f4aa871e592d4ddc25c735b44e1b741a",
+      "modifiedSha256": "0c9fa40aebde0197d7c8f279cc8a0b6b286ab5c0f10d43590a16a9ba2f6623f8"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/RoundRectIterator.java",
+      "source": "java.desktop/java/awt/geom/RoundRectIterator.java",
+      "originalSha256": "34e84f1a86f17cd4941241467da2cb86f6dd36bb4e2bebb7784fa397a248a2a4",
+      "modifiedSha256": "9014e1098a0ecd640ef54ceb8897c05a806390136f5ca3c48fe9d7cf302bade6"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/RoundRectangle2D.java",
+      "source": "java.desktop/java/awt/geom/RoundRectangle2D.java",
+      "originalSha256": "7c7654ca0c8b4d6572f091765546d0b2c11119b650bed38a95e947644ded4bea",
+      "modifiedSha256": "1519280014f85cf0d7c516ad13b04194741c92e75c4bf898126c5c5168d1dd6c"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/geom/package-info.java",
+      "source": "java.desktop/java/awt/geom/package-info.java",
+      "originalSha256": "afffcb0d56d86be9a400f9683c4052e66f12f3c70fa2905f8f71c930acb67e13",
+      "modifiedSha256": "8bfde4ff91f8ea969c281d4ba6047eb30b9e5befb4466d9e0747030d69cedaaa"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/internal/AreaOp.java",
+      "source": "java.desktop/sun/awt/geom/AreaOp.java",
+      "originalSha256": "e315b0443bd28cf12fd4caaa4e0b584814434fec5f664cb825dad24640febf55",
+      "modifiedSha256": "3f2bf20e97d00b693bded01274a8f489f03aa771436e6547c4e7058d9bf1fc59"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/internal/ChainEnd.java",
+      "source": "java.desktop/sun/awt/geom/ChainEnd.java",
+      "originalSha256": "2efb3ced05d8090facb3c8631a9f7ad9965c4d5e5e7b0ac22b3057742e0eeda3",
+      "modifiedSha256": "a98022224ff621ce196b88352fdd17f4f719d670d2d70b3cec11d62ad78d840d"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/internal/Crossings.java",
+      "source": "java.desktop/sun/awt/geom/Crossings.java",
+      "originalSha256": "ee7720c250da75a654171f2703d051386c4acb43314a5a0c3ec0cc8c9b95af75",
+      "modifiedSha256": "29ee405b1245138d5d8fbb818e1c1a8c2d90cce118db40265663934405c1d7fb"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/internal/Curve.java",
+      "source": "java.desktop/sun/awt/geom/Curve.java",
+      "originalSha256": "f93ae8c747e8692a6a9fed25a3ed254260fecf569e15c3a4d7153339e6585921",
+      "modifiedSha256": "96a53724b313adbbdbc049afc28ead5a96f2dff53a63471a7a92cfe96d99b1c4"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/internal/CurveLink.java",
+      "source": "java.desktop/sun/awt/geom/CurveLink.java",
+      "originalSha256": "6c7d699825c8c5a29d245840127fbde333809d3d7ea9b202656528383450db26",
+      "modifiedSha256": "9486c008c306734a4ea325f12aa11493ee89c3c69194eed744118432f91ba79d"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/internal/Edge.java",
+      "source": "java.desktop/sun/awt/geom/Edge.java",
+      "originalSha256": "a2ccf8d63d5a171fb6b52bf6af0ab2af5780dade86170c69ff7dddef5b95f2ea",
+      "modifiedSha256": "660d116d2b12b4607ea997ce3f507f2660817a67188f1244286f262b8ddd54cd"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/internal/Order0.java",
+      "source": "java.desktop/sun/awt/geom/Order0.java",
+      "originalSha256": "41cc51d2981d53a0a3e9517080360f2e467a9eff97efa2c4320cc40da9640256",
+      "modifiedSha256": "312dffe3fa5488b7ab31106e02e792a615fe02ab04984c6bccfe31d76707d10f"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/internal/Order1.java",
+      "source": "java.desktop/sun/awt/geom/Order1.java",
+      "originalSha256": "a8af7312e94cf39d6f3718b5ef6d1dfed274c59def521b5e8168cc3c30a9e266",
+      "modifiedSha256": "9d82ec3577af959fd08bebed5b3326d4d5e4a57fe9e6eee319deeb856ca2e279"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/internal/Order2.java",
+      "source": "java.desktop/sun/awt/geom/Order2.java",
+      "originalSha256": "e9b9e9526e76b1b22cab97e4e3bfa73f89c8c26a8f0c244342ce87cc0bdc045d",
+      "modifiedSha256": "5b1272a87339dc6fe69fc0003abd01965d9157b9b487ab599ec5728f592b2ef7"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/internal/Order3.java",
+      "source": "java.desktop/sun/awt/geom/Order3.java",
+      "originalSha256": "c6c7cb0aa99cde1e0dde1c4e4c415e13300e4e2de7f335461fde2fb92ecb707b",
+      "modifiedSha256": "ff130db63367e7abf3ece7300dc178c4db98b5114e3a87cf102e17c72b805bcb"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/internal/PathConsumer2D.java",
+      "source": "java.desktop/sun/awt/geom/PathConsumer2D.java",
+      "originalSha256": "dce7844a6a292bb67eb22cbbe76a62533f2e3d44a011e8de7264ab3c07e69bfc",
+      "modifiedSha256": "dc453b3b238e73d573182d4722240931aa6cf9d40b097ff3cae05d35c70c4e75"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/Shape.java",
+      "source": "java.desktop/java/awt/Shape.java",
+      "originalSha256": "efc0588649a9f0bc7b373bc45a2d7c9341572667bddca6c1329f96fdf043b6c9",
+      "modifiedSha256": "c4765d9d1c0b8e96bfcde91ec56e8c51a47356bc2d3fab71a1b52613b064cc70"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/Rectangle.java",
+      "source": "java.desktop/java/awt/Rectangle.java",
+      "originalSha256": "d93da0e9cd6d2d9ab2da8cc9d02b41d11160bbff2c6cf8b7e1167b340a42ad7a",
+      "modifiedSha256": "efd28d90916c0814c7becf6ef81361da983452f6cd1d6e4bc251ba48300d877b"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/Point.java",
+      "source": "java.desktop/java/awt/Point.java",
+      "originalSha256": "eab3bcc180bd19c7d691bbe07ae9a1119c3b7f22e41446de6a2e657577593665",
+      "modifiedSha256": "d85861fc7e85cb9b6bd53db7edb94fcde71f7c4087beb196a0634e50d56320a4"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/Dimension.java",
+      "source": "java.desktop/java/awt/Dimension.java",
+      "originalSha256": "46465851db125c170ad20739d00bd017b85c6a49ae425af3cdd7c56512ec73f2",
+      "modifiedSha256": "45a79908146ea9fe0ca1c4813603798a4a2092f21d8d104e3167420827be2cfc"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/j2d/Polygon.java",
+      "source": "java.desktop/java/awt/Polygon.java",
+      "originalSha256": "a1ba57b487b86502145146b8a619a109aefd82bf7501e3b4747bc6c5121fd059",
+      "modifiedSha256": "8c5c2187038c08056f542cc52fc5fef93e98f6c880a977c59910a561d1875292"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/ported/GeoPath.java",
+      "source": "https://github.com/Audiveris/audiveris/blob/5.11.0/app/src/main/java/org/audiveris/omr/math/GeoPath.java",
+      "originalSha256": "b0c4712097359217fb3ec4d7ae1b7ce0ea37c632d8af2d9c329466587af4d3c4",
+      "modifiedSha256": "c4a83dcb74d1f248965da3746a508dada8a0d6bda25afb80e54516bfdcb10f23"
+    },
+    {
+      "file": "src/main/java/org/folio/omr/ported/NaturalSpline.java",
+      "source": "https://github.com/Audiveris/audiveris/blob/5.11.0/app/src/main/java/org/audiveris/omr/math/NaturalSpline.java",
+      "originalSha256": "f4ca1cdaf7e6e7dcfe6043e95ace4fcb8c9c0b1a11909fa978e26ee300da850e",
+      "modifiedSha256": "0fbe0a1c9310bd51a80e571f672e58ae330bc253ecfd1016bf11eb3d3af29551"
+    }
+  ]
+}

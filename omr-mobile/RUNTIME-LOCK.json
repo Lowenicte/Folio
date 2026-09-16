@@ -1,0 +1,339 @@
+{
+  "engineVersion": "5.11.0",
+  "runtimeRepository": "https://github.com/FCL-Team/FoldCraftLauncher",
+  "runtimeCommit": "72739538b8b682ff678c2f436de88c207c5f4f04",
+  "openjdkCommit": "060c4f7589e7f13febd402f4dac3320f4c032b08",
+  "androidPatchCommit": "484926dc8e6e8785dbd4928554ca12c328e16a3f",
+  "artifacts": [
+    {
+      "path": "dependencies/angus-activation-2.0.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/eclipse/angus/angus-activation/2.0.2/angus-activation-2.0.2.jar",
+      "sha256": "6dd3bcffc22bce83b07376a0e2e094e4964a3195d4118fb43e380ef35436cc1e"
+    },
+    {
+      "path": "dependencies/apfloat-1.10.1.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apfloat/apfloat/1.10.1/apfloat-1.10.1.jar",
+      "sha256": "a1480f560f37355f6c0458c523bda46658da4cd3e23cc64e309fedcd7b0782ba"
+    },
+    {
+      "path": "dependencies/args4j-2.33.jar",
+      "url": "https://repo.maven.apache.org/maven2/args4j/args4j/2.33/args4j-2.33.jar",
+      "sha256": "91ddeaba0b24adce72291c618c00bbdce1c884755f6c4dba9c5c46e871c69ed6"
+    },
+    {
+      "path": "dependencies/bsaf-1.9.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jdesktop/bsaf/bsaf/1.9.2/bsaf-1.9.2.jar",
+      "sha256": "45572e5b7cac67719be39010fab0750b5eb7cc9759f9df473e6366131516f819"
+    },
+    {
+      "path": "dependencies/commonmark-0.27.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/commonmark/commonmark/0.27.0/commonmark-0.27.0.jar",
+      "sha256": "7a5a1a6e848e729fd7f85309f39e777af949848a914e559caeb7f64baef6e63e"
+    },
+    {
+      "path": "dependencies/commons-io-2.16.1.jar",
+      "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1.jar",
+      "sha256": "f41f7baacd716896447ace9758621f62c1c6b0a91d89acee488da26fc477c84f"
+    },
+    {
+      "path": "dependencies/commons-lang3-3.18.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.18.0/commons-lang3-3.18.0.jar",
+      "sha256": "4eeeae8d20c078abb64b015ec158add383ac581571cddc45c68f0c9ae0230720"
+    },
+    {
+      "path": "dependencies/commons-logging-1.3.5.jar",
+      "url": "https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.3.5/commons-logging-1.3.5.jar",
+      "sha256": "6d7a744e4027649fbb50895df9497d109f98c766a637062fe8d2eabbb3140ba4"
+    },
+    {
+      "path": "dependencies/eventbus-1.4.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bushe/eventbus/1.4/eventbus-1.4.jar",
+      "sha256": "63ecd62d3e72447ddd0ed688c8dbf79d4ad96fafeaad5cc9836da9a91d4298fe"
+    },
+    {
+      "path": "dependencies/fontbox-3.0.6.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/pdfbox/fontbox/3.0.6/fontbox-3.0.6.jar",
+      "sha256": "7a09fcb0c630e471ac26b347ca45a0d8aef5a969cc59aebff1c57fe92293e2b1"
+    },
+    {
+      "path": "dependencies/github-api-1.330.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/kohsuke/github-api/1.330/github-api-1.330.jar",
+      "sha256": "740cbe21fddcd88b3baa9e006e50e5759db160822b12e93154f79013cf6d1e31"
+    },
+    {
+      "path": "dependencies/ij-1.54p.jar",
+      "url": "https://repo.maven.apache.org/maven2/net/imagej/ij/1.54p/ij-1.54p.jar",
+      "sha256": "2e1a09961dfb41cee66ddc821b2577a41a072566ce45a49bae69267099741e20"
+    },
+    {
+      "path": "dependencies/istack-commons-runtime-4.1.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar",
+      "sha256": "7fd6792361f4dd00f8c56af4a20cecc0066deea4a8f3dec38348af23fc2296ee"
+    },
+    {
+      "path": "dependencies/itextpdf-5.5.13.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/itextpdf/itextpdf/5.5.13.2/itextpdf-5.5.13.2.jar",
+      "sha256": "c355cddab40c481c842e17b603c01f44c0541bbb7bad2647dd3c9d69d76889e6"
+    },
+    {
+      "path": "dependencies/jackson-annotations-2.20.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.20/jackson-annotations-2.20.jar",
+      "sha256": "959a2ffb2d591436f51f183c6a521fc89347912f711bf0cae008cdf045d95319"
+    },
+    {
+      "path": "dependencies/jackson-core-2.20.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.20.0/jackson-core-2.20.0.jar",
+      "sha256": "bc0cf46075877201f8406ee7de2741ae7df6c066f5f0457bd80632a718c06e72"
+    },
+    {
+      "path": "dependencies/jackson-databind-2.20.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.20.0/jackson-databind-2.20.0.jar",
+      "sha256": "a70e146a6bf2cba4f9cd367169787f50adcfbb57122bc2e9c8390cd0b397ac30"
+    },
+    {
+      "path": "dependencies/jai-imageio-core-1.4.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/github/jai-imageio/jai-imageio-core/1.4.0/jai-imageio-core-1.4.0.jar",
+      "sha256": "8ad3c68e9efffb10ac87ff8bc589adf64b04a729c5194c079efd0643607fd72a"
+    },
+    {
+      "path": "dependencies/jai-imageio-jpeg2000-1.4.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/github/jai-imageio/jai-imageio-jpeg2000/1.4.0/jai-imageio-jpeg2000-1.4.0.jar",
+      "sha256": "07fb6e3a3040122b846c5e52520033175c3251e2ec8830df82f87cb21f388bb1"
+    },
+    {
+      "path": "dependencies/jakarta.activation-api-2.1.3.jar",
+      "url": "https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/2.1.3/jakarta.activation-api-2.1.3.jar",
+      "sha256": "01b176d718a169263e78290691fc479977186bcc6b333487325084d6586f4627"
+    },
+    {
+      "path": "dependencies/jakarta.xml.bind-api-4.0.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/jakarta/xml/bind/jakarta.xml.bind-api/4.0.2/jakarta.xml.bind-api-4.0.2.jar",
+      "sha256": "0d6bcfe47763e85047acf7c398336dc84ff85ebcad0a7cb6f3b9d3e981245406"
+    },
+    {
+      "path": "dependencies/jama-1.0.3.jar",
+      "url": "https://repo.maven.apache.org/maven2/gov/nist/math/jama/1.0.3/jama-1.0.3.jar",
+      "sha256": "c7325ee29be1aac1287ddac690f73671f1cd911ca9eca7c619990e86310556fd"
+    },
+    {
+      "path": "dependencies/javacpp-1.5.13.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/javacpp/1.5.13/javacpp-1.5.13.jar",
+      "sha256": "077f27d663cc928adce43e912a90ec06f97f92f120ca02d414735ae0fb1c743c"
+    },
+    {
+      "path": "dependencies/javassist-3.28.0-GA.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/javassist/javassist/3.28.0-GA/javassist-3.28.0-GA.jar",
+      "sha256": "57d0a9e9286f82f4eaa851125186997f811befce0e2060ff0a15a77f5a9dd9a7"
+    },
+    {
+      "path": "dependencies/javax.activation-api-1.2.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/javax/activation/javax.activation-api/1.2.0/javax.activation-api-1.2.0.jar",
+      "sha256": "43fdef0b5b6ceb31b0424b208b930c74ab58fac2ceeb7b3f6fd3aeb8b5ca4393"
+    },
+    {
+      "path": "dependencies/jaxb-api-2.3.1.jar",
+      "url": "https://repo.maven.apache.org/maven2/javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.jar",
+      "sha256": "88b955a0df57880a26a74708bc34f74dcaf8ebf4e78843a28b50eae945732b06"
+    },
+    {
+      "path": "dependencies/jaxb-core-2.3.0.1.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/sun/xml/bind/jaxb-core/2.3.0.1/jaxb-core-2.3.0.1.jar",
+      "sha256": "d2ecba63615f317a11fb55c6468f6a9480f6411c10951d9881bafd9a9a8d0467"
+    },
+    {
+      "path": "dependencies/jaxb-core-4.0.5.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-core/4.0.5/jaxb-core-4.0.5.jar",
+      "sha256": "ad3fd9bf00de3eda9859f70b6cfb011e2fe9904804e16a2665092888ece0fdca"
+    },
+    {
+      "path": "dependencies/jaxb-impl-2.3.1.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/sun/xml/bind/jaxb-impl/2.3.1/jaxb-impl-2.3.1.jar",
+      "sha256": "e6c9e0f1830fd5f7c30c25ecf5e2046c5668b06d304add89d2f027d5072297d0"
+    },
+    {
+      "path": "dependencies/jaxb-runtime-4.0.5.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-runtime/4.0.5/jaxb-runtime-4.0.5.jar",
+      "sha256": "485d8940e76373a7f300815ea5504bf5b726c234425ad30971019d133124cca4"
+    },
+    {
+      "path": "dependencies/jbig2-imageio-3.0.4.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/pdfbox/jbig2-imageio/3.0.4/jbig2-imageio-3.0.4.jar",
+      "sha256": "29cb2951622f10acf61fd0656c4e6fa5562194a9095f7a1d26aa426e2f6b17eb"
+    },
+    {
+      "path": "dependencies/jcip-annotations-1.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/net/jcip/jcip-annotations/1.0/jcip-annotations-1.0.jar",
+      "sha256": "be5805392060c71474bf6c9a67a099471274d30b83eef84bfc4e0889a4f1dcc0"
+    },
+    {
+      "path": "dependencies/jfreechart-1.5.6.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jfree/jfreechart/1.5.6/jfreechart-1.5.6.jar",
+      "sha256": "be7ae6310ca005ac98eceb74fa514af88cad098c808845786f762ca08a5b4bb3"
+    },
+    {
+      "path": "dependencies/jgoodies-common-1.8.1.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/jgoodies/jgoodies-common/1.8.1/jgoodies-common-1.8.1.jar",
+      "sha256": "ddca10c16e1dc7a1b399c14580f0aae23014851e57d224cb96c260e6d649d2ad"
+    },
+    {
+      "path": "dependencies/jgoodies-forms-1.9.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/jgoodies/jgoodies-forms/1.9.0/jgoodies-forms-1.9.0.jar",
+      "sha256": "755c79501abd806f5aa83257dc88b2ca5923e6965f3cbfe873116c7c9768210a"
+    },
+    {
+      "path": "dependencies/jgoodies-looks-2.7.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/jgoodies/jgoodies-looks/2.7.0/jgoodies-looks-2.7.0.jar",
+      "sha256": "d7dfb4d041c28eae836aa0910c91c1b95b29c28e833200d2ef6d311fa66b4c6d"
+    },
+    {
+      "path": "dependencies/jgrapht-core-1.5.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jgrapht/jgrapht-core/1.5.2/jgrapht-core-1.5.2.jar",
+      "sha256": "dfa596e9f0d0838f1b5e81dd0cd60e3a76c2c290ac25a0a029ffde58cf5e4c14"
+    },
+    {
+      "path": "dependencies/jheaps-0.14.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jheaps/jheaps/0.14/jheaps-0.14.jar",
+      "sha256": "49a9898da3758659388f1333c53ccadb6fbd142a7d18aa7b1a33577090684279"
+    },
+    {
+      "path": "dependencies/jna-5.14.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.14.0/jna-5.14.0.jar",
+      "sha256": "34ed1e1f27fa896bca50dbc4e99cf3732967cec387a7a0d5e3486c09673fe8c6"
+    },
+    {
+      "path": "dependencies/jsr305-3.0.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar",
+      "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7"
+    },
+    {
+      "path": "dependencies/leptonica-1.87.0-1.5.13-windows-x86_64.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/leptonica/1.87.0-1.5.13/leptonica-1.87.0-1.5.13-windows-x86_64.jar",
+      "sha256": "4fb35ee744b02c259a60c0836ff0989e769acfc73457c8feb3a551335baf19b6"
+    },
+    {
+      "path": "dependencies/leptonica-1.87.0-1.5.13.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/leptonica/1.87.0-1.5.13/leptonica-1.87.0-1.5.13.jar",
+      "sha256": "aef3a16dde6f2b94fafa3fd1263bac10f5ef85cdf5cf1fe490a3158940384884"
+    },
+    {
+      "path": "dependencies/logback-classic-1.4.14.jar",
+      "url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14.jar",
+      "sha256": "8e832f7263ca606ae36dabb2d8b24c2f43d82cf634e81dad9d1640fa6ee3c596"
+    },
+    {
+      "path": "dependencies/logback-core-1.4.14.jar",
+      "url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.jar",
+      "sha256": "f8c2f05f42530b1852739507c1792f0080167850ed8f396444c6913d6617a293"
+    },
+    {
+      "path": "dependencies/org.apache.commons.io-2.4.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/directory/studio/org.apache.commons.io/2.4/org.apache.commons.io-2.4.jar",
+      "sha256": "3afaf44a818cefb65e104597587ac6147110bc9625a22c68de6659a5a0ab84fc"
+    },
+    {
+      "path": "dependencies/pdfbox-3.0.6.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/pdfbox/pdfbox/3.0.6/pdfbox-3.0.6.jar",
+      "sha256": "87b9122b78f521fef83e2806d98e7e483e049f087ea6267b72d319f672019101"
+    },
+    {
+      "path": "dependencies/pdfbox-io-3.0.6.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/pdfbox/pdfbox-io/3.0.6/pdfbox-io-3.0.6.jar",
+      "sha256": "191eac63756ff0dbc841e397e97cfa0cbdfd2515972d60ef5639a0aa884a7e47"
+    },
+    {
+      "path": "dependencies/proxymusic-4.0.3.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/audiveris/proxymusic/4.0.3/proxymusic-4.0.3.jar",
+      "sha256": "933fe64e7136b0d98a186b61fc139fc9e1ee98b64662b60c9cf9af37b5f8f107"
+    },
+    {
+      "path": "dependencies/reflections-0.10.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/reflections/reflections/0.10.2/reflections-0.10.2.jar",
+      "sha256": "938a2d08fe54050d7610b944d8ddc3a09355710d9e6be0aac838dbc04e9a2825"
+    },
+    {
+      "path": "dependencies/slf4j-api-2.0.17.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar",
+      "sha256": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832"
+    },
+    {
+      "path": "dependencies/tesseract-5.5.2-1.5.13-windows-x86_64.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/tesseract/5.5.2-1.5.13/tesseract-5.5.2-1.5.13-windows-x86_64.jar",
+      "sha256": "f4746470eff676936cdf8050338b077e3c125b24223b96da211b756217a71810"
+    },
+    {
+      "path": "dependencies/tesseract-5.5.2-1.5.13.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/tesseract/5.5.2-1.5.13/tesseract-5.5.2-1.5.13.jar",
+      "sha256": "f57edd554a37c3432fa82830099a07f8eb78fa55468211253320d38e3fcb9ebd"
+    },
+    {
+      "path": "dependencies/txw2-4.0.5.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/txw2/4.0.5/txw2-4.0.5.jar",
+      "sha256": "917355bc451481f30d043b24d123110517966af34383901773882810dca480e5"
+    },
+    {
+      "path": "jre21/bin-arm64.tar.xz",
+      "url": "https://raw.githubusercontent.com/FCL-Team/FoldCraftLauncher/72739538b8b682ff678c2f436de88c207c5f4f04/FCL/src/main/jreAssets/app_runtime/java/jre21/bin-arm64.tar.xz",
+      "sha256": "9889de6d0526e0c9708ea18c6e7e41a7c3d5ae366a02524ae3a392274d3462b5"
+    },
+    {
+      "path": "jre21/bin-x86_64.tar.xz",
+      "url": "https://raw.githubusercontent.com/FCL-Team/FoldCraftLauncher/72739538b8b682ff678c2f436de88c207c5f4f04/FCL/src/main/jreAssets/app_runtime/java/jre21/bin-x86_64.tar.xz",
+      "sha256": "1e1ccc34dd24f56efd2440aa80e658df5ac6efa2e3d866d8be0345d31284bef6"
+    },
+    {
+      "path": "jre21/universal.tar.xz",
+      "url": "https://raw.githubusercontent.com/FCL-Team/FoldCraftLauncher/72739538b8b682ff678c2f436de88c207c5f4f04/FCL/src/main/jreAssets/app_runtime/java/jre21/universal.tar.xz",
+      "sha256": "57bd118b3696d572257c5f4be1762379eb6a81361a17da1c4b0b9f7131dd6d7c"
+    },
+    {
+      "path": "jre21/version",
+      "url": "https://raw.githubusercontent.com/FCL-Team/FoldCraftLauncher/72739538b8b682ff678c2f436de88c207c5f4f04/FCL/src/main/jreAssets/app_runtime/java/jre21/version",
+      "sha256": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+    },
+    {
+      "path": "natives/javacpp-1.5.13-android-arm64.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/javacpp/1.5.13/javacpp-1.5.13-android-arm64.jar",
+      "sha256": "f258e04282475d1f6c9dea22aef15b3401de001c2c2509051d9ab1c500e223f5"
+    },
+    {
+      "path": "natives/javacpp-1.5.13-android-x86_64.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/javacpp/1.5.13/javacpp-1.5.13-android-x86_64.jar",
+      "sha256": "3ed1021c16bd9cafb3e3621a23592cf37030f88fa8ad3e15eb5ce64d27898b25"
+    },
+    {
+      "path": "natives/leptonica-1.87.0-1.5.13-android-arm64.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/leptonica/1.87.0-1.5.13/leptonica-1.87.0-1.5.13-android-arm64.jar",
+      "sha256": "45a6716b0e4f0b0afad180be5bec77e67606a3bd45b7a120f3b1ccbd5982f34a"
+    },
+    {
+      "path": "natives/leptonica-1.87.0-1.5.13-android-x86_64.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/leptonica/1.87.0-1.5.13/leptonica-1.87.0-1.5.13-android-x86_64.jar",
+      "sha256": "40bc32aa0cd1f6635250210e88decbf7b8f46e1bcf0dffae49290e589e561d45"
+    },
+    {
+      "path": "natives/tesseract-5.5.2-1.5.13-android-arm64.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/tesseract/5.5.2-1.5.13/tesseract-5.5.2-1.5.13-android-arm64.jar",
+      "sha256": "2b9addc6f4e66ed8c7ee9fa6d4bb399d2fc9667be54fdb04a76ff5f5c0fe7118"
+    },
+    {
+      "path": "natives/tesseract-5.5.2-1.5.13-android-x86_64.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/tesseract/5.5.2-1.5.13/tesseract-5.5.2-1.5.13-android-x86_64.jar",
+      "sha256": "a81a16af1ba56ddd0da7caeaa0ba356971b7503d54c750913a9a660dccbca46b"
+    },
+    {
+      "path": "tessdata/eng.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata/main/eng.traineddata",
+      "sha256": "daa0c97d651c19fba3b25e81317cd697e9908c8208090c94c3905381c23fc047"
+    },
+    {
+      "path": "source/openjdk21-source.zip",
+      "url": "https://codeload.github.com/openjdk/jdk21u/zip/refs/heads/jdk21.0.1",
+      "sha256": "0a67aa0b102e00da5424030d10bdfadb63830b049b5bcb12e6633eab79e25a89"
+    },
+    {
+      "path": "source/android-openjdk-build-source.zip",
+      "url": "https://codeload.github.com/FCL-Team/Android-OpenJDK-Build/zip/484926dc8e6e8785dbd4928554ca12c328e16a3f",
+      "sha256": "a11c7f1421f6cbfa159663c920d81211dda6edd7116f7e32d25f9e06f4f1b505"
+    }
+  ]
+}

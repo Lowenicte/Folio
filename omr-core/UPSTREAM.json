@@ -1,0 +1,208 @@
+[
+  {
+    "file": "src/main/java/org/folio/omr/ported/IntegerFunction.java",
+    "source": "https://github.com/Audiveris/audiveris/blob/5.11.0/app/src/main/java/org/audiveris/omr/math/IntegerFunction.java",
+    "originalSha256": "0617dc0e53de5e940567239e6a816e5395f1054b4f6886ce99fd472cdbec1798",
+    "license": "AGPL-3.0-or-later",
+    "modifiedSha256": "c29d673766b4b182a60e3045092c1e1a4496e3a8603604d8e340da25942ff9c0"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/ported/HiLoPeakFinder.java",
+    "source": "https://github.com/Audiveris/audiveris/blob/5.11.0/app/src/main/java/org/audiveris/omr/math/HiLoPeakFinder.java",
+    "originalSha256": "cb2293479b3377aba702af84c9d45fce7251f6233ed61b9dbb22b5d57c8d4883",
+    "license": "AGPL-3.0-or-later",
+    "modifiedSha256": "242e440b2b8dc7b849d5bff67eb8818c9430f8b097f1b827f83e76507e0053ab"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/ported/Range.java",
+    "source": "https://github.com/Audiveris/audiveris/blob/5.11.0/app/src/main/java/org/audiveris/omr/math/Range.java",
+    "originalSha256": "9b032e9199121dc1f4977337ae75cf35c025448159c07e2acd0919bf45e73944",
+    "license": "AGPL-3.0-or-later",
+    "modifiedSha256": "b2a656c5fadbef62d7dc1250393b1cfcc0e496711ba4e2b0f6257926f196e27f"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/ported/BasicLine.java",
+    "source": "https://github.com/Audiveris/audiveris/blob/5.11.0/app/src/main/java/org/audiveris/omr/math/BasicLine.java",
+    "originalSha256": "8a6a4171f984432f6197a23296dd63ac345b342863a9504a9fb74aa5f3a28561",
+    "license": "AGPL-3.0-or-later",
+    "modifiedSha256": "ebc868065b06e43623d0b6332bde5fa823b29077649db1eaabcfd1dd05d20b69"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/ported/Line.java",
+    "source": "https://github.com/Audiveris/audiveris/blob/5.11.0/app/src/main/java/org/audiveris/omr/math/Line.java",
+    "originalSha256": "4eec33fadbc6049e05e67f72e26f4db68e0a42e5814a3a2a44ed6fbbaaeea568",
+    "license": "AGPL-3.0-or-later",
+    "modifiedSha256": "ab611c2af5d121d4fe80fcffd16f6e69a5a98c4553a9e0ec0e58113bdfe27c05"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/Dimension.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "3f8e8a958664c3c0c9ebc7f016bb5933a3b63f83569c5e2680494b7843b4ff41",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "b70ae79fd21fe1c69e9c1d217b3333e0d605b08e1ee05648327eca937292a838"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/IllegalPathStateException.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "49e3555e91163615e012f5cafb25f0c69072d9e60fec538ad6f9c75b0483d896",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "822fe33de133af8b1be6b1520f38c1b5a97ea59bb20d338edba01382acd39a84"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/Rectangle2D.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "f85ad08150ca322a1b8620d74780ca85fdf42b1627d76a9f91d4cc3675ae6210",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "63362ffd6d58709d70e51266aabf1ef6c47c0a8f2264d736f6edaebb9d62d04d"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/Point2D.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "574f0367dcc9faeeca0d3f8544d4409efb7520e83b8744a8b70b2303a7a167a8",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "e04c9ef8e9f23fd4ad7ff84ea0431bd88139cf8039d61d8d280461e08bb23733"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/PathIterator.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "08b7dbbad27fcc1f9b39127e2763f910c3ea26e290e3ffb86605f807123008a6",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "a6348f6118257fa5c53c171321b3099c785a10dff21393928e118939e00157ed"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/GeneralPath.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "f2008d4e33c4e734b97e9f333f885805467ff3a92c576297e0b0f211246688cd",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "0ab6f00fc1fea1864925105b810e3d0c3b7199b0c92fa0c76e09ae3ebdf72d74"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/AffineTransform.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "60d52fb9e7e3b2b037ce87e2ca78a29d28546c6828a456ef898481ee62247521",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "f21b492341ac525ddff675796cd56ae5a30517a4f66811f6800285a53d5d4918"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/gl/Crossing.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "1a164be4a543fe5c9eb0c38fe75427b13601ef5ef1fbcd69e8d2c58b4dbf37af",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "1ef0de81a6b3567ae1b6799cef98a6c28a5413462b961c26b5976c2507bbaa1b"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/Dimension2D.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "736cfc94732869745989dc4df1387f6f83d5efa9028a738390dc602437fd2b09",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "025937de7c201d6e9970fc3d6af2d468fb5881f82c648008b922ef6d6d39798c"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/RectangularShape.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "582d06ab96ce98e7f069526aadc884349256329b55c700d73bb3b4594912c978",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "891430b930a21387a1c0d964f92f7855c341f83be433bbb32b1638327dd8ec4d"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/QuadCurve2D.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "f93f5e1ca28462d479cbf98c199144f9408d52758cee1d84a6cdcf8275028a36",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "ad0d83adeaebfc69f6ee932ed9b5acde171d5e317081cba12768480fd8dc9104"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/CubicCurve2D.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "b93142037514e0b47810d5f7aad48faa75e6f8267b01b0db43a8017bc9f67dc6",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "0371d69c8badbefe12ecf7ad70582c488b4ecec5ab04e61a685aa20a7b4b42e5"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/Point.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "bf3be22be241d3be9c0202f1ad33fc56da1b1cf22b20f73c31e809160f781e68",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "9818dbf02137850a5bcfd77c0312688580016489c1c7b90fbb30e8881d644fee"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/misc/Messages.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "3defefb087a0ecd4c4a6fb6c462ba6e9c34907406151cac0a2569926ee914645",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "aad7819a3757e6e34b3bd4598fbe7cd1783d1f1bd369e4a0eb161035366b4d95"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/misc/HashCode.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "6ce475c2c29ed1c7c6618c230e848a493e3fa228ee95b7b842d25e4c81b47264",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "d9eb4ed77983217905fdcc557a1338154016af8b4e54597e2e80246dd976eaa5"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/misc/RenderingHints.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "c07028a1e6c75c1d8df26d236e0a51a18a4be69c9b24993ba0cb4bbc16b44b8b",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "3f381ef8d37f8fe2078b661209ce5e09d28dfbb5c4bcdc2e58b84a7f025b7bbe"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/Rectangle.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "75ce0b7a36e6c9c08cb8695df19c7c0a79a1224c3078831d281890df2f0fc40f",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "e25054e7470bb76f7eacb03192e0264ff643ef35844f1795814d483204b39731"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/Shape.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "38cbcc5fe72b560c8de53a32835c76f3fb3905c2caa33204e379329948a4df55",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "edae531ed23d2deea198c6a0c717b48e382d05bcb576ce560e79a1a054836d99"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/Line2D.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "a453109676b8256998a047a8fd4a0cebfd58fdbe7354475b49b83dc109525a8d",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "f6b4f461d7effb50b1119bdfd2bb91ea0f89b8d68b37856c738425a402760bca"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/FlatteningPathIterator.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "2647473e2e3ef975eacdaa71b015f66c26473a7acb04a3ea739f201f8861fff6",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "d338f7faf26fbdc8bb30e3722ce7aa26840d1445172cf79e958a9c3ce07e338d"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/geom/NoninvertibleTransformException.java",
+    "source": "itextpdf-5.5.13.2-sources.jar",
+    "originalSha256": "aecdc87762796023cc6332dbc0c1bfb6952aa525042d376f071bca7885806965",
+    "license": "Apache-2.0 (per original file header)",
+    "modifiedSha256": "8c726dac68819ffa117bb73b8086bf603d0e0899fffb3a6aed81fcc615e8f9bd"
+  },
+  {
+    "file": "src/main/java/org/folio/omr/ported/AdaptiveBinarizer.java",
+    "source": "https://github.com/Audiveris/audiveris/blob/5.11.0/app/src/main/java/org/audiveris/omr/image/AdaptiveFilter.java",
+    "originalSha256": "362f100a3ebf0b41d9e6107d0f362130529aa0dc37ff3de06bf029ac7d9884d1",
+    "modifiedSha256": "66a03d108c40f026c330c25b06a9ce53e9b86ad53e64e493bd3853e05be81ab1",
+    "license": "AGPL-3.0-or-later",
+    "adapted": true
+  },
+  {
+    "file": "src/main/java/org/folio/omr/ported/ScaleProbe.java",
+    "source": "https://github.com/Audiveris/audiveris/blob/5.11.0/app/src/main/java/org/audiveris/omr/sheet/ScaleBuilder.java",
+    "originalSha256": "7838e016ea4d0723751b57985b81cdc35fc5345f4d33d71983fde4778fefae83",
+    "modifiedSha256": "a9f9da202e50ec02d26aa40c42cf236fdc82a4b82de50828f9b9f2deef3f23ea",
+    "license": "AGPL-3.0-or-later",
+    "adapted": true
+  },
+  {
+    "file": "src/main/java/org/folio/omr/ported/VerticalCore.java",
+    "source": "https://github.com/Audiveris/audiveris/blob/5.11.0/app/src/main/java/org/audiveris/omr/math/AreaUtil.java",
+    "originalSha256": "0af548f3089fc25ba991e4289ba4e783620a57d19a9d634c87f7320120d26320",
+    "modifiedSha256": "ef92289c7fc39de9d6f6e2934f3b6963c44472419bbed7a2eda0e45539fb0b53",
+    "license": "AGPL-3.0-or-later",
+    "adapted": true
+  }
+]

@@ -1,0 +1,44 @@
+plugins { id 'com.android.library' }
+def runtimeRoot = providers.gradleProperty('omrRuntimeRoot').map { file(it) }.getOrElse(
+        file('vendor/runtime').isDirectory() ? file('vendor/runtime') : layout.buildDirectory.dir('generated/runtime').get().asFile)
+android {
+    namespace = 'org.folio.omr.mobile'
+    compileSdk = 36
+    defaultConfig { minSdk = 26 }
+    compileOptions {
+        coreLibraryDesugaringEnabled true
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    sourceSets.main {
+        java.srcDir 'src/shared/java'
+        assets.srcDir new File(runtimeRoot, 'assets')
+        jniLibs.srcDir new File(runtimeRoot, 'jniLibs')
+    }
+}
+dependencies { coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.5' }
+tasks.register('verifyEmbeddedRuntime') {
+    def manifestFile = new File(runtimeRoot, 'assets/omr-mobile/manifest.json')
+    inputs.dir(runtimeRoot)
+    doLast {
+        if (!manifestFile.isFile()) throw new GradleException('Missing offline Audiveris payload. See docs/AUDIVERIS-MOBILE.md; never build an APK with an empty recognition component.')
+        def manifest = new groovy.json.JsonSlurper().parse(manifestFile)
+        if (manifest.distributionPolicy != 1) throw new GradleException('Legacy font payload is not redistributable. Regenerate the runtime using prepare_runtime.py.')
+        manifest.archives.each { name, expected ->
+            def archive = new File(manifestFile.parentFile, name)
+            def digest = java.security.MessageDigest.getInstance('SHA-256')
+            archive.withInputStream { stream ->
+                byte[] buffer = new byte[65536]
+                for (int n; (n = stream.read(buffer)) > 0;) digest.update(buffer, 0, n)
+            }
+            if (digest.digest().encodeHex().toString() != expected) throw new GradleException("Runtime checksum mismatch: ${name}")
+        }
+        ['arm64-v8a', 'x86_64'].each { abi ->
+            def executable = new File(runtimeRoot, "jniLibs/${abi}/libfoliojava.so")
+            if (!executable.isFile()) throw new GradleException("Missing Android launcher: ${abi}")
+            def actual = java.security.MessageDigest.getInstance('SHA-256').digest(executable.bytes).encodeHex().toString()
+            if (actual != manifest.files["jni/${abi}/libfoliojava.so".toString()]) throw new GradleException("Launcher checksum mismatch: ${abi}")
+        }
+    }
+}
+tasks.named('preBuild') { dependsOn 'verifyEmbeddedRuntime' }

@@ -1,0 +1,72 @@
+plugins { id 'java-library' }
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+sourceSets {
+    main {
+        java.srcDirs = ['src/main/java', 'src/upstream/java', 'src/compat/java', '../omr-mobile/src/shared/java']
+        // One serialization-only compatibility override; original source stays intact.
+        java.exclude { it.file == file('src/upstream/java/org/audiveris/omr/run/RunTable.java') }
+        resources.srcDirs = ['src/upstream/resources']
+    }
+}
+// Bootstrap against the pinned installed distribution. Audiveris classes themselves
+// are ALWAYS compiled from source; the original audiveris.jar is excluded.
+def engineDistribution = providers.gradleProperty('audiverisDistribution').orElse(
+        file('vendor/dependencies').isDirectory() ? file('vendor/dependencies').absolutePath : rootProject.layout.projectDirectory.dir('.work/omr-benchmark/audiveris/SourceDir/Audiveris/app').asFile.absolutePath)
+dependencies {
+    implementation fileTree(dir: engineDistribution.get(), include: ['*.jar'], exclude: ['audiveris.jar', 'jai-core-1.1.3.jar'])
+}
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xmaxerrs', '150']
+    options.release = 21
+    if (providers.gradleProperty('engineJdk').isPresent()) {
+        options.fork = true
+        def javacName = System.getProperty('os.name').toLowerCase().contains('windows') ? 'bin/javac.exe' : 'bin/javac'
+        options.forkOptions.executable = new File(providers.gradleProperty('engineJdk').get(), javacName).absolutePath
+    }
+}
+
+// Fail loudly if the baseline drifts; do not silently test another model/font/library.
+tasks.register('verifyBaseline') {
+    inputs.files('UPSTREAM.json', 'BACKEND-LOCK.json')
+    inputs.dir('src/upstream')
+    inputs.files(fileTree(dir: engineDistribution.get(), include: ['*.jar']))
+    doLast {
+        def parser = new groovy.json.JsonSlurper()
+        def upstream = parser.parse(file('UPSTREAM.json'))
+        def backend = parser.parse(file('BACKEND-LOCK.json'))
+        def checks = upstream.files.collect { [file("src/upstream/java/${it.path}"), it.sha256] }
+        checks += backend.resources.collect { [file("src/upstream/resources/${it.path}"), it.sha256] }
+        checks += backend.dependencies.collect { [new File(engineDistribution.get(), it.name), it.sha256] }
+        checks.each { entry ->
+            if (!entry[0].isFile()) throw new GradleException("Missing pinned backend file: ${entry[0]}")
+            def digest = java.security.MessageDigest.getInstance('SHA-256')
+            entry[0].withInputStream { stream ->
+                byte[] buffer = new byte[65536]
+                for (int n; (n = stream.read(buffer)) > 0;) digest.update(buffer, 0, n)
+            }
+            if (digest.digest().encodeHex().toString() != entry[1])
+                throw new GradleException("Baseline hash mismatch: ${entry[0]}")
+        }
+        logger.lifecycle("Verified ${checks.size()} original source/resource/dependency hashes")
+    }
+}
+tasks.named('compileJava') { dependsOn 'verifyBaseline' }
+tasks.register('runtimeClasspath') {
+    doLast { println sourceSets.main.runtimeClasspath.asPath }
+}
+
+tasks.register('serializationRegression', JavaExec) {
+    dependsOn 'testClasses'
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'org.folio.omr.engine.RunTableRoundTripProbe'
+    jvmArgs '-Djava.awt.headless=true'
+    if (providers.gradleProperty('engineJdk').isPresent()) {
+        def javaName = System.getProperty('os.name').toLowerCase().contains('windows') ? 'bin/java.exe' : 'bin/java'
+        executable = new File(providers.gradleProperty('engineJdk').get(), javaName).absolutePath
+    }
+}

@@ -1,0 +1,51 @@
+{
+  "source": "https://stash.reaper.fm/40824/Metronomes.zip",
+  "archive_sha256": "1bd64da78ed6ea6012bcc6c2ba80e245b8d8d9066b3d0cfb2536c6c1b2ac1ac6",
+  "license": "CC0-1.0",
+  "author": "Ludwig Peter Müller",
+  "conversion": "48kHz stereo to mono, trim leading silence below 0.3% peak, peak -1 dBFS, trailing 2ms fade",
+  "samples": [
+    {
+      "file": "wood_hi.pcm",
+      "source_file": "Synth_Block_A_hi.wav",
+      "source_sha256": "7694688407488e1b19de14a2d2d79b03cad891fca002aefeecd1eb17d9c70710",
+      "sha256": "b2862025670685e06b890db310df2a36ec2e6a3d1ee23a194e5ae9fcf24d4cf9",
+      "frames": 8141
+    },
+    {
+      "file": "wood_lo.pcm",
+      "source_file": "Synth_Block_A_lo.wav",
+      "source_sha256": "71f135f2bd3d90c6da5fba42445e61f4b9ee7d01600d7752fd9e8101ff04bf74",
+      "sha256": "fd7f86a88bea44263171fb6756158136069f5000106ff8217aa0c22399b779b8",
+      "frames": 8141
+    },
+    {
+      "file": "stick_hi.pcm",
+      "source_file": "Perc_Stick_hi.wav",
+      "source_sha256": "13dcc001860e990747a385aef3ed0710ab0b190dcb523309226084ad2d8276ae",
+      "sha256": "514758660d4c6203f8e0f9f25f144fa286bfa5c6f18ed0b2c12c413fda23ceb8",
+      "frames": 8141
+    },
+    {
+      "file": "stick_lo.pcm",
+      "source_file": "Perc_Stick_lo.wav",
+      "source_sha256": "15eaa6e5a2e1f4bedbf30194ff7b91c885ffc5fa3cab8c61fa6b73ba5f7ee21e",
+      "sha256": "bf7d0fb558aa1e9eb0f1e2900dd7692e52344c713ad577b3f1b2fb802ff72204",
+      "frames": 8141
+    },
+    {
+      "file": "quartz_hi.pcm",
+      "source_file": "Perc_MetronomeQuartz_hi.wav",
+      "source_sha256": "32299a2177a49c602f9046ed7ac754b5d710b8847cbc28265553383a1b5f9b34",
+      "sha256": "48d63df4e326ef1d19983bae356d10d0d1f4d8d435161a952894f25f5894e474",
+      "frames": 8141
+    },
+    {
+      "file": "quartz_lo.pcm",
+      "source_file": "Perc_MetronomeQuartz_lo.wav",
+      "source_sha256": "110cb49276835b749fb1b719a31cb865c0617989205fe0e31229876df98e31db",
+      "sha256": "0e0616ff72cb9fb5380709f5fa86b9f448f3577061890a5ae44cdf6a01e36752",
+      "frames": 8141
+    }
+  ]
+}

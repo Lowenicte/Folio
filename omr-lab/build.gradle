@@ -1,0 +1,27 @@
+plugins { id 'com.android.application' }
+android {
+    namespace = 'org.folio.omrlab'
+    compileSdk = 36
+    defaultConfig {
+        applicationId = 'org.folio.omrlab'
+        minSdk = 26
+        targetSdk = 36
+        versionCode = 1
+        versionName = '0.1-port-probe'
+        testInstrumentationRunner = 'androidx.test.runner.AndroidJUnitRunner'
+    }
+    compileOptions {
+        coreLibraryDesugaringEnabled true
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    packaging.jniLibs.useLegacyPackaging = true
+    if (providers.gradleProperty('withMobileAudiveris').orNull == 'true') sourceSets.androidTest.java.srcDir 'src/mobileAndroidTest/java'
+}
+dependencies {
+    implementation project(':omr-core')
+    if (providers.gradleProperty('withMobileAudiveris').orNull == 'true') implementation project(':omr-mobile')
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.5'
+    androidTestImplementation 'androidx.test:runner:1.7.0'
+    androidTestImplementation 'androidx.test.ext:junit:1.3.0'
+}

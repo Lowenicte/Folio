@@ -1,0 +1,11 @@
+jbig2-imageio-3.0.4.jar
+
+--- META-INF/NOTICE ---
+
+PDFBox JBIG2 ImageIO plugin
+Copyright 2022 The Apache Software Foundation
+
+This product includes software developed at
+The Apache Software Foundation (http://www.apache.org/).
+
+

@@ -1,0 +1,19 @@
+Camera SDK privacy — Folio 1.5 / build 20, checked 2026-09-16
+
+Folio processes score images and camera input on the device. This does not mean
+that every bundled SDK is network-silent.
+
+Public builds do not include ML Kit. Score-header OCR now reuses the bundled,
+open-source Tesseract/Leptonica runtime without a remote recognition service.
+
+MediaPipe Tasks (camera controls, also present with -PwithOcr=false): Google
+states that input is processed locally and that performance/utilization metrics
+are sent to Google. Its privacy notice requires informed user consent as required
+by applicable law. Removing ML Kit alone does not remove MediaPipe metrics.
+https://developers.google.com/edge/mediapipe/solutions/tasks#mediapipe_tasks_privacy_notice
+
+Folio asks for a separate choice before starting camera models; Android camera
+permission alone is insufficient. Users may decline and continue using the rest
+of the app, or revoke consent in Page-turn controls / Camera privacy. Revocation
+stops camera analysis; it cannot retract metrics already sent or queued by the SDK.
+This summary does not replace Google's privacy notice or privacy policy.

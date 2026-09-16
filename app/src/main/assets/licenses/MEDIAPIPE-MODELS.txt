@@ -1,0 +1,36 @@
+MediaPipe vision assets — Google / The MediaPipe Authors
+
+Runtime: com.google.mediapipe:tasks-vision:0.10.35, Apache License 2.0.
+Source and license: https://github.com/google-ai-edge/mediapipe
+Apache license text is included alongside this notice.
+
+Upstream model bundles, fixed version float16/1:
+Folio 1.1 extracts hand_landmarker.task unchanged from the gesture bundle;
+the gesture classifier is no longer packaged.
+https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
+https://storage.googleapis.com/mediapipe-models/gesture_recognizer/gesture_recognizer/float16/1/gesture_recognizer.task
+Exact hashes and lengths: assets/models/provenance.json
+
+Face model cards explicitly identify Apache License, Version 2.0:
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20MediaPipe%20Face%20Mesh%20V2.pdf
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20Blendshape%20V2.pdf
+https://storage.googleapis.com/mediapipe-assets/MediaPipe%20BlazeFace%20Model%20Card%20(Short%20Range).pdf
+
+Gesture / hand bundle is distributed from the upstream MediaPipe model release;
+the project license and upstream model documentation are retained here separately
+from Folio's own code license:
+https://developers.google.com/edge/mediapipe/solutions/vision/gesture_recognizer
+https://storage.googleapis.com/mediapipe-assets/gesture_recognizer/model_card_hand_gesture_classification_with_faireness_2022.pdf
+https://github.com/google-ai-edge/mediapipe/blob/master/docs/solutions/models.md
+https://www.kaggle.com/models/mediapipe/handpose-3d
+
+No models have been trained, fine-tuned or modified by Folio.
+These models do not establish identity or diagnose an eye condition.
+Folio bundles these assets for local inference and does not save or upload camera
+images or facial/hand landmarks. Folio's own online score search/download is
+user-initiated. This is not a claim that bundled SDKs never contact Google:
+the MediaPipe Tasks privacy notice describes performance and utilization metrics
+sent to Google, separately from locally processed camera images. Developers must
+obtain informed consent where required by applicable law. See SDK-PRIVACY.txt.
+Upstream MediaPipe Tasks privacy notice:
+https://developers.google.com/edge/mediapipe/solutions/tasks#mediapipe_tasks_privacy_notice

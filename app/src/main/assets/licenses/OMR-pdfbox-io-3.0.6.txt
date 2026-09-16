@@ -1,0 +1,9 @@
+pdfbox-io-3.0.6.jar
+
+--- META-INF/NOTICE ---
+Apache PDFBox io
+Copyright 2002-2025 The Apache Software Foundation
+
+
+This product includes software developed at
+The Apache Software Foundation (http://www.apache.org/).

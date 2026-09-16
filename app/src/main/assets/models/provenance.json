@@ -1,0 +1,24 @@
+{
+  "retrieved": "2026-09-14",
+  "models": [
+    {
+      "file": "face_landmarker.task",
+      "publisher": "Google / MediaPipe",
+      "version": "float16/1",
+      "url": "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task",
+      "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+      "bytes": 3758596,
+      "modified": false
+    },
+    {
+      "file": "hand_landmarker.task",
+      "publisher": "Google / MediaPipe",
+      "derived_from": "hand_landmarker.task entry from the official gesture_recognizer float16/1 bundle (extracted without modification)",
+      "sha256": "1c454b1f487e6a9f46d1e2cda05454c00189735d250e427d3b472e30c843ede1",
+      "bytes": 7819105,
+      "modified": false,
+      "source_bundle_url": "https://storage.googleapis.com/mediapipe-models/gesture_recognizer/gesture_recognizer/float16/1/gesture_recognizer.task",
+      "source_bundle_sha256": "97952348cf6a6a4915c2ea1496b4b37ebabc50cbbf80571435643c455f2b0482"
+    }
+  ]
+}

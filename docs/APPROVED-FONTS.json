@@ -1,0 +1,93 @@
+[
+  {
+    "file": "Bravura.otf",
+    "sha256": "1f3e85c0db8ddbba3ddd56aa94d08d080071c398751dc2b9a9349775a6d3b912",
+    "license": "OFL-1.1",
+    "source": "net.alphatab:alphaTab:1.6.1",
+    "notice": "alphaTab-Bravura-OFL.txt"
+  },
+  {
+    "file": "BravuraText.otf",
+    "sha256": "6420b4b3a8dc0e6396da0d3a54423f686d272538ea1b13dfbeab0f9c3ed23d23",
+    "license": "OFL-1.1",
+    "source": "net.alphatab:alphaTab:1.6.1",
+    "notice": "alphaTab-BravuraText-OFL.txt"
+  },
+  {
+    "file": "NotoSans-Regular.ttf",
+    "sha256": "b85c38ecea8a7cfb39c24e395a4007474fa5a4fc864f6ee33309eb4948d232d5",
+    "license": "OFL-1.1",
+    "source": "omr-mobile/vendor/fonts/PROVENANCE.json",
+    "notice": "Noto-OFL.txt"
+  },
+  {
+    "file": "NotoSans-Bold.ttf",
+    "sha256": "c976e4b1b99edc88775377fcc21692ca4bfa46b6d6ca6522bfda505b28ff9d6a",
+    "license": "OFL-1.1",
+    "source": "omr-mobile/vendor/fonts/PROVENANCE.json",
+    "notice": "Noto-OFL.txt"
+  },
+  {
+    "file": "NotoSerif-Regular.ttf",
+    "sha256": "c8f669ceb2c9c60ccf55198b305e08a997ffca79a38cc7eeb551e643cbe66505",
+    "license": "OFL-1.1",
+    "source": "omr-mobile/vendor/fonts/PROVENANCE.json",
+    "notice": "Noto-OFL.txt"
+  },
+  {
+    "file": "NotoSerif-Bold.ttf",
+    "sha256": "3b2086a869bcded2aeb4416fc281ceec9d6ce3c06756cda19f8f763636204e7d",
+    "license": "OFL-1.1",
+    "source": "omr-mobile/vendor/fonts/PROVENANCE.json",
+    "notice": "Noto-OFL.txt"
+  },
+  {
+    "file": "NotoSerif-Italic.ttf",
+    "sha256": "0ea81d6b54fc8aa5dff0fd6ebe7cfa431e9e6cf747a8d4aa33581fa0aaccffea",
+    "license": "OFL-1.1",
+    "source": "omr-mobile/vendor/fonts/PROVENANCE.json",
+    "notice": "Noto-OFL.txt"
+  },
+  {
+    "file": "NotoSerif-BoldItalic.ttf",
+    "sha256": "4fb8737145b4a503d548af4b517afdfc532e44a96ac15378257e825741334eec",
+    "license": "OFL-1.1",
+    "source": "omr-mobile/vendor/fonts/PROVENANCE.json",
+    "notice": "Noto-OFL.txt"
+  },
+  {
+    "file": "NotoSansMono-Regular.ttf",
+    "sha256": "d9e2b23d19f8230be7146f409a52b1d23117e635e28f2e2892cf91b7382f325b",
+    "license": "OFL-1.1",
+    "source": "omr-mobile/vendor/fonts/PROVENANCE.json",
+    "notice": "Noto-OFL.txt"
+  },
+  {
+    "file": "NotoSansMono-Bold.ttf",
+    "sha256": "beb857bd799a114de7d5d90cc75cc69f4b6ee8d401f4ab20697e6f9719a66dfc",
+    "license": "OFL-1.1",
+    "source": "omr-mobile/vendor/fonts/PROVENANCE.json",
+    "notice": "Noto-OFL.txt"
+  },
+  {
+    "file": "LiberationSans-Regular.ttf",
+    "sha256": "76d04c18ea243f426b7de1f3ad208e927008f961dc5945e5aad352d0dfde8ee8",
+    "license": "OFL-1.1",
+    "source": "https://github.com/apache/pdfbox/tree/3.0.6",
+    "notice": "OMR-pdfbox-3.0.6.txt"
+  },
+  {
+    "file": "Bravura.otf",
+    "sha256": "dca2d90c88437a701b1c2e71fa54e76f9fa41d7deee935d74dc871ea66ecfdd2",
+    "license": "OFL-1.1",
+    "source": "Audiveris 5.11.0 BACKEND-LOCK.json",
+    "notice": "OMR-Bravura-OFL.txt"
+  },
+  {
+    "file": "Leland.otf",
+    "sha256": "cacca69cb750d851023d52a8e41d3373904aa82afc7247085f37d4ee6823506c",
+    "license": "OFL-1.1",
+    "source": "Audiveris 5.11.0 BACKEND-LOCK.json",
+    "notice": "OMR-Leland-OFL.txt"
+  }
+]

@@ -1,0 +1,10 @@
+Folio OMR laboratory — experimental offline Android port, 2026-09-15.
+Copyright Folio contributors. Research glue and Audiveris-derived code: AGPL-3.0-or-later.
+Audiveris 5.11.0 Copyright © Audiveris 2026. https://github.com/Audiveris/audiveris
+Numerical primitives retained; adaptive raster/scale/ribbon algorithms adapted. Full GRID and symbol recognition are NOT ported.
+Apache Harmony geometry extracted from iText 5.5.13.2 sources (only files bearing Apache-2.0 headers). Namespace relocated and iText Rectangle constructor removed. No iText PDF implementation or Polyline classes included.
+JTS 1.20.0: Eclipse Distribution License 1.0 option; JGraphT 1.5.2: LGPL-2.1-or-later option; SLF4J 2.0.17: MIT; JHeaps 0.14: Apache-2.0; Apfloat 1.10.1: LGPL-2.1-or-later; Android desugar_jdk_libs: GPL-2.0 with Classpath Exception (dependency notices retained in artifact).
+This program is provided WITHOUT ANY WARRANTY. Distribute each APK only with its matching corresponding source and build/test instructions; the historical 0.1 archive does not cover later builds. Do not redistribute a build without fulfilling its corresponding-source obligations. The Folio 1.4 production app does not depend on this experiment.
+Source provenance and changes: omr-core/UPSTREAM.json, omr-core/README.md.
+
+Faithful geometry extension (2026-09-15): relocated OpenJDK 25 Java2D geometry under GPL-2.0 with Classpath Exception; original source headers and OpenJDK license files retained. Native Dimension initialization and JavaBeans annotations removed. Audiveris GeoPath/NaturalSpline numerical code retained; debug-only Graphics2D rendering removed. Provenance: JAVA2D-UPSTREAM.json. This extension does not yet port the complete recognizer to Android.

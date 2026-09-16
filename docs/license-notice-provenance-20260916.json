@@ -1,0 +1,22 @@
+[
+  {
+    "path": "app/src/main/assets/licenses/OMR-Bravura-OFL.txt",
+    "source": "embedded Bravura.otf name table",
+    "sha256": "03085a6a4788bda25ec7f3f968910b48040503b07e9d1cd052f7107a088b95b4"
+  },
+  {
+    "path": "app/src/main/assets/licenses/OMR-Leland-OFL.txt",
+    "source": "embedded Leland.otf name table",
+    "sha256": "9e8bacac575e46990cccdd4e6a9946889d21e924b0715052eeb400a36b0c03ad"
+  },
+  {
+    "path": "app/src/main/assets/licenses/OMR-MakeMusic-OFL.txt",
+    "source": "https://makemusic.zendesk.com/hc/en-us/article_attachments/4402710909975",
+    "sha256": "ddb4d751552bb20edf19e990587339e0d19206d585c8bf4acd3e6a230658d951"
+  },
+  {
+    "path": "app/src/main/assets/licenses/OpenJDK-FreeType-FTL.txt",
+    "source": "https://raw.githubusercontent.com/freetype/freetype/VER-2-10-0/docs/FTL.TXT",
+    "sha256": "08c135755dd589039470f1fdbb400daaabaaa50d0b366d19cebff4d22986baa1"
+  }
+]

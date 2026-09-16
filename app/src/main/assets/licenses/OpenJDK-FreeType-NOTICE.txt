@@ -1,0 +1,7 @@
+This software is based in part on the work of the FreeType Team.
+https://www.freetype.org
+
+Android OpenJDK includes libfreetype.so. The provided upstream Android build
+scripts default to FreeType 2.10.0. The upstream FTL is retained alongside this
+notice; exact binary build provenance remains under audit.
+Source: https://raw.githubusercontent.com/freetype/freetype/VER-2-10-0/docs/FTL.TXT

@@ -1,0 +1,1056 @@
+{
+  "scope": "Integrity and embedded metadata only; not a legal clearance",
+  "lockedInputs": [
+    {
+      "path": "omr-engine/vendor/dependencies/angus-activation-2.0.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/eclipse/angus/angus-activation/2.0.2/angus-activation-2.0.2.jar",
+      "expected": "6dd3bcffc22bce83b07376a0e2e094e4964a3195d4118fb43e380ef35436cc1e",
+      "actual": "6dd3bcffc22bce83b07376a0e2e094e4964a3195d4118fb43e380ef35436cc1e",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/apfloat-1.10.1.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apfloat/apfloat/1.10.1/apfloat-1.10.1.jar",
+      "expected": "a1480f560f37355f6c0458c523bda46658da4cd3e23cc64e309fedcd7b0782ba",
+      "actual": "a1480f560f37355f6c0458c523bda46658da4cd3e23cc64e309fedcd7b0782ba",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/args4j-2.33.jar",
+      "url": "https://repo.maven.apache.org/maven2/args4j/args4j/2.33/args4j-2.33.jar",
+      "expected": "91ddeaba0b24adce72291c618c00bbdce1c884755f6c4dba9c5c46e871c69ed6",
+      "actual": "91ddeaba0b24adce72291c618c00bbdce1c884755f6c4dba9c5c46e871c69ed6",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/bsaf-1.9.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jdesktop/bsaf/bsaf/1.9.2/bsaf-1.9.2.jar",
+      "expected": "45572e5b7cac67719be39010fab0750b5eb7cc9759f9df473e6366131516f819",
+      "actual": "45572e5b7cac67719be39010fab0750b5eb7cc9759f9df473e6366131516f819",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/commonmark-0.27.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/commonmark/commonmark/0.27.0/commonmark-0.27.0.jar",
+      "expected": "7a5a1a6e848e729fd7f85309f39e777af949848a914e559caeb7f64baef6e63e",
+      "actual": "7a5a1a6e848e729fd7f85309f39e777af949848a914e559caeb7f64baef6e63e",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/commons-io-2.16.1.jar",
+      "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1.jar",
+      "expected": "f41f7baacd716896447ace9758621f62c1c6b0a91d89acee488da26fc477c84f",
+      "actual": "f41f7baacd716896447ace9758621f62c1c6b0a91d89acee488da26fc477c84f",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/commons-lang3-3.18.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.18.0/commons-lang3-3.18.0.jar",
+      "expected": "4eeeae8d20c078abb64b015ec158add383ac581571cddc45c68f0c9ae0230720",
+      "actual": "4eeeae8d20c078abb64b015ec158add383ac581571cddc45c68f0c9ae0230720",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/commons-logging-1.3.5.jar",
+      "url": "https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.3.5/commons-logging-1.3.5.jar",
+      "expected": "6d7a744e4027649fbb50895df9497d109f98c766a637062fe8d2eabbb3140ba4",
+      "actual": "6d7a744e4027649fbb50895df9497d109f98c766a637062fe8d2eabbb3140ba4",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/eventbus-1.4.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bushe/eventbus/1.4/eventbus-1.4.jar",
+      "expected": "63ecd62d3e72447ddd0ed688c8dbf79d4ad96fafeaad5cc9836da9a91d4298fe",
+      "actual": "63ecd62d3e72447ddd0ed688c8dbf79d4ad96fafeaad5cc9836da9a91d4298fe",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/fontbox-3.0.6.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/pdfbox/fontbox/3.0.6/fontbox-3.0.6.jar",
+      "expected": "7a09fcb0c630e471ac26b347ca45a0d8aef5a969cc59aebff1c57fe92293e2b1",
+      "actual": "7a09fcb0c630e471ac26b347ca45a0d8aef5a969cc59aebff1c57fe92293e2b1",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/github-api-1.330.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/kohsuke/github-api/1.330/github-api-1.330.jar",
+      "expected": "740cbe21fddcd88b3baa9e006e50e5759db160822b12e93154f79013cf6d1e31",
+      "actual": "740cbe21fddcd88b3baa9e006e50e5759db160822b12e93154f79013cf6d1e31",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/ij-1.54p.jar",
+      "url": "https://repo.maven.apache.org/maven2/net/imagej/ij/1.54p/ij-1.54p.jar",
+      "expected": "2e1a09961dfb41cee66ddc821b2577a41a072566ce45a49bae69267099741e20",
+      "actual": "2e1a09961dfb41cee66ddc821b2577a41a072566ce45a49bae69267099741e20",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/istack-commons-runtime-4.1.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar",
+      "expected": "7fd6792361f4dd00f8c56af4a20cecc0066deea4a8f3dec38348af23fc2296ee",
+      "actual": "7fd6792361f4dd00f8c56af4a20cecc0066deea4a8f3dec38348af23fc2296ee",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/itextpdf-5.5.13.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/itextpdf/itextpdf/5.5.13.2/itextpdf-5.5.13.2.jar",
+      "expected": "c355cddab40c481c842e17b603c01f44c0541bbb7bad2647dd3c9d69d76889e6",
+      "actual": "c355cddab40c481c842e17b603c01f44c0541bbb7bad2647dd3c9d69d76889e6",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jackson-annotations-2.20.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.20/jackson-annotations-2.20.jar",
+      "expected": "959a2ffb2d591436f51f183c6a521fc89347912f711bf0cae008cdf045d95319",
+      "actual": "959a2ffb2d591436f51f183c6a521fc89347912f711bf0cae008cdf045d95319",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jackson-core-2.20.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.20.0/jackson-core-2.20.0.jar",
+      "expected": "bc0cf46075877201f8406ee7de2741ae7df6c066f5f0457bd80632a718c06e72",
+      "actual": "bc0cf46075877201f8406ee7de2741ae7df6c066f5f0457bd80632a718c06e72",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jackson-databind-2.20.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.20.0/jackson-databind-2.20.0.jar",
+      "expected": "a70e146a6bf2cba4f9cd367169787f50adcfbb57122bc2e9c8390cd0b397ac30",
+      "actual": "a70e146a6bf2cba4f9cd367169787f50adcfbb57122bc2e9c8390cd0b397ac30",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jai-imageio-core-1.4.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/github/jai-imageio/jai-imageio-core/1.4.0/jai-imageio-core-1.4.0.jar",
+      "expected": "8ad3c68e9efffb10ac87ff8bc589adf64b04a729c5194c079efd0643607fd72a",
+      "actual": "8ad3c68e9efffb10ac87ff8bc589adf64b04a729c5194c079efd0643607fd72a",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jai-imageio-jpeg2000-1.4.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/github/jai-imageio/jai-imageio-jpeg2000/1.4.0/jai-imageio-jpeg2000-1.4.0.jar",
+      "expected": "07fb6e3a3040122b846c5e52520033175c3251e2ec8830df82f87cb21f388bb1",
+      "actual": "07fb6e3a3040122b846c5e52520033175c3251e2ec8830df82f87cb21f388bb1",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jakarta.activation-api-2.1.3.jar",
+      "url": "https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/2.1.3/jakarta.activation-api-2.1.3.jar",
+      "expected": "01b176d718a169263e78290691fc479977186bcc6b333487325084d6586f4627",
+      "actual": "01b176d718a169263e78290691fc479977186bcc6b333487325084d6586f4627",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jakarta.xml.bind-api-4.0.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/jakarta/xml/bind/jakarta.xml.bind-api/4.0.2/jakarta.xml.bind-api-4.0.2.jar",
+      "expected": "0d6bcfe47763e85047acf7c398336dc84ff85ebcad0a7cb6f3b9d3e981245406",
+      "actual": "0d6bcfe47763e85047acf7c398336dc84ff85ebcad0a7cb6f3b9d3e981245406",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jama-1.0.3.jar",
+      "url": "https://repo.maven.apache.org/maven2/gov/nist/math/jama/1.0.3/jama-1.0.3.jar",
+      "expected": "c7325ee29be1aac1287ddac690f73671f1cd911ca9eca7c619990e86310556fd",
+      "actual": "c7325ee29be1aac1287ddac690f73671f1cd911ca9eca7c619990e86310556fd",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/javacpp-1.5.13.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/javacpp/1.5.13/javacpp-1.5.13.jar",
+      "expected": "077f27d663cc928adce43e912a90ec06f97f92f120ca02d414735ae0fb1c743c",
+      "actual": "077f27d663cc928adce43e912a90ec06f97f92f120ca02d414735ae0fb1c743c",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/javassist-3.28.0-GA.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/javassist/javassist/3.28.0-GA/javassist-3.28.0-GA.jar",
+      "expected": "57d0a9e9286f82f4eaa851125186997f811befce0e2060ff0a15a77f5a9dd9a7",
+      "actual": "57d0a9e9286f82f4eaa851125186997f811befce0e2060ff0a15a77f5a9dd9a7",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/javax.activation-api-1.2.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/javax/activation/javax.activation-api/1.2.0/javax.activation-api-1.2.0.jar",
+      "expected": "43fdef0b5b6ceb31b0424b208b930c74ab58fac2ceeb7b3f6fd3aeb8b5ca4393",
+      "actual": "43fdef0b5b6ceb31b0424b208b930c74ab58fac2ceeb7b3f6fd3aeb8b5ca4393",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jaxb-api-2.3.1.jar",
+      "url": "https://repo.maven.apache.org/maven2/javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.jar",
+      "expected": "88b955a0df57880a26a74708bc34f74dcaf8ebf4e78843a28b50eae945732b06",
+      "actual": "88b955a0df57880a26a74708bc34f74dcaf8ebf4e78843a28b50eae945732b06",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jaxb-core-2.3.0.1.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/sun/xml/bind/jaxb-core/2.3.0.1/jaxb-core-2.3.0.1.jar",
+      "expected": "d2ecba63615f317a11fb55c6468f6a9480f6411c10951d9881bafd9a9a8d0467",
+      "actual": "d2ecba63615f317a11fb55c6468f6a9480f6411c10951d9881bafd9a9a8d0467",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jaxb-core-4.0.5.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-core/4.0.5/jaxb-core-4.0.5.jar",
+      "expected": "ad3fd9bf00de3eda9859f70b6cfb011e2fe9904804e16a2665092888ece0fdca",
+      "actual": "ad3fd9bf00de3eda9859f70b6cfb011e2fe9904804e16a2665092888ece0fdca",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jaxb-impl-2.3.1.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/sun/xml/bind/jaxb-impl/2.3.1/jaxb-impl-2.3.1.jar",
+      "expected": "e6c9e0f1830fd5f7c30c25ecf5e2046c5668b06d304add89d2f027d5072297d0",
+      "actual": "e6c9e0f1830fd5f7c30c25ecf5e2046c5668b06d304add89d2f027d5072297d0",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jaxb-runtime-4.0.5.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-runtime/4.0.5/jaxb-runtime-4.0.5.jar",
+      "expected": "485d8940e76373a7f300815ea5504bf5b726c234425ad30971019d133124cca4",
+      "actual": "485d8940e76373a7f300815ea5504bf5b726c234425ad30971019d133124cca4",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jbig2-imageio-3.0.4.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/pdfbox/jbig2-imageio/3.0.4/jbig2-imageio-3.0.4.jar",
+      "expected": "29cb2951622f10acf61fd0656c4e6fa5562194a9095f7a1d26aa426e2f6b17eb",
+      "actual": "29cb2951622f10acf61fd0656c4e6fa5562194a9095f7a1d26aa426e2f6b17eb",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jcip-annotations-1.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/net/jcip/jcip-annotations/1.0/jcip-annotations-1.0.jar",
+      "expected": "be5805392060c71474bf6c9a67a099471274d30b83eef84bfc4e0889a4f1dcc0",
+      "actual": "be5805392060c71474bf6c9a67a099471274d30b83eef84bfc4e0889a4f1dcc0",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jfreechart-1.5.6.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jfree/jfreechart/1.5.6/jfreechart-1.5.6.jar",
+      "expected": "be7ae6310ca005ac98eceb74fa514af88cad098c808845786f762ca08a5b4bb3",
+      "actual": "be7ae6310ca005ac98eceb74fa514af88cad098c808845786f762ca08a5b4bb3",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jgoodies-common-1.8.1.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/jgoodies/jgoodies-common/1.8.1/jgoodies-common-1.8.1.jar",
+      "expected": "ddca10c16e1dc7a1b399c14580f0aae23014851e57d224cb96c260e6d649d2ad",
+      "actual": "ddca10c16e1dc7a1b399c14580f0aae23014851e57d224cb96c260e6d649d2ad",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jgoodies-forms-1.9.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/jgoodies/jgoodies-forms/1.9.0/jgoodies-forms-1.9.0.jar",
+      "expected": "755c79501abd806f5aa83257dc88b2ca5923e6965f3cbfe873116c7c9768210a",
+      "actual": "755c79501abd806f5aa83257dc88b2ca5923e6965f3cbfe873116c7c9768210a",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jgoodies-looks-2.7.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/jgoodies/jgoodies-looks/2.7.0/jgoodies-looks-2.7.0.jar",
+      "expected": "d7dfb4d041c28eae836aa0910c91c1b95b29c28e833200d2ef6d311fa66b4c6d",
+      "actual": "d7dfb4d041c28eae836aa0910c91c1b95b29c28e833200d2ef6d311fa66b4c6d",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jgrapht-core-1.5.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jgrapht/jgrapht-core/1.5.2/jgrapht-core-1.5.2.jar",
+      "expected": "dfa596e9f0d0838f1b5e81dd0cd60e3a76c2c290ac25a0a029ffde58cf5e4c14",
+      "actual": "dfa596e9f0d0838f1b5e81dd0cd60e3a76c2c290ac25a0a029ffde58cf5e4c14",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jheaps-0.14.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jheaps/jheaps/0.14/jheaps-0.14.jar",
+      "expected": "49a9898da3758659388f1333c53ccadb6fbd142a7d18aa7b1a33577090684279",
+      "actual": "49a9898da3758659388f1333c53ccadb6fbd142a7d18aa7b1a33577090684279",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jna-5.14.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.14.0/jna-5.14.0.jar",
+      "expected": "34ed1e1f27fa896bca50dbc4e99cf3732967cec387a7a0d5e3486c09673fe8c6",
+      "actual": "34ed1e1f27fa896bca50dbc4e99cf3732967cec387a7a0d5e3486c09673fe8c6",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/jsr305-3.0.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar",
+      "expected": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+      "actual": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/leptonica-1.87.0-1.5.13-windows-x86_64.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/leptonica/1.87.0-1.5.13/leptonica-1.87.0-1.5.13-windows-x86_64.jar",
+      "expected": "4fb35ee744b02c259a60c0836ff0989e769acfc73457c8feb3a551335baf19b6",
+      "actual": "4fb35ee744b02c259a60c0836ff0989e769acfc73457c8feb3a551335baf19b6",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/leptonica-1.87.0-1.5.13.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/leptonica/1.87.0-1.5.13/leptonica-1.87.0-1.5.13.jar",
+      "expected": "aef3a16dde6f2b94fafa3fd1263bac10f5ef85cdf5cf1fe490a3158940384884",
+      "actual": "aef3a16dde6f2b94fafa3fd1263bac10f5ef85cdf5cf1fe490a3158940384884",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/logback-classic-1.4.14.jar",
+      "url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14.jar",
+      "expected": "8e832f7263ca606ae36dabb2d8b24c2f43d82cf634e81dad9d1640fa6ee3c596",
+      "actual": "8e832f7263ca606ae36dabb2d8b24c2f43d82cf634e81dad9d1640fa6ee3c596",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/logback-core-1.4.14.jar",
+      "url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.jar",
+      "expected": "f8c2f05f42530b1852739507c1792f0080167850ed8f396444c6913d6617a293",
+      "actual": "f8c2f05f42530b1852739507c1792f0080167850ed8f396444c6913d6617a293",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/org.apache.commons.io-2.4.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/directory/studio/org.apache.commons.io/2.4/org.apache.commons.io-2.4.jar",
+      "expected": "3afaf44a818cefb65e104597587ac6147110bc9625a22c68de6659a5a0ab84fc",
+      "actual": "3afaf44a818cefb65e104597587ac6147110bc9625a22c68de6659a5a0ab84fc",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/pdfbox-3.0.6.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/pdfbox/pdfbox/3.0.6/pdfbox-3.0.6.jar",
+      "expected": "87b9122b78f521fef83e2806d98e7e483e049f087ea6267b72d319f672019101",
+      "actual": "87b9122b78f521fef83e2806d98e7e483e049f087ea6267b72d319f672019101",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/pdfbox-io-3.0.6.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/pdfbox/pdfbox-io/3.0.6/pdfbox-io-3.0.6.jar",
+      "expected": "191eac63756ff0dbc841e397e97cfa0cbdfd2515972d60ef5639a0aa884a7e47",
+      "actual": "191eac63756ff0dbc841e397e97cfa0cbdfd2515972d60ef5639a0aa884a7e47",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/proxymusic-4.0.3.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/audiveris/proxymusic/4.0.3/proxymusic-4.0.3.jar",
+      "expected": "933fe64e7136b0d98a186b61fc139fc9e1ee98b64662b60c9cf9af37b5f8f107",
+      "actual": "933fe64e7136b0d98a186b61fc139fc9e1ee98b64662b60c9cf9af37b5f8f107",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/reflections-0.10.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/reflections/reflections/0.10.2/reflections-0.10.2.jar",
+      "expected": "938a2d08fe54050d7610b944d8ddc3a09355710d9e6be0aac838dbc04e9a2825",
+      "actual": "938a2d08fe54050d7610b944d8ddc3a09355710d9e6be0aac838dbc04e9a2825",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/slf4j-api-2.0.17.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar",
+      "expected": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832",
+      "actual": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/tesseract-5.5.2-1.5.13-windows-x86_64.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/tesseract/5.5.2-1.5.13/tesseract-5.5.2-1.5.13-windows-x86_64.jar",
+      "expected": "f4746470eff676936cdf8050338b077e3c125b24223b96da211b756217a71810",
+      "actual": "f4746470eff676936cdf8050338b077e3c125b24223b96da211b756217a71810",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/tesseract-5.5.2-1.5.13.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/tesseract/5.5.2-1.5.13/tesseract-5.5.2-1.5.13.jar",
+      "expected": "f57edd554a37c3432fa82830099a07f8eb78fa55468211253320d38e3fcb9ebd",
+      "actual": "f57edd554a37c3432fa82830099a07f8eb78fa55468211253320d38e3fcb9ebd",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/dependencies/txw2-4.0.5.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/txw2/4.0.5/txw2-4.0.5.jar",
+      "expected": "917355bc451481f30d043b24d123110517966af34383901773882810dca480e5",
+      "actual": "917355bc451481f30d043b24d123110517966af34383901773882810dca480e5",
+      "match": true
+    },
+    {
+      "path": "omr-mobile/vendor/inputs/jre21/bin-arm64.tar.xz",
+      "url": "https://raw.githubusercontent.com/FCL-Team/FoldCraftLauncher/72739538b8b682ff678c2f436de88c207c5f4f04/FCL/src/main/jreAssets/app_runtime/java/jre21/bin-arm64.tar.xz",
+      "expected": "9889de6d0526e0c9708ea18c6e7e41a7c3d5ae366a02524ae3a392274d3462b5",
+      "actual": "9889de6d0526e0c9708ea18c6e7e41a7c3d5ae366a02524ae3a392274d3462b5",
+      "match": true
+    },
+    {
+      "path": "omr-mobile/vendor/inputs/jre21/bin-x86_64.tar.xz",
+      "url": "https://raw.githubusercontent.com/FCL-Team/FoldCraftLauncher/72739538b8b682ff678c2f436de88c207c5f4f04/FCL/src/main/jreAssets/app_runtime/java/jre21/bin-x86_64.tar.xz",
+      "expected": "1e1ccc34dd24f56efd2440aa80e658df5ac6efa2e3d866d8be0345d31284bef6",
+      "actual": "1e1ccc34dd24f56efd2440aa80e658df5ac6efa2e3d866d8be0345d31284bef6",
+      "match": true
+    },
+    {
+      "path": "omr-mobile/vendor/inputs/jre21/universal.tar.xz",
+      "url": "https://raw.githubusercontent.com/FCL-Team/FoldCraftLauncher/72739538b8b682ff678c2f436de88c207c5f4f04/FCL/src/main/jreAssets/app_runtime/java/jre21/universal.tar.xz",
+      "expected": "57bd118b3696d572257c5f4be1762379eb6a81361a17da1c4b0b9f7131dd6d7c",
+      "actual": "57bd118b3696d572257c5f4be1762379eb6a81361a17da1c4b0b9f7131dd6d7c",
+      "match": true
+    },
+    {
+      "path": "omr-mobile/vendor/inputs/jre21/version",
+      "url": "https://raw.githubusercontent.com/FCL-Team/FoldCraftLauncher/72739538b8b682ff678c2f436de88c207c5f4f04/FCL/src/main/jreAssets/app_runtime/java/jre21/version",
+      "expected": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+      "actual": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+      "match": true
+    },
+    {
+      "path": "omr-mobile/vendor/inputs/natives/javacpp-1.5.13-android-arm64.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/javacpp/1.5.13/javacpp-1.5.13-android-arm64.jar",
+      "expected": "f258e04282475d1f6c9dea22aef15b3401de001c2c2509051d9ab1c500e223f5",
+      "actual": "f258e04282475d1f6c9dea22aef15b3401de001c2c2509051d9ab1c500e223f5",
+      "match": true
+    },
+    {
+      "path": "omr-mobile/vendor/inputs/natives/javacpp-1.5.13-android-x86_64.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/javacpp/1.5.13/javacpp-1.5.13-android-x86_64.jar",
+      "expected": "3ed1021c16bd9cafb3e3621a23592cf37030f88fa8ad3e15eb5ce64d27898b25",
+      "actual": "3ed1021c16bd9cafb3e3621a23592cf37030f88fa8ad3e15eb5ce64d27898b25",
+      "match": true
+    },
+    {
+      "path": "omr-mobile/vendor/inputs/natives/leptonica-1.87.0-1.5.13-android-arm64.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/leptonica/1.87.0-1.5.13/leptonica-1.87.0-1.5.13-android-arm64.jar",
+      "expected": "45a6716b0e4f0b0afad180be5bec77e67606a3bd45b7a120f3b1ccbd5982f34a",
+      "actual": "45a6716b0e4f0b0afad180be5bec77e67606a3bd45b7a120f3b1ccbd5982f34a",
+      "match": true
+    },
+    {
+      "path": "omr-mobile/vendor/inputs/natives/leptonica-1.87.0-1.5.13-android-x86_64.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/leptonica/1.87.0-1.5.13/leptonica-1.87.0-1.5.13-android-x86_64.jar",
+      "expected": "40bc32aa0cd1f6635250210e88decbf7b8f46e1bcf0dffae49290e589e561d45",
+      "actual": "40bc32aa0cd1f6635250210e88decbf7b8f46e1bcf0dffae49290e589e561d45",
+      "match": true
+    },
+    {
+      "path": "omr-mobile/vendor/inputs/natives/tesseract-5.5.2-1.5.13-android-arm64.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/tesseract/5.5.2-1.5.13/tesseract-5.5.2-1.5.13-android-arm64.jar",
+      "expected": "2b9addc6f4e66ed8c7ee9fa6d4bb399d2fc9667be54fdb04a76ff5f5c0fe7118",
+      "actual": "2b9addc6f4e66ed8c7ee9fa6d4bb399d2fc9667be54fdb04a76ff5f5c0fe7118",
+      "match": true
+    },
+    {
+      "path": "omr-mobile/vendor/inputs/natives/tesseract-5.5.2-1.5.13-android-x86_64.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/tesseract/5.5.2-1.5.13/tesseract-5.5.2-1.5.13-android-x86_64.jar",
+      "expected": "a81a16af1ba56ddd0da7caeaa0ba356971b7503d54c750913a9a660dccbca46b",
+      "actual": "a81a16af1ba56ddd0da7caeaa0ba356971b7503d54c750913a9a660dccbca46b",
+      "match": true
+    },
+    {
+      "path": "omr-mobile/vendor/inputs/tessdata/eng.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata/main/eng.traineddata",
+      "expected": "daa0c97d651c19fba3b25e81317cd697e9908c8208090c94c3905381c23fc047",
+      "actual": "daa0c97d651c19fba3b25e81317cd697e9908c8208090c94c3905381c23fc047",
+      "match": true
+    },
+    {
+      "path": "omr-mobile/vendor/inputs/source/openjdk21-source.zip",
+      "url": "https://codeload.github.com/openjdk/jdk21u/zip/refs/heads/jdk21.0.1",
+      "expected": "0a67aa0b102e00da5424030d10bdfadb63830b049b5bcb12e6633eab79e25a89",
+      "actual": "0a67aa0b102e00da5424030d10bdfadb63830b049b5bcb12e6633eab79e25a89",
+      "match": true
+    },
+    {
+      "path": "omr-mobile/vendor/inputs/source/android-openjdk-build-source.zip",
+      "url": "https://codeload.github.com/FCL-Team/Android-OpenJDK-Build/zip/484926dc8e6e8785dbd4928554ca12c328e16a3f",
+      "expected": "a11c7f1421f6cbfa159663c920d81211dda6edd7116f7e32d25f9e06f4f1b505",
+      "actual": "a11c7f1421f6cbfa159663c920d81211dda6edd7116f7e32d25f9e06f4f1b505",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/angus-activation-2.0.2-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/eclipse/angus/angus-activation/2.0.2/angus-activation-2.0.2-sources.jar",
+      "expected": "f8f6d9d9f546f610b566d8122ea9bdf6eb8f0af7357bfd2182bd582e04336e41",
+      "actual": "f8f6d9d9f546f610b566d8122ea9bdf6eb8f0af7357bfd2182bd582e04336e41",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/apfloat-1.10.1-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apfloat/apfloat/1.10.1/apfloat-1.10.1-sources.jar",
+      "expected": "ca3d005a6a57e3926a74e853988e61b32d887a2fa4314bc8e9173835e10dfd00",
+      "actual": "ca3d005a6a57e3926a74e853988e61b32d887a2fa4314bc8e9173835e10dfd00",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/args4j-2.33-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/args4j/args4j/2.33/args4j-2.33-sources.jar",
+      "expected": "a337a37bc6fc9a2d81c952f4c6ebd5db12351e994d00e112d7fe87a4dd707204",
+      "actual": "a337a37bc6fc9a2d81c952f4c6ebd5db12351e994d00e112d7fe87a4dd707204",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/bsaf-1.9.2-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jdesktop/bsaf/bsaf/1.9.2/bsaf-1.9.2-sources.jar",
+      "expected": "e308b6b1e608b6560412754530fc619e28216c3b14b58fecc91bef0df01ce589",
+      "actual": "e308b6b1e608b6560412754530fc619e28216c3b14b58fecc91bef0df01ce589",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/commonmark-0.27.0-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/commonmark/commonmark/0.27.0/commonmark-0.27.0-sources.jar",
+      "expected": "1cb0e8777184a5ee2eafb278125442ff64e0a0738efd6069c59e49139b35ea30",
+      "actual": "1cb0e8777184a5ee2eafb278125442ff64e0a0738efd6069c59e49139b35ea30",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/commons-io-2.16.1-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1-sources.jar",
+      "expected": "fcfe84e39fb44e38a0ea0ab0815b53adea6fff89c7b72535bc42495f400cb9a1",
+      "actual": "fcfe84e39fb44e38a0ea0ab0815b53adea6fff89c7b72535bc42495f400cb9a1",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/commons-lang3-3.18.0-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.18.0/commons-lang3-3.18.0-sources.jar",
+      "expected": "b15732a13e40df7f07c30f2cb8572874798e8dde581f1398943d2ad3765bafaa",
+      "actual": "b15732a13e40df7f07c30f2cb8572874798e8dde581f1398943d2ad3765bafaa",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/commons-logging-1.3.5-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.3.5/commons-logging-1.3.5-sources.jar",
+      "expected": "496332597187dd32e41cfd1d87e5991a3d77b51bae2cc0bbe9e51496ae54ce5c",
+      "actual": "496332597187dd32e41cfd1d87e5991a3d77b51bae2cc0bbe9e51496ae54ce5c",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/eventbus-1.4-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bushe/eventbus/1.4/eventbus-1.4-sources.jar",
+      "expected": "fbe4e36d8c444f52f50bc2acb91cbe3dad04262b0efc88572eb672dad2680bce",
+      "actual": "fbe4e36d8c444f52f50bc2acb91cbe3dad04262b0efc88572eb672dad2680bce",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/fontbox-3.0.6-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/pdfbox/fontbox/3.0.6/fontbox-3.0.6-sources.jar",
+      "expected": "3bd100f09da55efe8fd51d34613380150bbc4b00f059d6bc798dc76b8bfa329c",
+      "actual": "3bd100f09da55efe8fd51d34613380150bbc4b00f059d6bc798dc76b8bfa329c",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/github-api-1.330-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/kohsuke/github-api/1.330/github-api-1.330-sources.jar",
+      "expected": "39b0afe01cdc7ec791d3bb9989dccec6b4aad0299f6782203e6078e1c397cfd5",
+      "actual": "39b0afe01cdc7ec791d3bb9989dccec6b4aad0299f6782203e6078e1c397cfd5",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/ij-1.54p-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/net/imagej/ij/1.54p/ij-1.54p-sources.jar",
+      "expected": "eb3c268a8f909b18d770918c6c8bc1c867468c2bfd87544edb78dc0b14cbe890",
+      "actual": "eb3c268a8f909b18d770918c6c8bc1c867468c2bfd87544edb78dc0b14cbe890",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/istack-commons-runtime-4.1.2-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2-sources.jar",
+      "expected": "395597030176cf4186495a26c024bbba2f74c1f4b0f1c655063be605862846fd",
+      "actual": "395597030176cf4186495a26c024bbba2f74c1f4b0f1c655063be605862846fd",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/itextpdf-5.5.13.2-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/itextpdf/itextpdf/5.5.13.2/itextpdf-5.5.13.2-sources.jar",
+      "expected": "c6a3c98ae6629a551b45249c6b1092b36435519e21a83fd5f0cc2bbf057be7b0",
+      "actual": "c6a3c98ae6629a551b45249c6b1092b36435519e21a83fd5f0cc2bbf057be7b0",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jackson-annotations-2.20-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.20/jackson-annotations-2.20-sources.jar",
+      "expected": "6bdceeb142be2dc19f8ada2e7be1f028e47d94716d4b9ea8bd2c14b3cec0bca8",
+      "actual": "6bdceeb142be2dc19f8ada2e7be1f028e47d94716d4b9ea8bd2c14b3cec0bca8",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jackson-core-2.20.0-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.20.0/jackson-core-2.20.0-sources.jar",
+      "expected": "675bf321a4d8fbae2257ff61986ea5064c95599a446c4eea81c215ffb8251b21",
+      "actual": "675bf321a4d8fbae2257ff61986ea5064c95599a446c4eea81c215ffb8251b21",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jackson-databind-2.20.0-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.20.0/jackson-databind-2.20.0-sources.jar",
+      "expected": "e192ebfb2a0d705121cfff7419c4d28b9cf589bf52ca8e5cbe83de990c54f10b",
+      "actual": "e192ebfb2a0d705121cfff7419c4d28b9cf589bf52ca8e5cbe83de990c54f10b",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jai-imageio-core-1.4.0-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/github/jai-imageio/jai-imageio-core/1.4.0/jai-imageio-core-1.4.0-sources.jar",
+      "expected": "9983a2c2dac7eb7d8180f91d90a720cd66a83e7e502f5382e685c77f19cca276",
+      "actual": "9983a2c2dac7eb7d8180f91d90a720cd66a83e7e502f5382e685c77f19cca276",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jai-imageio-jpeg2000-1.4.0-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/github/jai-imageio/jai-imageio-jpeg2000/1.4.0/jai-imageio-jpeg2000-1.4.0-sources.jar",
+      "expected": "29df541f88286c81294241cca7f329c85cf810f09f20f717e3a84273f9f0854d",
+      "actual": "29df541f88286c81294241cca7f329c85cf810f09f20f717e3a84273f9f0854d",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jakarta.activation-api-2.1.3-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/2.1.3/jakarta.activation-api-2.1.3-sources.jar",
+      "expected": "954abd2c15376fe6a78cf1cad259988e51d689e74ea0eeb5c01894786bc92662",
+      "actual": "954abd2c15376fe6a78cf1cad259988e51d689e74ea0eeb5c01894786bc92662",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jakarta.xml.bind-api-4.0.2-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/jakarta/xml/bind/jakarta.xml.bind-api/4.0.2/jakarta.xml.bind-api-4.0.2-sources.jar",
+      "expected": "184305ed5a6591daca02bfd326fc3cd76262f67348147dcaf1b4bd61135a981a",
+      "actual": "184305ed5a6591daca02bfd326fc3cd76262f67348147dcaf1b4bd61135a981a",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jama-1.0.3-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/gov/nist/math/jama/1.0.3/jama-1.0.3-sources.jar",
+      "expected": "5691d17d91efb78697cf7470f10b319cafa6be2fbbc1fa98b978e11ce9fd9356",
+      "actual": "5691d17d91efb78697cf7470f10b319cafa6be2fbbc1fa98b978e11ce9fd9356",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/javacpp-1.5.13-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/javacpp/1.5.13/javacpp-1.5.13-sources.jar",
+      "expected": "c61162d99c0dde4d3af170123cb3e786abed6667cb3864db9d6408706f6d576c",
+      "actual": "c61162d99c0dde4d3af170123cb3e786abed6667cb3864db9d6408706f6d576c",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/javassist-3.28.0-GA-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/javassist/javassist/3.28.0-GA/javassist-3.28.0-GA-sources.jar",
+      "expected": "0b6cf0d138dc208263a2a0a39b1daae217707d58d79d7a4973a68ce62f8c2d1f",
+      "actual": "0b6cf0d138dc208263a2a0a39b1daae217707d58d79d7a4973a68ce62f8c2d1f",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/javax.activation-api-1.2.0-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/javax/activation/javax.activation-api/1.2.0/javax.activation-api-1.2.0-sources.jar",
+      "expected": "d7411fb29089cafa4b77493f10bfb52832cd1976948903d0b039e12b0bd70334",
+      "actual": "d7411fb29089cafa4b77493f10bfb52832cd1976948903d0b039e12b0bd70334",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jaxb-api-2.3.1-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1-sources.jar",
+      "expected": "d69dc2c28833df5fb6e916efae01477ae936326b342d479a43539b0131c96b9d",
+      "actual": "d69dc2c28833df5fb6e916efae01477ae936326b342d479a43539b0131c96b9d",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jaxb-core-2.3.0.1-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/sun/xml/bind/jaxb-core/2.3.0.1/jaxb-core-2.3.0.1-sources.jar",
+      "expected": "d628f0d4d24e5a89842a81533da9f5eb4dd7c9bd5e2321c3ded3785e3f28a65f",
+      "actual": "d628f0d4d24e5a89842a81533da9f5eb4dd7c9bd5e2321c3ded3785e3f28a65f",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jaxb-core-4.0.5-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-core/4.0.5/jaxb-core-4.0.5-sources.jar",
+      "expected": "0f98aa7d23bb68ca2b1f2ab52ea33c8dee861f04ce8f7e6769de4b7b155e3703",
+      "actual": "0f98aa7d23bb68ca2b1f2ab52ea33c8dee861f04ce8f7e6769de4b7b155e3703",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jaxb-impl-2.3.1-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/sun/xml/bind/jaxb-impl/2.3.1/jaxb-impl-2.3.1-sources.jar",
+      "expected": "9e455e0f665c5fd279a6547e3b8c940637cfdda4a98164f991c94e29d32ced87",
+      "actual": "9e455e0f665c5fd279a6547e3b8c940637cfdda4a98164f991c94e29d32ced87",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jaxb-runtime-4.0.5-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-runtime/4.0.5/jaxb-runtime-4.0.5-sources.jar",
+      "expected": "35321a7ebed062e226b4cf27edb8bc0f77c6e70c1c548b693c973b14a360f1da",
+      "actual": "35321a7ebed062e226b4cf27edb8bc0f77c6e70c1c548b693c973b14a360f1da",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jbig2-imageio-3.0.4-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/pdfbox/jbig2-imageio/3.0.4/jbig2-imageio-3.0.4-sources.jar",
+      "expected": "6c03b3a9fc7ffbc6cc9b2fe8558d8460bf3539ff58c8893b37fb39a1d9ced5f9",
+      "actual": "6c03b3a9fc7ffbc6cc9b2fe8558d8460bf3539ff58c8893b37fb39a1d9ced5f9",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jcip-annotations-1.0-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/net/jcip/jcip-annotations/1.0/jcip-annotations-1.0-sources.jar",
+      "expected": "e3ad6ae439e3cf8a25372de838efaa1a95f8ef9b5053d5d94fafe89c8c09814e",
+      "actual": "e3ad6ae439e3cf8a25372de838efaa1a95f8ef9b5053d5d94fafe89c8c09814e",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jfreechart-1.5.6-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jfree/jfreechart/1.5.6/jfreechart-1.5.6-sources.jar",
+      "expected": "47f49e231c2e953a0117792bb1b7b17437cf93b711a617b4bfc775973ea48f6c",
+      "actual": "47f49e231c2e953a0117792bb1b7b17437cf93b711a617b4bfc775973ea48f6c",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jgoodies-common-1.8.1-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/jgoodies/jgoodies-common/1.8.1/jgoodies-common-1.8.1-sources.jar",
+      "expected": "dabc447d59a3a0193393ef4ca3855740e2e95cf719cbf36d9b5dd5e51393492f",
+      "actual": "dabc447d59a3a0193393ef4ca3855740e2e95cf719cbf36d9b5dd5e51393492f",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jgoodies-forms-1.9.0-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/jgoodies/jgoodies-forms/1.9.0/jgoodies-forms-1.9.0-sources.jar",
+      "expected": "c3c68c47000becf8fb6ca498fda90b808c6a3edc6405dd332d771042c0f358d4",
+      "actual": "c3c68c47000becf8fb6ca498fda90b808c6a3edc6405dd332d771042c0f358d4",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jgoodies-looks-2.7.0-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/jgoodies/jgoodies-looks/2.7.0/jgoodies-looks-2.7.0-sources.jar",
+      "expected": "9379737818c1d655b503d0a363f3cd30174517539075b861df959bd081ec7141",
+      "actual": "9379737818c1d655b503d0a363f3cd30174517539075b861df959bd081ec7141",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jgrapht-core-1.5.2-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jgrapht/jgrapht-core/1.5.2/jgrapht-core-1.5.2-sources.jar",
+      "expected": "79bd7624222ddd4742686f4f0e2490ecd94d556e57bced5eceb75f20f2de54a0",
+      "actual": "79bd7624222ddd4742686f4f0e2490ecd94d556e57bced5eceb75f20f2de54a0",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jheaps-0.14-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/jheaps/jheaps/0.14/jheaps-0.14-sources.jar",
+      "expected": "20c8701d87d9ab4a3600537f6622537c1c08baa558ef4f9a49aa529379d74c74",
+      "actual": "20c8701d87d9ab4a3600537f6622537c1c08baa558ef4f9a49aa529379d74c74",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jna-5.14.0-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.14.0/jna-5.14.0-sources.jar",
+      "expected": "ebd774c761215676cda059fd68240628ef99f4aafa6d355ae00d184855aef134",
+      "actual": "ebd774c761215676cda059fd68240628ef99f4aafa6d355ae00d184855aef134",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/jsr305-3.0.2-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2-sources.jar",
+      "expected": "1c9e85e272d0708c6a591dc74828c71603053b48cc75ae83cce56912a2aa063b",
+      "actual": "1c9e85e272d0708c6a591dc74828c71603053b48cc75ae83cce56912a2aa063b",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/leptonica-1.87.0-1.5.13-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/leptonica/1.87.0-1.5.13/leptonica-1.87.0-1.5.13-sources.jar",
+      "expected": "160816898acdaceab568db161875d22c4e3cd1ced93653e95d0d95dfe1f4eedc",
+      "actual": "160816898acdaceab568db161875d22c4e3cd1ced93653e95d0d95dfe1f4eedc",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/logback-classic-1.4.14-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14-sources.jar",
+      "expected": "b3e670ccb6a8f2cfc6445f54c6fbfbc62bdd3912d147498d81e425d578dfb468",
+      "actual": "b3e670ccb6a8f2cfc6445f54c6fbfbc62bdd3912d147498d81e425d578dfb468",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/logback-core-1.4.14-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14-sources.jar",
+      "expected": "760175e067af94b6d43b5d1558e154d60766de320618f78ff8cb8f956a7da92f",
+      "actual": "760175e067af94b6d43b5d1558e154d60766de320618f78ff8cb8f956a7da92f",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/org.apache.commons.io-2.4-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/directory/studio/org.apache.commons.io/2.4/org.apache.commons.io-2.4-sources.jar",
+      "expected": "206c44b152d2cacf81235ee6d1c5ab75a9483622f83c261c2f9deac00c7447d2",
+      "actual": "206c44b152d2cacf81235ee6d1c5ab75a9483622f83c261c2f9deac00c7447d2",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/pdfbox-3.0.6-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/pdfbox/pdfbox/3.0.6/pdfbox-3.0.6-sources.jar",
+      "expected": "3c4c7cab560b06f930dcf0d1789b750b7d41953ffc74316914ad310d9b636953",
+      "actual": "3c4c7cab560b06f930dcf0d1789b750b7d41953ffc74316914ad310d9b636953",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/pdfbox-io-3.0.6-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/pdfbox/pdfbox-io/3.0.6/pdfbox-io-3.0.6-sources.jar",
+      "expected": "9b559fd556a5d059eeec00a16009bebb5efcff696c95e79218f79e9e86a076a8",
+      "actual": "9b559fd556a5d059eeec00a16009bebb5efcff696c95e79218f79e9e86a076a8",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/proxymusic-4.0.3-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/audiveris/proxymusic/4.0.3/proxymusic-4.0.3-sources.jar",
+      "expected": "4c0a5cd523d6a76d579dcceb00c1feb02b7723cc76c50365849f6de25435b88b",
+      "actual": "4c0a5cd523d6a76d579dcceb00c1feb02b7723cc76c50365849f6de25435b88b",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/reflections-0.10.2-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/reflections/reflections/0.10.2/reflections-0.10.2-sources.jar",
+      "expected": "7c8f0b91e298556ac8eebcbbb33de537baa146d80a7e5a6500e44cd8f76a91f4",
+      "actual": "7c8f0b91e298556ac8eebcbbb33de537baa146d80a7e5a6500e44cd8f76a91f4",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/slf4j-api-2.0.17-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17-sources.jar",
+      "expected": "db0d08d8efa05ad19d174d747bd9d8e68dbb02b596812fe7b3a681656e346694",
+      "actual": "db0d08d8efa05ad19d174d747bd9d8e68dbb02b596812fe7b3a681656e346694",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/tesseract-5.5.2-1.5.13-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/bytedeco/tesseract/5.5.2-1.5.13/tesseract-5.5.2-1.5.13-sources.jar",
+      "expected": "8f01d717504e709b6cd702edfcd0a77921a30f19f34f20d76082cf5fd3bb9941",
+      "actual": "8f01d717504e709b6cd702edfcd0a77921a30f19f34f20d76082cf5fd3bb9941",
+      "match": true
+    },
+    {
+      "path": "omr-engine/vendor/sources/txw2-4.0.5-sources.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/txw2/4.0.5/txw2-4.0.5-sources.jar",
+      "expected": "4d540d93406288d5d54d3b889b12b013514fcf0e3c9ce365d3dae07aceb32036",
+      "actual": "4d540d93406288d5d54d3b889b12b013514fcf0e3c9ce365d3dae07aceb32036",
+      "match": true
+    }
+  ],
+  "allInputsMatch": true,
+  "openjdkSourceZipComment": "060c4f7589e7f13febd402f4dac3320f4c032b08",
+  "fonts": {
+    "omr-engine/src/upstream/resources/res/Bravura.otf": {
+      "sha256": "dca2d90c88437a701b1c2e71fa54e76f9fa41d7deee935d74dc871ea66ecfdd2",
+      "nameTable": {
+        "0": [
+          "Copyright © 2021, Steinberg Media Technologies GmbH (http://www.steinberg.net/), with Reserved Font Name \"Bravura\".\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.\n\n5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are not met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE."
+        ],
+        "1": [
+          "Bravura"
+        ],
+        "5": [
+          "Version 1.392"
+        ],
+        "13": [
+          "Copyright © 2021, Steinberg Media Technologies GmbH (http://www.steinberg.net/), with Reserved Font Name \"Bravura\".\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.\n\n5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are not met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE."
+        ],
+        "14": [
+          "http://scripts.sil.org/OFL"
+        ]
+      }
+    },
+    "omr-engine/src/upstream/resources/res/FinaleJazz.otf": {
+      "sha256": "a8ea0408ef7628ca38ae29eaa1b4357d2b0bf11747f6eee3c5f9ed5cca358e08",
+      "nameTable": {
+        "0": [
+          "Copyright (c) 2022 by MakeMusic, Inc.. All rights reserved."
+        ],
+        "1": [
+          "Finale Jazz"
+        ],
+        "5": [
+          "Version 1.9"
+        ],
+        "13": [
+          "You may use this font as permitted by the EULA for the product in which this font is included to display and print content. You may only (i) embed this font in content as permitted by the embedding restrictions included in this font; and (ii) temporarily download this font to a printer or other output device to help print content."
+        ]
+      }
+    },
+    "omr-engine/src/upstream/resources/res/FinaleJazzText.otf": {
+      "sha256": "b3421c9171d41a5c7e24c772848c87af695f012cdfab2f849d86829435a8baff",
+      "nameTable": {
+        "0": [
+          "Copyright (c) 2021 by MakeMusic, Inc. All rights reserved."
+        ],
+        "1": [
+          "Finale Jazz Text"
+        ],
+        "5": [
+          "Version 1.3"
+        ],
+        "13": [
+          "You may use this font as permitted by the EULA for the product in which this font is included to display and print content. You may only (i) embed this font in content as permitted by the embedding restrictions included in this font; and (ii) temporarily download this font to a printer or other output device to help print content."
+        ]
+      }
+    },
+    "omr-engine/src/upstream/resources/res/JazzPerc.ttf": {
+      "sha256": "310ef24d859055f1ba026fe3a86359eb3be1e3ebbcac6cb9029281952e958538",
+      "nameTable": {
+        "0": [
+          "Copyright (c) 1995 Sigler Music Fonts"
+        ],
+        "1": [
+          "JazzPerc"
+        ],
+        "5": [
+          "Macromedia Fontographer 4.1 9/15/99"
+        ]
+      }
+    },
+    "omr-engine/src/upstream/resources/res/Leland.otf": {
+      "sha256": "cacca69cb750d851023d52a8e41d3373904aa82afc7247085f37d4ee6823506c",
+      "nameTable": {
+        "0": [
+          "Copyright © 2021, MuseScore BVBA (http://www.musescore.org/)"
+        ],
+        "1": [
+          "Leland"
+        ],
+        "5": [
+          "Version 0.77"
+        ],
+        "13": [
+          "Copyright © 2021, MuseScore BVBA (http://www.musescore.org/),\nwith Reserved Font Name Leland.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded, \nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE."
+        ],
+        "14": [
+          "http://scripts.sil.org/OFL"
+        ]
+      }
+    },
+    "omr-engine/src/upstream/resources/res/MusicalSymbols.ttf": {
+      "sha256": "07fb37d9fd2c6ccceb1124d0e9e7aa8a4ffe03ae2f0a3bff5e620b241b59d5cc",
+      "nameTable": {
+        "0": [
+          ""
+        ],
+        "1": [
+          "MusicalSymbols"
+        ],
+        "5": [
+          ""
+        ]
+      }
+    },
+    "omr-engine/src/upstream/resources/res/Primus.ttf": {
+      "sha256": "25f73922f6462d50a250e98cbb3b69909a7546eae8167e99592c3d641b80facd",
+      "nameTable": {
+        "0": [
+          "Copyright (c) Christof Schardt, 2008. All rights reserved."
+        ],
+        "1": [
+          "PriMus"
+        ],
+        "5": [
+          "Version 1.239; 2008"
+        ]
+      }
+    },
+    "runtime-universal/lib/fonts/LucidaTypewriterRegular.ttf": {
+      "sha256": "d9d0aab0354c3856df81afac49bdc586e930a77428cb499007dde99ed31152ff",
+      "nameTable": {
+        "0": [
+          "Copyright (c) 1999 by Bigelow & Holmes Inc."
+        ],
+        "1": [
+          "Lucida Sans Typewriter"
+        ],
+        "5": [
+          "18 July, 1999; 1.10 (JAVA)"
+        ]
+      }
+    },
+    "runtime-universal/lib/fonts/LucidaBrightRegular.ttf": {
+      "sha256": "0faaaca3c730857d3e50fba1bbad4ca2330add217b35e22b7e67f02809fac923",
+      "nameTable": {
+        "0": [
+          "Copyright (c) 2000 Bigelow & Holmes Inc. Pat. Des 289,421."
+        ],
+        "1": [
+          "Lucida Bright"
+        ],
+        "5": [
+          "January 28, 2000; 1.10 (JAVA)"
+        ]
+      }
+    },
+    "runtime-universal/lib/fonts/LucidaBrightItalic.ttf": {
+      "sha256": "d68819a70b60ff68ca945ef5ad358c31829e43ec25024a99d17174c626575e06",
+      "nameTable": {
+        "0": [
+          "Copyright (c) 2000 Bigelow & Holmes Inc. Pat. Des 289,773."
+        ],
+        "1": [
+          "Lucida Bright"
+        ],
+        "5": [
+          "January 28, 2000; 1.10 (JAVA)"
+        ]
+      }
+    },
+    "runtime-universal/lib/fonts/LucidaSansRegular.ttf": {
+      "sha256": "f8d877b0b64600e736dfe436753e8e11acb022e59b5d7723d7d221d81dc2fcde",
+      "nameTable": {
+        "0": [
+          "Copyright (c) 1999 by Bigelow & Holmes Inc. Pat. Des. 289,420."
+        ],
+        "1": [
+          "Lucida Sans"
+        ],
+        "5": [
+          "Version 1.20 - October 2000"
+        ]
+      }
+    },
+    "runtime-universal/lib/fonts/LucidaTypewriterBold.ttf": {
+      "sha256": "fc908259013b90f1cbc597a510c6dd7855bf9e7830abe3fc3612ab4092edcde2",
+      "nameTable": {
+        "0": [
+          "Copyright (c) 1999, 2001 by Bigelow & Holmes Inc."
+        ],
+        "1": [
+          "Lucida Sans Typewriter"
+        ],
+        "5": [
+          "30 October 2001; 1.21 (JAVA)"
+        ]
+      }
+    },
+    "runtime-universal/lib/fonts/LucidaSansDemiBold.ttf": {
+      "sha256": "53773357d739f89bc10087ab2a829ba057649784a9acbffee18a488b2dccb9ee",
+      "nameTable": {
+        "0": [
+          "Copyright (c) 1999, 2001 by Bigelow & Holmes Inc. Pat. Des. 289,420."
+        ],
+        "1": [
+          "Lucida Sans"
+        ],
+        "5": [
+          "30 October 2001; 1.21 (JAVA)"
+        ]
+      }
+    },
+    "runtime-universal/lib/fonts/LucidaBrightDemiBold.ttf": {
+      "sha256": "72cee3e6df72ad577af49c59dca2d0541060f95a881845950595e5614c486244",
+      "nameTable": {
+        "0": [
+          "Copyright (c) 2000 Bigelow & Holmes Inc. Pat. Des 289,422."
+        ],
+        "1": [
+          "Lucida Bright"
+        ],
+        "5": [
+          "January 28, 2000; 1.10 (JAVA)"
+        ]
+      }
+    },
+    "runtime-universal/lib/fonts/LucidaBrightDemiItalic.ttf": {
+      "sha256": "895c5262cdb6297c13725515f849ed70609dbd7c49974a382e8bbfe4a3d75f8c",
+      "nameTable": {
+        "0": [
+          "Copyright (c) 2000 Bigelow & Holmes Inc."
+        ],
+        "1": [
+          "Lucida Bright"
+        ],
+        "5": [
+          "January 28, 2000; 1.10 (JAVA)"
+        ]
+      }
+    }
+  }
+}

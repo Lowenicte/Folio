@@ -1,0 +1,15 @@
+CC0 1.0 Universal — metronome asset notice
+
+The metronome samples were recorded by Ludwig Peter Müller in December 2020.
+The original Credits.txt explicitly releases them under Creative Commons CC0 1.0 Universal.
+The original credits are included as Metronome-Credits.txt and metronome/Credits.txt.
+
+License and legal text: https://creativecommons.org/publicdomain/zero/1.0/
+Original archive: https://stash.reaper.fm/40824/Metronomes.zip
+Upstream attribution: https://github.com/helio-fm/helio-sequencer#license-and-credits
+
+Folio includes six converted audio samples, not Helio application code.
+The source file hashes, conversion process and output hashes are documented in
+metronome/provenance.json. tools/prepare-metronome.py reproduces the conversion.
+
+This file is an asset license notice, not a reproduction of the full legal text.

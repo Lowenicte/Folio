@@ -1,0 +1,54 @@
+name: Android
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        withOcr: ['true', 'false']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - uses: gradle/actions/setup-gradle@v4
+      - run: chmod +x gradlew
+      - uses: actions/cache@v4
+        id: runtime-cache
+        with:
+          path: omr-mobile/build/generated/runtime
+          key: android-omr-${{ runner.os }}-${{ hashFiles('omr-mobile/RUNTIME-LOCK.json', 'omr-mobile/tools/**', 'omr-mobile/src/**', 'omr-mobile/vendor/fonts/**', 'omr-engine/src/**', 'omr-engine/*LOCK.json', 'omr-engine/UPSTREAM.json', 'omr-engine/build.gradle') }}
+      - uses: actions/setup-java@v4
+        if: steps.runtime-cache.outputs.cache-hit != 'true'
+        with:
+          distribution: temurin
+          java-version: '21'
+      - if: steps.runtime-cache.outputs.cache-hit != 'true'
+        run: echo "FOLIO_ENGINE_JDK=$JAVA_HOME" >> "$GITHUB_ENV"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      # Corresponding source is supplied even when the compiled runtime comes from cache.
+      - run: python omr-mobile/tools/fetch_inputs.py
+      - if: steps.runtime-cache.outputs.cache-hit != 'true'
+        run: |
+          sdkmanager "ndk;27.2.12479018"
+          ./gradlew -PwithAudiverisEngine=true "-PengineJdk=$FOLIO_ENGINE_JDK" :omr-engine:jar :omr-engine:serializationRegression
+          python omr-mobile/tools/prepare_runtime.py --ndk "$ANDROID_HOME/ndk/27.2.12479018"
+      - run: ./gradlew -PwithOcr=${{ matrix.withOcr }} :app:assembleDebug :app:testDebugUnitTest :app:lintDebug
+      - run: |
+          python tools/verify-release-resources.py app/build/outputs/apk/debug/app-debug.apk
+          python tools/prepare-public-sources.py
+          python tools/package-source.py --suffix=-ci-${{ matrix.withOcr }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: folio-ocr-${{ matrix.withOcr }}
+          path: |
+            app/build/outputs/apk/debug/*.apk
+            dist/*-source.zip
+            dist/SHA256SUMS.txt

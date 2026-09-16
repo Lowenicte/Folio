@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "scores": {
+    "beethoven28": {
+      "complete": true,
+      "pages": 17,
+      "stageLayoutsCompared": 340,
+      "stageLayoutsEqual": 340,
+      "differences": [],
+      "measures": [
+        562,
+        562
+      ],
+      "folioSchema2Equal": true,
+      "passed": true
+    },
+    "railgun": {
+      "complete": true,
+      "pages": 7,
+      "stageLayoutsCompared": 140,
+      "stageLayoutsEqual": 140,
+      "differences": [],
+      "measures": [
+        151,
+        151
+      ],
+      "folioSchema2Equal": true,
+      "passed": true
+    }
+  }
+}

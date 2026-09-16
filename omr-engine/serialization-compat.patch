@@ -1,0 +1,25 @@
+--- upstream/RunTable.java
++++ compat/RunTable.java
+@@ -141,7 +141,7 @@
+      * </ul>
+      */
+     @XmlElement(name = "runs")
+-    private final RunSequence[] sequences;
++    private RunSequence[] sequences;
+ 
+     // Transient data
+     //---------------
+@@ -356,6 +356,13 @@
+     private void afterUnmarshal (Unmarshaller m,
+                                  Object parent)
+     {
++        // Folio compatibility: JAXB omits all <runs> elements for a zero-sequence
++        // table. Restore exactly the empty array created by the normal constructor.
++        // Non-empty/malformed tables keep upstream validation behavior.
++        if (sequences == null && orientation != null
++                && (orientation.isVertical() ? width : height) == 0) {
++            sequences = new RunSequence[0];
++        }
+         afterMarshal(null);
+     }
+ 

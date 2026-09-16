@@ -1,0 +1,16 @@
+plugins { id 'java-library' }
+java { sourceCompatibility = JavaVersion.VERSION_21; targetCompatibility = JavaVersion.VERSION_21 }
+def distribution = rootProject.file('.work/omr-benchmark/audiveris/SourceDir/Audiveris/app')
+dependencies {
+    compileOnly project(':omr-engine')
+    implementation project(':omr-core')
+    compileOnly fileTree(dir: distribution, include: ['*.jar'], exclude: ['audiveris.jar'])
+}
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+    if (providers.gradleProperty('engineJdk').isPresent()) {
+        options.fork = true
+        options.forkOptions.executable = new File(providers.gradleProperty('engineJdk').get(), 'bin/javac.exe').absolutePath
+    }
+}
