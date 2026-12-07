@@ -25,6 +25,10 @@ public final class ScoreStructure {
   public static final class Measure extends Region {
     public double quarters = -1;
     public int bpm;
+
+    /** Number of bars represented by this printed region; 1 is an ordinary measure. */
+    public int restMeasures = 1;
+
     public final List<Region> continuations = new ArrayList<>();
 
     public Measure(int p, int s, float l, float t, float r, float b) {
@@ -76,7 +80,24 @@ public final class ScoreStructure {
   public String path = "";
 
   public double duration(Measure m) {
+    return barDuration(m) * m.restMeasures;
+  }
+
+  public double barDuration(Measure m) {
     return m.quarters > 0 ? m.quarters : numerator * 4.0 / denominator;
+  }
+
+  public int restProgress(Measure m, double fraction) {
+    return Math.max(1, Math.min(m.restMeasures, (int) (fraction * m.restMeasures) + 1));
+  }
+
+  /** One-based bar numbers for each marker, followed by the first number after the score. */
+  public int[] measureStarts() {
+    int[] starts = new int[measures.size() + 1];
+    starts[0] = 1;
+    for (int i = 0; i < measures.size(); i++)
+      starts[i + 1] = starts[i] + measures.get(i).restMeasures;
+    return starts;
   }
 
   public void sort() {
@@ -99,6 +120,7 @@ public final class ScoreStructure {
     if (retainNextTiming) {
       a.quarters = b.quarters;
       a.bpm = b.bpm;
+      a.restMeasures = b.restMeasures;
     }
     for (Region r : b.regions()) {
       Region tail = a.continuations.isEmpty() ? a : a.continuations.get(a.continuations.size() - 1);
@@ -142,10 +164,11 @@ public final class ScoreStructure {
               .put(m.bottom)
               .put(m.quarters)
               .put(m.bpm)
-              .put(extra));
+              .put(extra)
+              .put(m.restMeasures));
     }
     return new JSONObject()
-        .put("schema", 2)
+        .put("schema", 3)
         .put("method", method)
         .put("turnLeadBeats", turnLeadBeats)
         .put("coordinateSpace", "original-normalized")
@@ -163,7 +186,7 @@ public final class ScoreStructure {
 
   public static ScoreStructure parse(String text, int pages) throws JSONException {
     JSONObject j = new JSONObject(text);
-    if (j.getInt("schema") != 1 && j.getInt("schema") != 2) throw new JSONException("不支持的谱面分析版本");
+    if (j.getInt("schema") < 1 || j.getInt("schema") > 3) throw new JSONException("不支持的谱面分析版本");
     if (!j.optString("coordinateSpace", "original-normalized").equals("original-normalized"))
       throw new JSONException("坐标空间不支持");
     ScoreStructure s = new ScoreStructure();
@@ -201,6 +224,12 @@ public final class ScoreStructure {
               (float) v.getDouble(5));
       m.quarters = v.optDouble(6, -1);
       m.bpm = v.optInt(7, 0);
+      double restMeasures = v.length() > 9 ? v.getDouble(9) : 1;
+      if (!Double.isFinite(restMeasures)
+          || restMeasures != Math.rint(restMeasures)
+          || restMeasures < 1
+          || restMeasures > 999) throw new JSONException("休止小节数应为 1–999");
+      m.restMeasures = (int) restMeasures;
       if (m.bpm != 0 && (m.bpm < 20 || m.bpm > 300)) throw new JSONException("小节速度无效");
       JSONArray extra = v.optJSONArray(8);
       if (extra != null) {

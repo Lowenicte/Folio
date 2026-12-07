@@ -13,10 +13,13 @@ public final class ScoreCanvas extends View {
     void selected(int index, int segment, float x);
 
     void row(int page, float left, float top, float right, float bottom);
+
+    default void uncovered(int page, float x, float y) {}
   }
 
   public StructureListener structureListener;
   private org.folio.score.structure.ScoreStructure structure;
+  private int[] measureStarts;
   private int cursor = -1;
   private float cursorFraction;
   private boolean measureHeld;
@@ -68,8 +71,9 @@ public final class ScoreCanvas extends View {
   private int transitionDirection;
   private final RectF transitionClip = new RectF();
 
-  public void structure(org.folio.score.structure.ScoreStructure value) {
+  public void structure(org.folio.score.structure.ScoreStructure value, int[] starts) {
     structure = value;
+    measureStarts = starts;
     invalidate();
   }
 
@@ -572,7 +576,11 @@ public final class ScoreCanvas extends View {
           paint.setTextSize(11 * dp);
           paint.setTextAlign(Paint.Align.LEFT);
           String label =
-              "" + (i + 1) + (region != m ? " · 续" : "") + (m.bpm > 0 ? " ♩" + m.bpm : "");
+              ""
+                  + measureStarts[i]
+                  + (region != m ? " · 续" : "")
+                  + (m.restMeasures > 1 ? " · 休止×" + m.restMeasures : "")
+                  + (m.bpm > 0 ? " ♩" + m.bpm : "");
           float labelY = Math.max(r.top + 12 * dp, box.top - 3 * dp);
           float labelWidth = paint.measureText(label);
           float labelLeft = box.centerX() - (labelWidth + 6 * dp) / 2;
@@ -606,7 +614,11 @@ public final class ScoreCanvas extends View {
   @Override
   public boolean onTouchEvent(MotionEvent e) {
     if (bitmap == null) return true;
-    if (e.getActionMasked() == MotionEvent.ACTION_DOWN) previousFrame = null;
+    if (e.getActionMasked() == MotionEvent.ACTION_DOWN) {
+      previousFrame = null;
+      // A reading-mode long press must not swallow later correction-mode taps.
+      measureHeld = false;
+    }
     if (e.getPointerCount() > 1
         || e.getActionMasked() == MotionEvent.ACTION_UP
         || e.getActionMasked() == MotionEvent.ACTION_CANCEL
@@ -639,25 +651,8 @@ public final class ScoreCanvas extends View {
           if (Math.abs(x - x0) > .08 && Math.abs(y - y0) > .025)
             structureListener.row(
                 p, Math.min(x, x0), Math.min(y, y0), Math.max(x, x0), Math.max(y, y0));
-        } else if (structure != null) {
-          for (int i = 0; i < structure.measures.size(); i++) {
-            var m = structure.measures.get(i);
-            int segment = 0;
-            boolean found = false;
-            for (var region : m.regions()) {
-              if (region.page == p
-                  && x >= region.left
-                  && x <= region.right
-                  && y >= region.top
-                  && y <= region.bottom) {
-                structureListener.selected(i, segment, x);
-                found = true;
-                break;
-              }
-              segment++;
-            }
-            if (found) break;
-          }
+        } else if (!selectMeasure(e.getX(), e.getY())) {
+          structureListener.uncovered(p, x, y);
         }
         performClick();
       }

@@ -36,6 +36,7 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
   private final File file;
   private final TextView badge;
   private ScoreStructure data = new ScoreStructure();
+  private int[] measureStarts = {1};
   private MeasureTimeline timeline;
   private volatile boolean closed, cancel;
   private boolean loaded, busy, editing;
@@ -127,13 +128,16 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
     message =
         data.measures.isEmpty()
             ? "尚未分析"
-            : data.measures.size() + " 个小节 · " + (data.reviewed ? "已确认" : "待校对");
+            : (measureStarts[measureStarts.length - 1] - 1)
+                + " 个小节 · "
+                + (data.reviewed ? "已确认" : "待校对");
     update();
   }
 
   private void rebuild() {
     timeline = new MeasureTimeline(data);
-    canvas.structure(data);
+    measureStarts = data.measureStarts();
+    canvas.structure(data, measureStarts);
     lastOccurrence = -1;
     syncClock();
   }
@@ -276,7 +280,7 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
                   busy = false;
                   pendingImport =
                       new AlertDialog.Builder(activity)
-                          .setTitle("导入 " + imported.measures.size() + " 个小节")
+                          .setTitle("导入 " + imported.measures.size() + " 个小节框")
                           .setMessage("将替换当前小节配置。导入后请校对跨页、拍长与反复顺序。")
                           .setNegativeButton(
                               "取消",
@@ -358,7 +362,7 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
     if (cancelButton != null) cancelButton.setVisibility(busy ? View.VISIBLE : View.GONE);
     badge.setVisibility(editing || busy || following() ? View.VISIBLE : View.GONE);
     reviewActions.setVisibility(editing ? View.VISIBLE : View.GONE);
-    badge.setText(editing ? "校对中 · 点击谱面小节进行调整" : busy ? message : progressText);
+    badge.setText(editing ? "校对中 · 点小节调整，点行首尾空白补齐" : busy ? message : progressText);
   }
 
   private void fail(Throwable e) {
@@ -456,14 +460,25 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
       }
     }
     canvas.cursor(position.measure(), (float) position.fraction());
+    var current = data.measures.get(position.measure());
+    int startNumber = measureStarts[position.measure()];
+    int restProgress = data.restProgress(current, position.fraction());
+    String nextProgress =
+        "小节 "
+            + (startNumber + restProgress - 1)
+            + (current.restMeasures > 1
+                ? " · 休止 " + restProgress + "/" + current.restMeasures
+                : " · 播放进度");
+    if (!nextProgress.equals(progressText)) {
+      progressText = nextProgress;
+      badge.setText(progressText);
+    }
     if (position.occurrence() != lastOccurrence) {
       lastOccurrence = position.occurrence();
-      progressText = "小节 " + (position.measure() + 1) + " · 播放进度";
-      badge.setText(progressText);
       Diagnostics.event(
           "structure_cursor",
           "measure",
-          position.measure() + 1,
+          startNumber,
           "occurrence",
           position.occurrence(),
           "source_ms",
@@ -738,7 +753,11 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
             new String[] {"每拍四分音符", "每拍附点四分音符", "每拍八分音符", "每拍二分音符"}));
     double[] units = {1, 1.5, .5, 2};
     for (int i = 0; i < 4; i++) if (units[i] == data.tempoUnit) unit.setSelection(i);
-    EditText route = Ui.input(activity, "留空顺序播放；反复如 1-8,1-6,9-16", data.path);
+    EditText route =
+        Ui.input(
+            activity,
+            "留空顺序播放；反复如 1-8,1-6,9-16",
+            PlaybackOrder.toMeasureNumbers(data.path, measureStarts));
     form.addView(Ui.text(activity, "拍号与 BPM 需人工确认。6/8、附点四分音符 = 60 时，每小节为 2 秒。", 13, Ui.MUTED));
     Ui.gap(form, 10);
     form.addView(Ui.text(activity, "拍号", 12, Ui.MUTED));
@@ -750,7 +769,7 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
     form.addView(Ui.text(activity, "速度记号的一拍", 12, Ui.MUTED));
     form.addView(unit);
     Ui.gap(form, 8);
-    form.addView(Ui.text(activity, "播放顺序（小节编号，可重复）", 12, Ui.MUTED));
+    form.addView(Ui.text(activity, "播放顺序（使用框上的起始小节编号）", 12, Ui.MUTED));
     form.addView(route);
     CheckBox resetLengths = new CheckBox(activity);
     resetLengths.setText("按此拍号重置全部小节拍长（含弱起）");
@@ -778,8 +797,9 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
                             || !Set.of(1, 2, 4, 8, 16).contains(den)
                             || b < 20
                             || b > 300) throw new IllegalArgumentException("请检查拍号或速度（20–300）");
-                        String path = route.getText().toString().trim();
-                        PlaybackOrder.parse(path, data.measures.size());
+                        String path =
+                            PlaybackOrder.fromMeasureNumbers(
+                                route.getText().toString().trim(), measureStarts);
                         checkpoint();
                         transport.rewind();
                         if (resetLengths.isChecked()) for (var m : data.measures) m.quarters = -1;
@@ -843,20 +863,75 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
   }
 
   @Override
+  public void uncovered(int page, float x, float y) {
+    if (!editing) return;
+    var gap = StructureEdits.gapAt(data, page, x, y);
+    if (gap == null) {
+      Ui.toast(activity, "请在已有谱行的首尾空白处点选，或斜向拖出矩形补画新谱行");
+      return;
+    }
+    String[] actions =
+        gap.atRowEdge()
+            ? new String[] {"补入 1 个小节", "补入多个小节…", "只扩展相邻小节到这里"}
+            : new String[] {"补入 1 个小节", "补入多个小节…"};
+    measurePanel =
+        new AlertDialog.Builder(activity)
+            .setTitle(gap.before == null ? "补齐行首" : gap.after == null ? "补齐行尾" : "补齐行内空缺")
+            .setItems(
+                actions,
+                (d, which) -> {
+                  IntConsumer insert =
+                      count -> {
+                        StructureEdits.validateInsert(data, gap, count);
+                        checkpoint();
+                        StructureEdits.insert(data, gap, count);
+                        save();
+                      };
+                  if (which == 0) {
+                    try {
+                      insert.accept(1);
+                    } catch (IllegalArgumentException e) {
+                      Ui.toast(activity, e.getMessage());
+                    }
+                  } else if (which == 1) number("补入小节数", "1", 1, 32, insert);
+                  else {
+                    checkpoint();
+                    StructureEdits.extend(data, gap);
+                    save();
+                  }
+                })
+            .setNegativeButton("取消", null)
+            .show();
+  }
+
+  @Override
   public void selected(int index, int segment, float x) {
     if (index < 0 || index >= data.measures.size()) return;
     var m = data.measures.get(index);
     boolean reviewing = editing;
     String[] editActions = {
-      "修改小节拍长", "从此小节变速", "在点击处拆分", "合并后一小节", "合并前一小节", "删除此小节（下一小节前移）", "均分此谱行", "删除此谱行", "撤销上次修改"
+      "修改小节拍长",
+      "从此小节变速",
+      "在点击处拆分",
+      "合并后一小节",
+      "合并前一小节",
+      "删除此小节（下一小节前移）",
+      "均分此谱行",
+      "删除此谱行",
+      "撤销上次修改",
+      "多小节休止 · 设置数量",
+      "补齐行首 / 行尾的方法"
     };
     measurePanel =
         new AlertDialog.Builder(activity)
-            .setTitle("小节 " + (index + 1) + (m.continuations.isEmpty() ? "" : " · 跨行 / 跨页"))
+            .setTitle(
+                "小节 " + measureStarts[index] + (m.continuations.isEmpty() ? "" : " · 跨行 / 跨页"))
             .setItems(
-                reviewing ? editActions : new String[] {"从这里播放", "修改小节拍长", "从此小节变速"},
+                reviewing
+                    ? editActions
+                    : new String[] {"从这里播放", "修改小节拍长", "从此小节变速", "多小节休止 · 设置数量"},
                 (dialog, selected) -> {
-                  int n = reviewing ? selected + 1 : selected;
+                  int n = reviewing ? selected + 1 : selected == 3 ? 10 : selected;
                   if (n == 0) {
                     if (!data.reviewed) {
                       Ui.toast(activity, "请先确认布局");
@@ -877,8 +952,8 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
                   }
                   if (n == 1) {
                     decimal(
-                        "小节拍长 · 四分音符 = 1",
-                        data.duration(m),
+                        m.restMeasures > 1 ? "休止中每小节拍长 · 四分音符 = 1" : "小节拍长 · 四分音符 = 1",
+                        data.barDuration(m),
                         .125,
                         128,
                         q -> {
@@ -907,11 +982,43 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
                         });
                     return;
                   }
+                  if (n == 10) {
+                    number(
+                        "休止小节数 · 1 恢复普通小节",
+                        "" + m.restMeasures,
+                        1,
+                        999,
+                        count -> {
+                          checkpoint();
+                          transport.rewind();
+                          m.restMeasures = count;
+                          save();
+                        });
+                    return;
+                  }
+                  if (n == 11) {
+                    new AlertDialog.Builder(activity)
+                        .setTitle("补齐谱行")
+                        .setMessage(
+                            "在本行已有框的左侧或右侧，点一下遗漏小节的外边界，可补入一个或多个小节，也可只扩展相邻小节。已有分界和速度会保留。\n\n"
+                                + "整行都未识别时，在谱面上斜向拖出矩形，再输入小节数。")
+                        .setPositiveButton("知道了", null)
+                        .show();
+                    return;
+                  }
                   if (n == 9) {
                     undo();
                     return;
                   }
                   if (n == 3) {
+                    if (m.restMeasures > 1) {
+                      Ui.toast(activity, "多小节休止请直接修改数量；恢复为 1 后可拆分几何框");
+                      return;
+                    }
+                    if (data.measures.size() >= 10000) {
+                      Ui.toast(activity, "小节数量超过上限");
+                      return;
+                    }
                     var pieces = m.regions();
                     var r = pieces.get(segment);
                     if (x - r.left < .008 || r.right - x < .008) {
@@ -962,6 +1069,12 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
                     final float left = l, right = end;
                     IntConsumer replace =
                         count -> {
+                          long replaced =
+                              data.measures.stream()
+                                  .filter(bar -> bar.page == r.page && bar.system == r.system)
+                                  .count();
+                          if (data.measures.size() - replaced + count > 10000)
+                            throw new IllegalArgumentException("小节数量超过上限");
                           checkpoint();
                           data.measures.removeIf(
                               bar -> bar.page == r.page && bar.system == r.system);
@@ -1023,11 +1136,13 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
                         Ui.toast(activity, "请输入 " + min + "–" + max);
                       }
                     }));
+    measurePanel = d;
     d.show();
   }
 
   private void number(String title, String value, int min, int max, IntConsumer changed) {
     EditText input = Ui.input(activity, title, value);
+    input.setInputType(android.text.InputType.TYPE_CLASS_NUMBER);
     AlertDialog d =
         new AlertDialog.Builder(activity)
             .setTitle(title)
@@ -1045,10 +1160,13 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
                         if (n < min || n > max) throw new NumberFormatException();
                         changed.accept(n);
                         d.dismiss();
-                      } catch (Exception e) {
+                      } catch (NumberFormatException e) {
                         Ui.toast(activity, "请输入 " + min + "–" + max);
+                      } catch (IllegalArgumentException e) {
+                        Ui.toast(activity, e.getMessage());
                       }
                     }));
+    measurePanel = d;
     d.show();
   }
 
