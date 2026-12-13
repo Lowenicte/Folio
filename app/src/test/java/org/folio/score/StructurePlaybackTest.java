@@ -88,6 +88,17 @@ public class StructurePlaybackTest {
   }
 
   @Test
+  public void manualTurnFindsVisibleContinuationInTheRelevantRepeat() {
+    var s = example();
+    s.merge(0, false);
+    s.path = "1-2,1-2";
+    var timeline = new MeasureTimeline(s);
+    assertEquals(667, timeline.timeForView(s, r -> r.page == 1, 4000, false, 120, 0, 1));
+    assertEquals(4667, timeline.timeForView(s, r -> r.page == 1, 4000, true, 120, 0, 1));
+    assertEquals(-1, timeline.timeForView(s, r -> r.page == 2, 4000, true, 120, 0, 1));
+  }
+
+  @Test
   public void leadUsesBeatsAcrossTempoBoundaryAndNeverSkipsFirstPage() {
     var s = example();
     s.measures.get(1).bpm = 60;

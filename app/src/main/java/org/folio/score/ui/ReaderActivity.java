@@ -201,7 +201,8 @@ public final class ReaderActivity extends androidx.activity.ComponentActivity
             () -> {
               followCues = false;
               lastCue = -1;
-            });
+            },
+            this::focusIfPlaying);
     structure.onEdit =
         () -> {
           setChrome(true);
@@ -421,10 +422,7 @@ public final class ReaderActivity extends androidx.activity.ComponentActivity
             () -> {
               handler.removeCallbacks(autoHide);
               if (!transport.hasAudio()) audioDialog();
-              else {
-                transport.toggleAudio();
-                lastCue = -1;
-              }
+              else toggleAccompaniment();
             });
     audioButton.setContentDescription("伴奏播放或暂停");
     audioControl = new SplitControl(this, audioButton, "伴奏详细设置", this::audioDialog, landscape);
@@ -549,9 +547,7 @@ public final class ReaderActivity extends androidx.activity.ComponentActivity
         "changed",
         changed);
     if (changed) {
-      if (structure != null) structure.navigation();
-      showPosition();
-      recordPosition();
+      finishManualTurn(before);
     } else Ui.toast(this, command == PageTurnController.Command.NEXT ? "已到最后一页" : "已到第一页");
   }
 
@@ -565,13 +561,10 @@ public final class ReaderActivity extends androidx.activity.ComponentActivity
       case NEXT, PREVIOUS, FIRST, LAST ->
           dispatch(PageTurnController.Command.valueOf(action.name()), "control");
       case REWIND -> rewindPractice();
-      case AUDIO -> {
-        transport.toggleAudio();
-        updateTransport();
-      }
+      case AUDIO -> toggleAccompaniment();
       case METRONOME -> {
         transport.toggleMetronome();
-        updateTransport();
+        if (transport.metronome.running()) focusIfPlaying();
       }
       case SEEK_BACK -> transport.seek(transport.audioPosition() - 5000);
       case SEEK_FORWARD -> transport.seek(transport.audioPosition() + 5000);
@@ -579,7 +572,10 @@ public final class ReaderActivity extends androidx.activity.ComponentActivity
         var cue = cues.higherEntry(transport.audioPosition() + 100);
         if (cue != null) {
           transport.seek(cue.getKey());
-          manualJump(cue.getValue());
+          canvas.flush();
+          turns.jump(cue.getValue());
+          lastCue = turns.position();
+          showPosition();
         } else Ui.toast(this, "没有后续伴奏定位点");
       }
       case TEMPO_DOWN, TEMPO_UP -> {
@@ -609,13 +605,31 @@ public final class ReaderActivity extends androidx.activity.ComponentActivity
     saveText.setText("已回到开头 · 伴奏与节拍已暂停");
   }
 
+  private void focusIfPlaying() {
+    if (chrome && (transport.playing() || transport.audioQueued())) setChrome(false);
+  }
+
+  private void toggleAccompaniment() {
+    transport.toggleAudio();
+    lastCue = -1;
+    if (transport.audioPlaying() || transport.audioQueued()) focusIfPlaying();
+  }
+
   private void manualJump(int position) {
-    if (structure != null) structure.navigation();
+    int before = turns.position();
     canvas.flush();
-    Diagnostics.event("page_jump", "before", turns.position(), "requested", position);
+    Diagnostics.event("page_jump", "before", before, "requested", position);
     turns.jump(position);
+    finishManualTurn(before);
+  }
+
+  private void finishManualTurn(int before) {
     showPosition();
-    recordPosition();
+    if (turns.position() != before) {
+      // Recording is a live annotation to the accompaniment clock.
+      if (recordCues && transport.audioPlaying()) recordPosition();
+      else if (structure != null) structure.navigation(before, cues);
+    }
     lastCue = turns.position();
   }
 
@@ -1056,13 +1070,7 @@ public final class ReaderActivity extends androidx.activity.ComponentActivity
     form.addView(audioSeek);
     audioToggle =
         Ui.button(
-            this,
-            transport.audioPlaying() ? "Ⅱ 暂停伴奏" : "▶ 播放伴奏",
-            true,
-            () -> {
-              transport.toggleAudio();
-              lastCue = -1;
-            });
+            this, transport.audioPlaying() ? "Ⅱ 暂停伴奏" : "▶ 播放伴奏", true, this::toggleAccompaniment);
     form.addView(audioToggle);
     Ui.gap(form, 14);
     LinearLayout seekButtons = Ui.row(this);

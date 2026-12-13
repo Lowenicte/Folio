@@ -258,11 +258,13 @@ public class StructureDeviceTest {
   }
 
   @Test
-  public void sharedTransportClockTurnsPageAndManualTurnPauses() throws Exception {
+  public void playHidesControlsAndManualTurnContinuesAtDestination() throws Exception {
     Score s = fixture();
     ScoreStructure m = model();
-    m.measures.get(0).quarters = .25;
+    m.measures.get(0).quarters = 4;
     m.measures.get(1).quarters = 64;
+    m.measures.add(new ScoreStructure.Measure(2, 0, .1f, .2f, .5f, .4f));
+    m.measures.get(2).quarters = 64;
     m.reviewed = true;
     m.enabled = true;
     Files.write(
@@ -270,28 +272,46 @@ public class StructureDeviceTest {
         m.json().getBytes(java.nio.charset.StandardCharsets.UTF_8));
     ReaderActivity a = open(s);
     try {
-      StructureControls controls = (StructureControls) field(a, "structure");
       PracticeTransport t = (PracticeTransport) field(a, "transport");
       PageTurnController turns = (PageTurnController) field(a, "turns");
       test.runOnMainSync(
           () -> {
             t.countInBars = 0;
-            t.play();
+            ((android.view.View) field(a, "bpmText")).performClick();
+            assertTrue(t.playing());
+            assertFalse((boolean) field(a, "chrome"));
           });
       until(() -> turns.page() == 1);
       assertTrue(t.playing());
       until(() -> !(boolean) field(field(a, "canvas"), "loading"));
       SystemClock.sleep(220);
       shot("structure13-cursor.png");
-      test.runOnMainSync(() -> a.dispatch(PageTurnController.Command.NEXT, "test"));
-      assertFalse(t.playing());
-      assertEquals(2, turns.page());
       test.runOnMainSync(
           () -> {
-            t.seek(250);
-            controls.tick();
+            a.dispatch(PageTurnController.Command.NEXT, "test");
+            assertTrue(t.playing());
+            assertEquals(2, turns.page());
+            assertTrue(t.position() >= 34000 && t.position() < 34500);
+            assertEquals(2, (int) field(field(a, "canvas"), "cursor"));
+            a.dispatch(PageTurnController.Command.PREVIOUS, "test");
+            assertTrue(t.playing());
+            assertEquals(1, turns.page());
+            assertTrue(t.position() >= 2000 && t.position() < 2500);
+            assertEquals(1, (int) field(field(a, "canvas"), "cursor"));
           });
-      assertEquals(1, (int) field(field(a, "canvas"), "cursor"));
+      test.runOnMainSync(
+          () -> {
+            t.pause();
+            a.center();
+            assertTrue((boolean) field(a, "chrome"));
+            var controls = (StructureControls) field(a, "structure");
+            controls.selected(1, 0, .3f);
+            var menu = (AlertDialog) field(controls, "measurePanel");
+            var list = menu.getListView();
+            list.performItemClick(list.getChildAt(0), 0, list.getAdapter().getItemId(0));
+            assertTrue(t.playing());
+            assertFalse((boolean) field(a, "chrome"));
+          });
     } finally {
       close(a);
       remove(s);

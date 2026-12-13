@@ -102,6 +102,84 @@ public class AudioTest {
   }
 
   @Test
+  public void cursorButtonHidesControlsWithLinkedAccompaniment() throws Exception {
+    var fixture = new StructureDeviceTest();
+    var score = fixture.fixture();
+    var directory = app.store.directory(score.id);
+    score.audio = wav(48000, 2, directory).getName();
+    app.store.save(score);
+    var structure = fixture.model();
+    structure.reviewed = true;
+    java.nio.file.Files.write(
+        new File(directory, "structure.json").toPath(),
+        structure.json().getBytes(java.nio.charset.StandardCharsets.UTF_8));
+    ReaderActivity reader = fixture.open(score);
+    try {
+      var transport = (PracticeTransport) field(reader, "transport");
+      until(() -> !transport.loading());
+      instrumentation.runOnMainSync(
+          () -> {
+            transport.clicks(true);
+            assertTrue(transport.cursorEnabled());
+            if (!(boolean) field(reader, "chrome")) reader.center();
+            ((View) field(reader, "bpmText")).performClick();
+            assertTrue(transport.audioPlaying());
+            assertTrue(transport.metronome.running());
+            assertFalse((boolean) field(reader, "chrome"));
+            reader.center();
+            ((View) field(reader, "bpmText")).performClick();
+            assertFalse(transport.playing());
+            assertTrue((boolean) field(reader, "chrome"));
+            ((View) field(reader, "audioButton")).performClick();
+            assertTrue(transport.audioPlaying());
+            assertFalse((boolean) field(reader, "chrome"));
+          });
+    } finally {
+      fixture.close(reader);
+      fixture.remove(score);
+    }
+  }
+
+  @Test
+  public void scoreJumpKeepsMappedAudioAndDropsUnmappedAudioWithoutInterruptingClicks()
+      throws Exception {
+    File file = wav(48000, 2, context.getCacheDir());
+    PcmAudio pcm = PcmAudio.prepare(context, file, () -> false);
+    var transport = new PracticeTransport(context);
+    try {
+      instrumentation.runOnMainSync(
+          () -> {
+            transport.loadPrepared(file, pcm);
+            transport.clicks(true);
+            transport.countInBars = 2;
+            transport.toggleAudio();
+            assertTrue(transport.audioPlaying());
+            transport.jumpScore(0, true);
+            assertTrue(transport.audioPlaying());
+            assertFalse(transport.counting());
+            transport.jumpScore(1800, true);
+            assertTrue(transport.audioPlaying());
+            assertTrue(transport.position() >= 1800 && transport.position() < 2200);
+            transport.jumpScore(3000, true);
+            assertFalse(transport.audioPlaying());
+            assertTrue(transport.metronome.running());
+            assertTrue(transport.position() >= 3000 && transport.position() < 3400);
+            transport.seek(500);
+            transport.toggleAudio();
+            assertTrue(transport.audioPlaying());
+            transport.jumpScore(1000, false);
+            assertFalse(transport.audioPlaying());
+            assertTrue(transport.playing());
+            assertTrue(transport.clicks());
+            assertTrue(transport.position() >= 1000 && transport.position() < 1400);
+          });
+    } finally {
+      instrumentation.runOnMainSync(transport::close);
+      file.delete();
+    }
+  }
+
+  @Test
   public void mixedClicksAndMusicUseExactlyTheSameFrameCoordinates() throws Exception {
     ClickSamples samples = new ClickSamples(context);
     Metronome settings = new Metronome(context);

@@ -31,7 +31,7 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
   private final PracticeTransport transport;
   private final PageTurnController turns;
   private final IntConsumer jump;
-  private final Runnable persist, onEnable;
+  private final Runnable persist, onEnable, onPlayback;
   private final ExecutorService worker = Executors.newSingleThreadExecutor();
   private final File file;
   private final TextView badge;
@@ -39,7 +39,7 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
   private int[] measureStarts = {1};
   private MeasureTimeline timeline;
   private volatile boolean closed, cancel;
-  private boolean loaded, busy, editing;
+  private boolean loaded, busy, editing, autoTurnSuspended;
   private int lastOccurrence = -1;
   private TextView status, cancelButton;
   private int clockBpm, clockOffset;
@@ -55,7 +55,8 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
       FrameLayout root,
       IntConsumer jump,
       Runnable persist,
-      Runnable onEnable) {
+      Runnable onEnable,
+      Runnable onPlayback) {
     activity = a;
     app = (FolioApp) a.getApplication();
     score = s;
@@ -65,6 +66,7 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
     this.jump = jump;
     this.persist = persist;
     this.onEnable = onEnable;
+    this.onPlayback = onPlayback;
     clockBpm = s.bpm;
     clockOffset = s.offsetMs;
     file = new File(app.store.directory(s.id), "structure.json");
@@ -149,7 +151,7 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
   }
 
   public void togglePlayback() {
-    if (transport.playing()) {
+    if (transport.playing() || transport.audioQueued()) {
       transport.pause();
       return;
     }
@@ -158,11 +160,13 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
       return;
     }
     if (following()) {
+      autoTurnSuspended = false;
       onEnable.run();
       var end = timeline.at(transport.position(), score.bpm, score.offsetMs, data.tempoUnit);
       if (end != null && end.finished()) transport.rewind();
     }
     transport.play();
+    onPlayback.run();
   }
 
   public boolean editing() {
@@ -170,7 +174,7 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
   }
 
   public boolean blocksCamera() {
-    return editing || transport.playing() && following() && data.autoTurn;
+    return editing || transport.playing() && following() && data.autoTurn && !autoTurnSuspended;
   }
 
   public void chrome(boolean visible, int topHeight) {
@@ -411,11 +415,58 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
     save();
   }
 
-  public void navigation() {
-    if (following() && transport.playing()) transport.pause();
+  public void navigation(int before, NavigableMap<Long, Integer> cues) {
+    if (!following() || !transport.playing() || before == turns.position()) return;
+    boolean forward = turns.position() > before;
+    long now = transport.position();
+    long target = -1;
+    if (!turns.spread() && turns.half() && Math.abs(turns.position() - before) == 1) {
+      int page = turns.mixed() && forward ? turns.upperPage() : turns.page();
+      boolean upper = turns.mixed() == forward;
+      target =
+          timeline.timeForView(
+              data,
+              r -> r.page == page && (upper ? r.top < score.split : r.bottom > score.split),
+              now,
+              forward,
+              score.bpm,
+              score.offsetMs,
+              data.tempoUnit);
+    }
+    if (target < 0) {
+      target =
+          timeline.timeForView(
+              data, this::visible, now, forward, score.bpm, score.offsetMs, data.tempoUnit);
+    }
+    autoTurnSuspended = target < 0;
+    if (autoTurnSuspended) {
+      transport.jumpScore(now, false);
+      Ui.toast(activity, "此处没有可播放的小节，节拍继续");
+      return;
+    }
+    // A score time alone does not establish where the recorded accompaniment is.
+    // Allow a recorded cue within a small tolerance so rounding and tap latency do not break sync.
+    boolean aligned =
+        cues.subMap(target - 100, true, target + 100, true).containsValue(turns.position());
+    boolean hadAudio = transport.audioPlaying();
+    transport.jumpScore(target, aligned);
+    if (hadAudio && !transport.audioPlaying()) Ui.toast(activity, "伴奏已暂停，谱面播放继续");
+    tick(false);
+  }
+
+  private boolean visible(ScoreStructure.Region region) {
+    if (turns.spread()) return region.page == turns.page() || region.page == turns.upperPage();
+    if (!turns.mixed()) return region.page == turns.page();
+    return region.page == turns.upperPage() && region.top < score.split
+        || region.page == turns.page() && region.bottom > score.split;
   }
 
   public void tick() {
+    tick(true);
+  }
+
+  private void tick(boolean allowTurn) {
+    if (!transport.playing()) autoTurnSuspended = false;
     if (!loaded || !following() || timeline == null) {
       canvas.cursor(-1, 0);
       return;
@@ -444,15 +495,8 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
             score.offsetMs,
             data.tempoUnit,
             data.turnLeadBeats);
-    if (data.autoTurn && transport.playing()) {
-      boolean visible =
-          turns.spread()
-              ? (m.page == turns.page() || m.page == turns.upperPage())
-              : !turns.mixed()
-                  ? m.page == turns.page()
-                  : m.page == turns.upperPage() && m.bottom <= score.split
-                      || m.page == turns.page() && m.top >= score.split;
-      if (!visible) {
+    if (allowTurn && data.autoTurn && !autoTurnSuspended && transport.playing()) {
+      if (!visible(m)) {
         jump.accept(
             (turns.spread() && turns.slide() && m.page > turns.upperPage() ? m.page - 1 : m.page)
                 * 2);
@@ -948,6 +992,7 @@ public final class StructureControls implements AutoCloseable, ScoreCanvas.Struc
                     save();
                     transport.seek(ms);
                     transport.play();
+                    onPlayback.run();
                     return;
                   }
                   if (n == 1) {

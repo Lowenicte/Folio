@@ -289,6 +289,11 @@ public final class PracticeTransport {
     if (audioEnabled && audioPosition >= duration()) audioPosition = 0;
     playing = true;
     metronome.active(clickEnabled);
+    startEngine(audioEnabled && audioPosition == 0 ? countInBars : 0);
+    notifyChanged();
+  }
+
+  private void startEngine(int countIn) {
     engine.start(
         audioEnabled ? audio : null,
         audioEnabled ? audioPosition : metroPosition,
@@ -296,9 +301,25 @@ public final class PracticeTransport {
         audioEnabled && loop,
         audioEnabled ? loopStartMs : 0,
         audioEnabled ? loopEndMs : 0,
-        (audioEnabled && audioPosition == 0) ? countInBars : 0,
+        countIn,
         audioEnabled ? speed : 1f,
         musicVolume);
+  }
+
+  /** Jump the score clock while keeping audio focus and the current click output settings. */
+  public void jumpScore(long ms, boolean audioAligned) {
+    if (!playing) return;
+    boolean keepAudio = audioAligned && audioPlaying() && ms >= 0 && ms < duration();
+    if (keepAudio && loop) {
+      long end = loopEndMs > loopStartMs && loopEndMs <= duration() ? loopEndMs : duration();
+      long start = loopStartMs < end ? loopStartMs : 0;
+      keepAudio = ms >= start && ms < end;
+    }
+    if (audioPlaying() && !keepAudio) audioPosition = engine.positionMs();
+    audioEnabled = keepAudio;
+    metroPosition = Math.max(0, ms);
+    if (keepAudio) audioPosition = metroPosition;
+    startEngine(0);
     notifyChanged();
   }
 

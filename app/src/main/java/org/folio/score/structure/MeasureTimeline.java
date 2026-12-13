@@ -1,7 +1,15 @@
 package org.folio.score.structure;
 
+import java.util.Comparator;
+import java.util.function.Predicate;
+
 /** Piecewise tempo integration in the transport source-time domain; no rhythm slots. */
 public final class MeasureTimeline {
+  private static final Comparator<ScoreStructure.Region> READING_ORDER =
+      Comparator.comparingInt((ScoreStructure.Region region) -> region.page)
+          .thenComparingDouble(region -> region.top)
+          .thenComparingDouble(region -> region.left);
+
   public static final class Position {
     private final int measure, occurrence;
     private final double fraction;
@@ -121,6 +129,51 @@ public final class MeasureTimeline {
     return -1;
   }
 
+  /**
+   * Find the first playable region in the destination, preferring repeats in the turn direction.
+   */
+  public long timeForView(
+      ScoreStructure score,
+      Predicate<ScoreStructure.Region> inView,
+      long now,
+      boolean forward,
+      int bpm,
+      int offset,
+      double unit) {
+    Clock c = clock(bpm, offset, unit);
+    ScoreStructure.Region first = null;
+    double nearest = 0;
+    boolean inDirection = false;
+    for (int i = 0; i < order.length; i++) {
+      var measure = score.measures.get(order[i]);
+      double x = 0;
+      for (var region : measure.regions()) {
+        if (inView.test(region)) {
+          int comparison = first == null ? -1 : READING_ORDER.compare(region, first);
+          if (comparison <= 0) {
+            double entrance = regionEntrance(c, i, x, measure);
+            boolean preferred = forward ? entrance >= now : entrance <= now;
+            if (comparison < 0
+                || (preferred != inDirection
+                    ? preferred
+                    : Math.abs(entrance - now) < Math.abs(nearest - now))) {
+              first = region;
+              nearest = entrance;
+              inDirection = preferred;
+            }
+          }
+        }
+        x += region.right - region.left;
+      }
+    }
+    return first == null ? -1 : Math.max(0, (long) Math.ceil(nearest));
+  }
+
+  private double regionEntrance(Clock c, int occurrence, double x, ScoreStructure.Measure measure) {
+    return c.times[occurrence]
+        + (c.times[occurrence + 1] - c.times[occurrence]) * x / measure.width();
+  }
+
   /** Upcoming geometry in musical beats; source-time lookahead naturally follows local tempos. */
   public Position ahead(long ms, int bpm, int offset, double unit, double leadBeats) {
     Clock c = clock(bpm, offset, unit);
@@ -139,7 +192,7 @@ public final class MeasureTimeline {
       var m = s.measures.get(order[i]);
       double x = 0;
       for (var r : m.regions()) {
-        double entrance = c.times[i] + (c.times[i + 1] - c.times[i]) * x / m.width();
+        double entrance = regionEntrance(c, i, x, m);
         x += r.right - r.left;
         if (entrance > ms + .001 && entrance <= limit + .001 && r.page != current.page) return r;
       }
